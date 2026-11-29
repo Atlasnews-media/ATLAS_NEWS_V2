@@ -1,0 +1,139 @@
+{
+  "status": "READY",
+  "date": "2026-11-29",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Siemens lleva su agente Eigen a la ingeniería de procesos",
+        "deck": "La herramienta ya opera con SIMATIC PCS 7 para explicar, revisar y crear lógica de control. Sus resultados requieren aprobación humana antes de pasar a producción.",
+        "development": "Siemens presentó el 24 de noviembre una versión de su agente de inteligencia artificial Eigen integrada con SIMATIC PCS 7, el sistema de control distribuido utilizado en industrias como química, farmacéutica, energía y tratamiento de agua. La herramienta puede responder preguntas sobre la lógica existente de una planta, detectar conexiones faltantes o configuraciones inconsistentes y convertir listas de ingeniería en módulos de control basados en plantillas aprobadas. La compañía indicó que BASF figura entre los primeros usuarios de prueba y que el producto se ofrece como una suscripción separada para instalaciones que operan PCS 7 desde la versión 10.\n\nEl agente trabaja dentro del entorno de ingeniería y no controla directamente una planta en funcionamiento. Los ingenieros deben revisar sus propuestas y decidir qué cambios avanzan por los procedimientos habituales de prueba y aprobación. Siemens estima ahorros de tiempo de 20% a 60% en tareas seleccionadas, pero esa cifra es una proyección de la empresa y depende de la complejidad, la estandarización y la experiencia del equipo; no constituye una medición independiente de productividad. El lanzamiento amplía Eigen desde la automatización de fábricas hacia procesos continuos. Las pruebas relevantes serán su desempeño en proyectos reales, la frecuencia de errores detectados antes de producción y el grado de adopción más allá de los primeros pilotos.",
+        "anchor": "siemens-eigen-agente-ingenieria-procesos-2026",
+        "sources": [
+          {
+            "name": "Siemens — lanzamiento de Eigen para industrias de procesos",
+            "url": "https://press.siemens.com/global/en/pressrelease/siemens-brings-agentic-ai-process-industry-engineering"
+          },
+          {
+            "name": "Siemens — alcance, adopción y límites del agente",
+            "url": "https://press.siemens.com/global/en/pressrelease/siemens-eigen-engineering-agent-reaches-next-milestone-strong-growth-and-expansion-new"
+          },
+          {
+            "name": "Siemens Blog — funcionamiento de Eigen en SIMATIC PCS 7",
+            "url": "https://blog.siemens.com/2026/11/meet-the-eigen-engineering-agent-for-process-industries/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La coalición conservadora desplaza a Labor en Victoria",
+        "deck": "Jess Wilson encabezará el gobierno del segundo estado más poblado de Australia. El escrutinio continúa y la comisión electoral aún no declara todos los escaños.",
+        "development": "La coalición Liberal-Nacional ganó el 28 de noviembre la elección estatal de Victoria y puso fin a doce años de gobierno laborista en el segundo estado más poblado de Australia. La cadena pública ABC proyectó una mayoría en la Asamblea Legislativa y señaló que Jess Wilson se convertirá en la 51ª premier del estado. Ben Carroll reconoció la derrota del gobierno saliente. Con alrededor de dos tercios del voto contabilizado el domingo, la coalición aparecía con más de los 45 escaños necesarios para controlar la cámara baja, aunque numerosas circunscripciones seguían abiertas y las cifras podían cambiar con el escrutinio postal y preferencial.\n\nLa Comisión Electoral de Victoria es la autoridad que realizará las declaraciones oficiales y advirtió que el conteo continuará después de la noche electoral. Por eso, la proyección de gobierno puede considerarse firme sin tratar cada cifra provisional como resultado final. Wilson, de 36 años, será la primera mujer elegida para encabezar Victoria en una elección estatal. El resultado altera el equilibrio político de una jurisdicción que incluye Melbourne y había sido un bastión laborista, pero no modifica por sí solo la composición del Parlamento federal australiano. Los próximos hitos verificables serán la declaración de cada distrito, la composición definitiva del Consejo Legislativo y el nombramiento formal del nuevo gabinete.",
+        "anchor": "victoria-coalicion-conservadora-eleccion-estatal-2026",
+        "sources": [
+          {
+            "name": "Comisión Electoral de Victoria — servicio oficial de resultados",
+            "url": "https://www.vec.vic.gov.au/voting/2026-state-election/results"
+          },
+          {
+            "name": "ABC News — proyección de victoria y transición de gobierno",
+            "url": "https://www.abc.net.au/news/2026-11-28/jess-wilson-victorian-liberals-form-government-state-election/107438320"
+          },
+          {
+            "name": "Reuters — resultado y contexto político nacional",
+            "url": "https://www.reuters.com/world/asia-pacific/conservatives-set-win-government-australias-second-most-populous-state-2026-11-28/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "SAAM deberá cubrir una vacante en su directorio independiente",
+        "deck": "La compañía informó el fallecimiento del director Rafael Fernández Morandé. El directorio comunicará el eventual acuerdo para completar la mesa.",
+        "development": "Sociedad Matriz SAAM informó el 28 de noviembre a la Comisión para el Mercado Financiero el fallecimiento de Rafael Fernández Morandé, quien integraba la mesa como director independiente. La comunicación fue firmada por el gerente general, Hernán Gómez Cisternas, y se presentó como hecho esencial bajo la Ley de Mercado de Valores. El registro de la CMF mostraba a Fernández como uno de los siete integrantes del directorio elegido en abril de 2026. La información modifica la composición de gobierno corporativo de la compañía, pero no contiene cambios operacionales, financieros ni de estrategia y tampoco identifica todavía a una persona reemplazante.\n\nSAAM señaló que comunicará oportunamente cualquier acuerdo que adopte el directorio para cumplir el artículo 32 de la Ley de Sociedades Anónimas. Esa norma regula cómo se cubren vacancias en la mesa y, cuando corresponde, la designación debe extenderse hasta la siguiente junta ordinaria, que renueva el directorio completo. El hecho verificable es la apertura de una vacante y el deber de resolverla; no permite anticipar quién será nombrado ni atribuir efectos sobre el precio de la acción. Los próximos antecedentes relevantes serán el acta o hecho esencial con la decisión del directorio, la mantención de los requisitos de independencia y la ratificación o renovación que corresponda en la próxima junta de accionistas.",
+        "anchor": "saam-vacante-directorio-independiente-noviembre-2026",
+        "sources": [
+          {
+            "name": "CMF — hecho esencial de Sociedad Matriz SAAM",
+            "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=a8fe3ccae52292b321059ba1c7df933bVFdwQmVVNXFSWGhOUkdNd1RsUlplVTlSUFQwPQ%3D%3D&secuencia=-1&t=1795940041"
+          },
+          {
+            "name": "CMF — registro de directores de Sociedad Matriz SAAM",
+            "url": "https://www.cmfchile.cl/institucional/inc/directores_pdf.php?comite_aux=N&info=1&rut=76196718"
+          },
+          {
+            "name": "SAAM — composición y antecedentes del directorio",
+            "url": "https://www.saam.com/seccion-nosotros/gobierno-corporativo/directorio/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "El desempleo nacional sube a 10% en agosto-octubre",
+        "deck": "La tasa aumentó 1,6 puntos en un año: la fuerza de trabajo creció 1,3% y los ocupados disminuyeron 0,4%. La informalidad llegó a 27%.",
+        "development": "La tasa de desocupación de Chile alcanzó 10,0% en el trimestre móvil agosto-octubre de 2026, informó el Instituto Nacional de Estadísticas el 27 de noviembre. El indicador aumentó 1,6 puntos porcentuales frente al mismo período de 2025 porque la fuerza de trabajo creció 1,3% y el número de personas ocupadas cayó 0,4%. Las personas desocupadas aumentaron 19,7%. La tasa ajustada estacionalmente llegó a 9,9%, tres décimas por encima del trimestre móvil anterior. Entre las mujeres, la desocupación fue 10,7%; entre los hombres, 9,4%.\n\nLa composición muestra un deterioro concentrado en segmentos formales. Los asalariados formales disminuyeron 2,6% en doce meses, mientras la tasa de ocupación informal subió 0,8 puntos y alcanzó 27,0%. Información y comunicaciones, industria manufacturera y otras actividades de servicios incidieron en la baja del empleo total. En la Región Metropolitana, la desocupación llegó a 10,5%, con una reducción de 0,6% de los ocupados. Son estimaciones de una encuesta de hogares y cada trimestre móvil comparte dos meses con el anterior, por lo que una lectura aislada no equivale a una variación mensual pura. Los siguientes contrastes serán el trimestre septiembre-noviembre, las horas trabajadas y los registros administrativos de cotizantes y remuneraciones.",
+        "anchor": "chile-desempleo-diez-por-ciento-agosto-octubre-2026",
+        "sources": [
+          {
+            "name": "INE — tasa de desocupación agosto-octubre de 2026",
+            "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/27/la-tasa-de-desocupaci%C3%B3n-nacional-fue-10-0-en-el-trimestre-agosto-octubre-de-2026"
+          },
+          {
+            "name": "INE — boletín de la Encuesta Nacional de Empleo",
+            "url": "https://www.ine.gob.cl/estadisticas/sociales/mercado-laboral/ocupacion-y-desocupacion"
+          },
+          {
+            "name": "El País — contexto económico del aumento del desempleo",
+            "url": "https://elpais.com/chile/2026-11-27/el-desempleo-en-chile-toca-el-10-por-primera-vez-desde-2021.html"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Itaú Chile coloca UF 1,5 millones a veinte años",
+        "deck": "La subserie G-5 recaudó $54.303 millones, vence en septiembre de 2046 y se adjudicó a una tasa promedio de 3,45%.",
+        "development": "Banco Itaú Chile informó a la Comisión para el Mercado Financiero que el 27 de noviembre colocó bonos de la Serie G, subserie G-5, por UF 1,5 millones en el mercado local. La operación recaudó $54.302,8 millones y se realizó con cargo a la línea de bonos número 5/2026. Los títulos desmaterializados y al portador vencen el 11 de septiembre de 2046 y fueron adjudicados a una tasa promedio de 3,45%. La emisión amplía el financiamiento de largo plazo del banco; el hecho esencial no detalla el uso específico de los recursos ni identifica a los compradores.\n\nLa referencia de veinte años aporta una observación del costo exigido a deuda bancaria en UF, pero no puede compararse de forma directa con instrumentos de distinta duración, liquidez o estructura. Feller Rate mantiene clasificación AAA y perspectivas estables para la línea 5/2026 y registra la subserie G-5 dentro de los instrumentos evaluados; esa nota expresa capacidad de pago estimada, no elimina riesgos de mercado ni garantiza el precio secundario. Tampoco la tasa de colocación equivale al costo total después de gastos. Los siguientes datos útiles serán el registro de la operación en las estadísticas de deuda, su negociación secundaria y el efecto acumulado de las emisiones recientes sobre vencimientos, liquidez y capital del banco.",
+        "anchor": "itau-chile-bono-g5-uf-uno-cinco-millones-2026",
+        "sources": [
+          {
+            "name": "CMF — hecho esencial de la colocación G-5",
+            "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=2a225a8145fd32e7f8d568ee56f53bf5VFdwQmVVNXFSWGhOUkdNd1RrUnJOVTEzUFQwPQ%3D%3D&secuencia=-1&t=1795940041"
+          },
+          {
+            "name": "Feller Rate — clasificación de Banco Itaú Chile",
+            "url": "https://fellerate.cl/clasificacion-riesgo/14398/banco-itau-chile"
+          },
+          {
+            "name": "Itaú Chile — relación con inversionistas",
+            "url": "https://ir.itau.cl/es/"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Las bolsas rebotan, pero noviembre mantiene pérdidas amplias",
+        "deck": "El S&P 500 subió 1,6% el viernes y China avanzó 4,2%. El índice mundial de MSCI aún perdía 5% en el mes y el Treasury a diez años volvió a 4,90%.",
+        "development": "Las bolsas globales cerraron el 27 de noviembre con un rebote amplio después de varias semanas de ventas. El S&P 500 avanzó 1,6% en la sesión reducida posterior a Acción de Gracias, el Nasdaq ganó terreno y el CSI 300 chino subió 4,2% tras anuncios oficiales de mayor apoyo al mercado de capitales. En Asia, el Nikkei había aumentado 2,1% y el índice regional de MSCI sin Japón 1,8%. La mejora diaria no borró el ajuste mensual: el índice mundial de MSCI acumulaba una caída cercana a 5% en noviembre, mientras el Kospi surcoreano perdía alrededor de 14% y el Nasdaq cerca de 6%.\n\nLa recuperación de acciones coincidió con un retroceso de la demanda por bonos. El rendimiento del Treasury estadounidense a diez años subió cinco puntos básicos hasta 4,90%, y el dólar se encaminaba a su tercer avance mensual, cerca de su mayor nivel desde marzo de 2025. Los futuros reflejaban una probabilidad muy alta de un alza de tasas de la Reserva Federal en diciembre, manteniendo presión sobre valoraciones sensibles al costo de capital. El volumen abreviado del viernes reduce la fuerza informativa de una sola rueda. La prueba será si el rebote continúa con liquidez normal el lunes y si los datos laborales de Estados Unidos confirman o alteran la trayectoria de tasas que hoy descuenta el mercado.",
+        "anchor": "bolsas-globales-rebote-perdidas-noviembre-2026",
+        "sources": [
+          {
+            "name": "Reuters — rebote global, tasas y desempeño mensual",
+            "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-27/"
+          },
+          {
+            "name": "AP — cierre de los principales índices estadounidenses",
+            "url": "https://apnews.com/article/04dab6079cf7f3dfe7285a3cc1f240a2"
+          },
+          {
+            "name": "TD Economics — mercados y Treasury al 27 de noviembre",
+            "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/USBottomLine_20261127.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}
