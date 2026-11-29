@@ -1,11 +1,11 @@
 ---
 title: "Taiwán refuerza al oficialismo mientras China eleva la presión militar"
 summary: "El DPP duplicó a diez los gobiernos locales que controla y recuperó Taichung. Beijing respondió insistiendo en la reunificación tras desplegar aviones y buques alrededor de la isla."
-publishedAt: "2026-11-29T05:58:19-03:00"
+publishedAt: "2026-11-29T06:45:30-03:00"
 cutoffAt: "2026-11-29T05:58:19-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - taiwan
   - china

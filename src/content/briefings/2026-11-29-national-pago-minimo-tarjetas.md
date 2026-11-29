@@ -1,11 +1,11 @@
 ---
 title: "La CMF frena el endurecimiento del pago mínimo tras detectar más morosidad"
 summary: "La CMF aplazó un año la incorporación de cuotas sin interés al monto no financiable del pago mínimo. La primera etapa elevó la mora en las carteras más expuestas, obligando a recalibrar la prevención del sobreendeudamiento."
-publishedAt: "2026-11-29T06:16:43-03:00"
+publishedAt: "2026-11-29T06:45:30-03:00"
 cutoffAt: "2026-11-29T06:16:30-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - cmf

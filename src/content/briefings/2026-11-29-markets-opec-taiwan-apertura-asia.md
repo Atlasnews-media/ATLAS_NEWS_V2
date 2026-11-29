@@ -1,11 +1,11 @@
 ---
 title: "OPEC+ aplaza la disputa de cuotas mientras Asia espera la señal de Taiwán"
 summary: "El mercado llega al domingo con dos catalizadores aún sin precio líquido: OPEC+ se inclina por congelar metas mientras discute capacidades, y China eleva la presión tras la elección taiwanesa. La apertura asiática separará titulares de riesgo efectivo."
-publishedAt: "2026-11-29T06:18:23-03:00"
+publishedAt: "2026-11-29T06:45:30-03:00"
 cutoffAt: "2026-11-29T06:18:10-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados-globales
   - opec
