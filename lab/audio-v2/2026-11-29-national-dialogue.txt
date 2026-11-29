@@ -1,0 +1,27 @@
+VOZ 1: La novedad financiera local es una recalibración importante. La Comisión para el Mercado Financiero postergó por un año la siguiente etapa del nuevo pago mínimo de tarjetas de crédito.
+VOZ 2: ¿Qué cambio debía comenzar ahora?
+VOZ 1: Desde diciembre de dos mil veintiséis, el calendario original incorporaría veinticinco por ciento de las cuotas sin interés al monto no financiable. Eso obligaría a pagar esa parte completa dentro del mínimo mensual.
+VOZ 2: ¿Y cuál es la situación que queda vigente?
+VOZ 1: Se mantiene la primera etapa, aplicada desde junio. El pago mínimo debe cubrir cien por ciento del monto no financiable más cinco por ciento del monto financiable. Por ahora, las cuotas sin interés permanecen en el componente financiable, por lo que sólo cinco por ciento de su valor entra al mínimo.
+VOZ 2: Entonces la incorporación del veinticinco por ciento pasa a diciembre de dos mil veintisiete.
+VOZ 1: Exactamente. Es un aplazamiento de doce meses, no una eliminación de la norma.
+VOZ 2: ¿Por qué la CMF cambió el calendario?
+VOZ 1: Porque evaluó la primera etapa con información específica solicitada a los emisores. Encontró un aumento estadísticamente significativo de la morosidad en las carteras de las entidades más expuestas al cambio.
+VOZ 2: ¿El regulador concluyó que un pago mínimo mayor podía empeorar el incumplimiento?
+VOZ 1: Esa es la inferencia. Incorporar ahora una cuarta parte de las cuotas sin interés podía elevar todavía más la mora y aumentar el número de clientes con dificultades para seguir accediendo a financiamiento.
+VOZ 2: Pero un mínimo más bajo también permite que la deuda dure más.
+VOZ 1: Ahí está la tensión. Un pago mínimo más alto amortiza más rápido y reduce el costo acumulado. Pero si el salto supera la liquidez del hogar, puede convertir una protección de largo plazo en un incumplimiento inmediato.
+VOZ 2: ¿La postergación beneficia entonces a los consumidores?
+VOZ 1: Les da más flexibilidad mensual y reduce el riesgo de un salto abrupto en mora. Pero no es un alivio gratuito. Quien paga sólo el mínimo mantiene más saldo financiado, paga intereses durante más tiempo y demora más en extinguir la deuda.
+VOZ 2: ¿La morosidad está aumentando en todo el sistema bancario?
+VOZ 1: No necesariamente. La medición de impacto fue focalizada en las carteras más expuestas a la norma. A nivel agregado, la mora bancaria de noventa días o más bajó de dos coma treinta y seis por ciento en septiembre a dos coma treinta y tres por ciento en octubre.
+VOZ 2: ¿Cómo pueden convivir ambos resultados?
+VOZ 1: Porque miden poblaciones y efectos distintos. El promedio del sistema puede mejorar mientras ciertos emisores o segmentos muestran una respuesta adversa al cambio del pago mínimo.
+VOZ 2: ¿Qué implica para los bancos y emisores no bancarios?
+VOZ 1: Menor riesgo de un aumento abrupto de incumplimientos, pero más tiempo con saldos rotativos elevados. Tendrán que monitorear atrasos tempranos y capacidad de pago antes del nuevo hito.
+VOZ 2: ¿Qué debería observar la CMF durante dos mil veintisiete?
+VOZ 1: Si se estabiliza la mora de las carteras más expuestas, cuánto saldo se mantiene rotando y cuántos atrasos tempranos terminan en mora de noventa días. También deberá precisar cómo se desplazan las etapas posteriores.
+VOZ 2: ¿Cuál sería la prueba de éxito de esta recalibración?
+VOZ 1: Que la transición logre dos objetivos a la vez: acortar el plazo y el costo total de la deuda sin provocar un salto de incumplimientos ni expulsar a hogares del crédito formal.
+VOZ 2: Y si la mora sigue subiendo pese a la postergación.
+VOZ 1: Eso indicaría que el problema no está sólo en el calendario regulatorio, sino en la capacidad de pago subyacente. La CMF habría ganado tiempo, pero no habría resuelto la fragilidad financiera de esos hogares.
