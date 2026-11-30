@@ -1,11 +1,11 @@
 ---
 title: "España gira a la derecha y abre una negociación de gobierno"
 summary: "El PP ganó la elección anticipada y el bloque conservador alcanzó 186 escaños, diez sobre la mayoría absoluta. Feijóo y Vox deben definir si pactan apoyo parlamentario o un gabinete conjunto."
-publishedAt: "2026-11-30T05:59:29-03:00"
+publishedAt: "2026-11-30T06:50:59-03:00"
 cutoffAt: "2026-11-30T05:58:37-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - espana
   - union-europea

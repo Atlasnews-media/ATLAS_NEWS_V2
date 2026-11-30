@@ -1,11 +1,11 @@
 ---
 title: "El empleo formal retrocede y amplía la brecha del mercado laboral chileno"
 summary: "El desempleo llegó a 10,0% y la ocupación cayó 0,4% anual. El deterioro se concentró en hombres, asalariados formales, manufactura e información, mientras el empleo informal volvió a crecer."
-publishedAt: "2026-11-30T06:19:10-03:00"
+publishedAt: "2026-11-30T06:50:59-03:00"
 cutoffAt: "2026-11-30T06:17:57-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - empleo

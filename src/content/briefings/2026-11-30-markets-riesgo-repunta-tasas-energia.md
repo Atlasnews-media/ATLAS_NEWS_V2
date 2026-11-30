@@ -1,11 +1,11 @@
 ---
 title: "El riesgo rebota, pero Japón y OPEC+ reabren la prima de tasas y energía"
 summary: "Europa abrió al alza y España lideró tras la elección, mientras los bonos japoneses y el petróleo incorporaron nuevas primas. El rebote accionista convive con señales de política monetaria y oferta más restrictivas."
-publishedAt: "2026-11-30T06:21:10-03:00"
+publishedAt: "2026-11-30T06:50:59-03:00"
 cutoffAt: "2026-11-30T06:19:33-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - europa
