@@ -1,0 +1,127 @@
+{
+  "status": "READY",
+  "date": "2026-11-30",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "StarCharge conecta una batería de 1 GW en Mongolia Interior",
+        "deck": "El sistema LFP de 4 GWh incorpora formación de red para estabilizar un nodo con alta generación renovable. La operación comercial completa aún no tiene fecha pública.",
+        "development": "StarCharge informó el 27 de noviembre que conectó a la red un sistema de baterías de 1 GW y 4 GWh en Xilin Gol, Mongolia Interior. El proyecto reúne 800 gabinetes de 5 MWh con química de litio-ferrofosfato y capacidad de formación de red, una función que permite aportar referencia de voltaje y frecuencia sin depender de una central convencional. La empresa cifra la inversión en 3.000 millones de yuanes y sostiene que la instalación fue diseñada para entregar hasta 1 TWh al año. Comunicaciones del gobierno local sitúan una primera energización en agosto y una fase final de puesta en servicio en noviembre.\n\nEl anuncio confirma escala e integración eléctrica, pero deja datos relevantes pendientes. StarCharge no publicó el comprador de la energía, el proveedor de las celdas, el modelo de ingresos ni una fecha para la operación comercial completa. Tampoco existe todavía una verificación independiente del objetivo anual de descarga. El valor tecnológico está en probar control formador de red a escala de gigavatios en una zona con abundante generación eólica y solar. Los siguientes indicadores verificables serán la disponibilidad del sistema, sus ciclos efectivos, la energía entregada y la respuesta durante perturbaciones de la red.",
+        "anchor": "starcharge-bateria-formadora-red-mongolia-interior-2026",
+        "sources": [
+          {
+            "name": "StarCharge — anuncio del sistema de 1 GW y 4 GWh",
+            "url": "https://www.prnewswire.com/news-releases/starcharge-connects-1-gw4-gwh-lfp-battery-energy-storage-system-bess-to-grid-in-inner-mongolia-302951746.html"
+          },
+          {
+            "name": "List Solar — revisión independiente y antecedentes oficiales",
+            "url": "https://list.solar/news/starcharge-xilin-gol-1-gw-4-gwh-grid-forming-battery/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La CPI abre el juicio contra Rodrigo Duterte en La Haya",
+        "deck": "El expresidente filipino enfrenta cargos de asesinato y tentativa de asesinato como crímenes de lesa humanidad. La defensa niega responsabilidad.",
+        "development": "La Corte Penal Internacional abrió el 30 de noviembre en La Haya el juicio contra el expresidente filipino Rodrigo Duterte. La Sala de Primera Instancia III examina tres cargos que agrupan acusaciones de asesinato y tentativa de asesinato como crímenes de lesa humanidad, vinculados a hechos presuntamente cometidos entre 2013 y 2018. La Fiscalía sostiene que las muertes formaron parte de un ataque sistemático contra civiles en operaciones antidrogas. Duterte rechaza responsabilidad y su defensa disputa que haya existido la política criminal y el patrón alegados por la acusación. La apertura inicia la presentación de evidencia; no equivale a una determinación de culpabilidad.\n\nMás de 500 familiares de víctimas participan mediante representación legal, según antecedentes del tribunal. El proceso se desarrollará durante 2027 y el calendario conocido no anticipa una sentencia antes de 2028. Filipinas se retiró del Estatuto de Roma en 2019, pero la Corte sostiene que conserva jurisdicción sobre presuntos delitos cometidos mientras el país era Estado parte. Esa cuestión y la admisibilidad del caso han sido impugnadas por la defensa. Los hitos siguientes serán la declaración de testigos, el examen de documentos y las resoluciones de la sala sobre objeciones probatorias y procesales.",
+        "anchor": "cpi-juicio-rodrigo-duterte-la-haya-2026",
+        "sources": [
+          {
+            "name": "Corte Penal Internacional — información práctica de la apertura",
+            "url": "https://www.icc-cpi.int/news/opening-duterte-trial-30-november-2026-practical-information"
+          },
+          {
+            "name": "Corte Penal Internacional — expediente del caso Duterte",
+            "url": "https://www.icc-cpi.int/taxonomy/term/1526"
+          },
+          {
+            "name": "Reuters — apertura, posiciones y calendario del proceso",
+            "url": "https://www.reuters.com/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Codelco reconoce deterioros por US$4.820 millones",
+        "deck": "El ajuste sin salida de caja llevó a una pérdida neta de US$377 millones a septiembre. El EBITDA subió 80%, pese a una menor producción propia.",
+        "development": "Codelco informó el 27 de noviembre una pérdida neta de US$377 millones entre enero y septiembre de 2026, después de reconocer deterioros contables por US$4.820 millones. El ajuste se distribuyó entre Chuquicamata, Salvador y Gabriela Mistral y no implicó una salida de caja en el período. Antes de impuestos, la pérdida llegó a US$1.402 millones. La estatal explicó que revisó el valor recuperable de activos ante mayores costos, cambios en planes mineros y supuestos de largo plazo. También registró un ajuste de inventarios por US$123 millones. Son efectos contables que reducen el valor de los activos y el resultado, pero no equivalen por sí solos a un pago inmediato.\n\nLa operación mostró señales mixtas. El EBITDA alcanzó US$7.496 millones, 80% más que un año antes, y los aportes al Fisco subieron 57% a US$1.945 millones, favorecidos por mejores precios y resultados de asociaciones. En contraste, la producción propia cayó cerca de 9% a 853 mil toneladas y el costo directo C1 aumentó 10,1% a 237,9 centavos por libra. El próximo contraste será si los proyectos estructurales recuperan tonelaje y estabilizan costos. También será relevante observar cómo los deterioros modifican depreciaciones futuras, endeudamiento y capacidad de financiar inversiones sin asumir que el mayor EBITDA elimina esos riesgos.",
+        "anchor": "codelco-deterioros-activos-resultados-septiembre-2026",
+        "sources": [
+          {
+            "name": "Codelco — resultados enero-septiembre y ajuste contable",
+            "url": "https://www.codelco.com/prensa/2026/codelco-aumenta-sus-aportes-al-fisco-en-57-y-realiza-ajuste-contable"
+          },
+          {
+            "name": "Reuters — pérdida, deterioros y desempeño operacional",
+            "url": "https://www.reuters.com/business/energy/chiles-codelco-reports-14-billion-nine-month-loss-after-asset-write-downs-2026-11-30/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Sala Cuna Universal queda despachada para convertirse en ley",
+        "deck": "La reforma elimina el umbral de 20 trabajadoras y crea un fondo con aportes de empleadores, independientes y el Estado. La cobertura será gradual.",
+        "development": "El Congreso despachó el 25 de noviembre el proyecto de Sala Cuna Universal, que elimina el requisito del artículo 203 del Código del Trabajo que condicionaba el beneficio a empresas con veinte o más trabajadoras. La nueva cobertura incluye a madres, padres y personas cuidadoras dependientes, además de trabajadores independientes que cumplan las condiciones legales. El financiamiento se canalizará mediante un fondo con una cotización de 0,30% de las remuneraciones imponibles a cargo del empleador. Para los dependientes, el diseño compensa ese aporte con reducciones de 0,15 puntos en la cuenta individual de cesantía y 0,15 puntos en el Fondo de Cesantía Solidario. Los independientes aportarán el mismo 0,30%.\n\nEl Estado comprometió 11.631 UTM durante cada uno de los dos primeros años y un suplemento destinado al 60% de hogares de menores ingresos. La implementación será gradual durante cuatro años: las cotizaciones patronales comenzarán seis meses después de la publicación y los primeros beneficios, al año. El despacho legislativo no significa que toda la cobertura opere de inmediato; restan la promulgación, publicación y reglamentos. Los datos que permitirán evaluar la política serán el número de beneficiarios, la suficiencia del fondo, la disponibilidad de prestadores autorizados y la evolución del costo efectivo por prestación, distinguiendo esos resultados de las estimaciones utilizadas durante la tramitación.",
+        "anchor": "sala-cuna-universal-despacho-ley-noviembre-2026",
+        "sources": [
+          {
+            "name": "Ministerio del Trabajo — contenido y financiamiento de la reforma",
+            "url": "https://www.mintrab.gob.cl/sala-cuna-universal/"
+          },
+          {
+            "name": "Gobierno de Chile — despacho legislativo y aplicación gradual",
+            "url": "https://www.gob.cl/noticias/sala-cuna-universal-despachada-un-hito-historico-para-las-mujere/"
+          },
+          {
+            "name": "Diario Financiero — claves operativas de la reforma",
+            "url": "https://www.df.cl/economia-y-politica/laboral-personas/sala-cuna-universal-las-claves-de-la-reforma-que-cambia-el-acceso-y"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "El cobre pierde 18,6% en noviembre pese al rebote final",
+        "deck": "La serie diaria del Banco Central bajó de US$6,61 a US$5,38 por libra. El cierre semanal de Cochilco mostró una recuperación, sin revertir la caída mensual.",
+        "development": "El precio diario del cobre publicado por el Banco Central de Chile pasó de US$6,61 por libra el 2 de noviembre a US$5,38 el día 30, una caída de 18,6% entre ambas observaciones. La serie tocó US$5,27 durante el mes. En la última rueda semanal disponible, Cochilco registró un avance diario de 2,9% hasta US$5,58 por libra, señal de una recuperación parcial después del ajuste. Las cifras no son contradictorias: corresponden a referencias y fechas de cierre distintas. El rebote de una sesión reduce la pérdida reciente, pero no elimina el deterioro acumulado durante noviembre.\n\nPara Chile, la variación importa por su efecto gradual sobre ingresos de exportación, márgenes mineros, recaudación y tipo de cambio. No se traslada de forma automática ni inmediata porque las empresas venden con contratos, coberturas y calendarios diferentes, y porque los resultados fiscales dependen también de producción y costos. La caída mensual tampoco permite por sí sola atribuir una causa única: expectativas de demanda, inventarios, dólar y posiciones financieras pueden actuar al mismo tiempo. Los próximos indicadores serán los inventarios en bolsas de metales, las importaciones chinas, la producción local y la persistencia del rebote cuando aumente la liquidez al comenzar diciembre.",
+        "anchor": "cobre-caida-mensual-noviembre-rebote-final-2026",
+        "sources": [
+          {
+            "name": "Banco Central de Chile — precio diario de la libra de cobre",
+            "url": "https://si3.bcentral.cl/indicadoressiete/secure/Serie.aspx?gcode=LIBRA_COBRE"
+          },
+          {
+            "name": "Cochilco — mercado internacional del cobre, 23 al 27 de noviembre",
+            "url": "https://www.cochilco.cl/web/informe-del-mercado-internacional-del-cobre-semana-del-23-al-27-de-noviembre-de-2026/"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "La industria china sigue en contracción durante noviembre",
+        "deck": "El PMI manufacturero oficial subió una décima a 49,4, aún bajo el umbral de expansión. Las empresas pequeñas y los servicios mostraron mayor debilidad.",
+        "development": "El índice oficial de gerentes de compras de la industria china subió de 49,3 en octubre a 49,4 en noviembre, informó el 30 de noviembre la Oficina Nacional de Estadísticas. El resultado permaneció por segundo mes bajo 50 puntos, umbral que separa expansión y contracción en esta encuesta. La lectura fue desigual: las grandes empresas marcaron 49,6, las medianas 49,8 y las pequeñas 47,8. En contraste, la manufactura de alta tecnología alcanzó 50,9 y la fabricación de equipos 50,3. El dato muestra que algunos segmentos avanzaron, pero no compensaron la debilidad del conjunto industrial ni justifican interpretar una décima de mejora como una recuperación consolidada.\n\nLa actividad no manufacturera bajó a 49,7 y el índice compuesto quedó en 50,0, mientras las empresas reportaron demanda interna débil y costos elevados. Para los mercados, la combinación afecta expectativas sobre materias primas, utilidades regionales y posibles medidas de apoyo económico. El PMI es una encuesta de difusión: mide si más empresas ven mejora o deterioro, no el volumen exacto producido, y puede divergir de datos posteriores de actividad. Los siguientes contrastes serán el PMI privado, las exportaciones, la producción industrial y las ventas minoristas. También importará si la debilidad de las firmas pequeñas persiste frente al mejor desempeño relativo de los sectores tecnológicos.",
+        "anchor": "china-pmi-manufacturero-contraccion-noviembre-2026",
+        "sources": [
+          {
+            "name": "Oficina Nacional de Estadísticas de China — PMI de noviembre",
+            "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html"
+          },
+          {
+            "name": "Gobierno de China — resumen oficial de los índices PMI",
+            "url": "https://english.www.gov.cn/archive/statistics/202611/30/content_WS6b0d15f0c6d00ca5f9a0ea7c.html"
+          },
+          {
+            "name": "Reuters — demanda, costos y lectura de mercado",
+            "url": "https://www.reuters.com/markets/asia/chinas-factory-activity-remains-contraction-november-2026-11-30/"
+          }
+        ]
+      }
+    ]
+  }
+}
