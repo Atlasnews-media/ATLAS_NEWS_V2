@@ -29,12 +29,12 @@
       "topic": "Inteligencia artificial y selectividad bursátil",
       "thesis": "La inversión en inteligencia artificial conserva impulso real y acceso excepcional a capital, y ya se transmite desde comercio e inversión hacia crecimiento e inflación; en economías exportadoras de chips puede exigir tasas más altas antes de que la monetización final del ciclo quede plenamente demostrada.",
       "status": "confirmed",
-      "last_evidence": "El 26 de noviembre el Banco de Corea elevó su tasa desde 3,00% hasta 3,25%, revisó el crecimiento de 2027 desde 2,9% hasta 4,1% por el auge de semiconductores y proyectó inflación subyacente de 2,6% tanto en 2026 como en 2027.",
-      "effect": "Confirma que el ciclo de IA ya produce efectos macroeconómicos fuera de las empresas tecnológicas: exportaciones, inversión y demanda elevan el crecimiento, pero también estrechan el margen monetario. El impulso físico reduce el riesgo de una tesis puramente financiera sin resolver la concentración ni la rentabilidad final.",
+      "last_evidence": "El 1 de diciembre Corea del Sur informó que sus exportaciones de noviembre aumentaron 100,2% anual hasta un récord de US$121.640 millones: los semiconductores crecieron 264,9% y los computadores 410,3%. Los PMI manufactureros de Japón, Corea del Sur y Taiwán subieron a 53,6, 52,4 y 55,7, mientras el PMI oficial chino permaneció en 49,4.",
+      "effect": "Confirma que la demanda física por inteligencia artificial sobrevivió a la corrección bursátil de noviembre y ya sostiene producción y comercio a escala regional. La divergencia china y el riesgo de nuevas restricciones estadounidenses mantienen, sin embargo, la concentración y la selectividad del ciclo.",
       "base_scenario": "La inversión en IA continúa, sostiene exportaciones y capacidad manufacturera asiática y mantiene acceso selectivo a capital; los bancos centrales de economías beneficiadas retiran estímulo gradualmente, mientras proyectos dependientes de deuda, contratos circulares o nuevas emisiones enfrentan mayor costo de financiamiento.",
       "invalidate_if": "Una caída sostenida de pedidos de chips, revisiones fuertes a la baja de crecimiento e inversión, menor inflación y recortes de tasas debilitarían la transmisión macroeconómica; continuidad exportadora, ampliación sectorial y nuevos ajustes monetarios la reforzarían.",
-      "watch": "Exportaciones coreanas de semiconductores, crecimiento de 2027, inflación subyacente, próximas decisiones del Banco de Corea, gasto de capital de grandes tecnológicas, pedidos de servidores y memoria, ingresos y caja, crédito privado, spreads, garantías y volatilidad algorítmica.",
-      "last_publication": "/ediciones/2026-11-26-daily-corea-ia-tasas/"
+      "watch": "Exportaciones coreanas de semiconductores y computadores, PMI y pedidos de Japón, Corea del Sur, Taiwán y China, gasto de capital en centros de datos, regulación estadounidense, demanda de memoria y servidores, energía, ingresos y caja, crédito privado y spreads.",
+      "last_publication": "/ediciones/2026-12-01-daily-asia-chips-industria/"
     },
     {
       "id": "chile-inflation-activity-rates",
