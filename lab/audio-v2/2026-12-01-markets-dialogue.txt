@@ -1,0 +1,25 @@
+VOZ 1: La sesión muestra una divergencia importante. La demanda física por chips sigue fuerte, pero las bolsas tecnológicas devolvieron parte de sus avances mientras subían los Treasury, el dólar y el petróleo.
+VOZ 2: ¿Cómo se vio esa pérdida de impulso en Asia?
+VOZ 1: A las 06:14 GMT, el KOSPI de Corea del Sur subía 1,2%, después de haber llegado a ganar 3,3%. Taiwán avanzaba 1,0%, tras tocar 2,6%, y Japón ganaba 0,5%. Los datos de exportaciones y fábricas fueron positivos, pero el mercado no mantuvo toda la reacción inicial.
+VOZ 2: ¿Por qué importa que el alza se reduzca si los índices igual terminaron positivos?
+VOZ 1: Porque muestra que la demanda real por semiconductores no elimina las dudas de valoración. Las empresas pueden vender más chips y, al mismo tiempo, enfrentar una tasa de descuento más alta, financiamiento más caro y exigencias mayores sobre rentabilidad. El dato industrial apoya utilidades; el precio de la acción depende también de cuánto se pagó por adelantado.
+VOZ 2: China se movió en dirección contraria.
+VOZ 1: Sí. Hong Kong caía 0,7% y las grandes acciones de China continental, 0,9%. Esa dispersión coincide con la General: Corea, Japón y Taiwán crecen por exportaciones tecnológicas, mientras la manufactura oficial china sigue bajo el umbral de expansión. El mercado está diferenciando exportadores de chips de economías con demanda interna más débil.
+VOZ 2: ¿Los futuros estadounidenses confirmaban el movimiento?
+VOZ 1: No todavía. Los futuros del S&P 500 estaban planos. Eso significa que el rebote asiático debía probarse durante la sesión de contado en Wall Street, especialmente fuera de las grandes tecnológicas.
+VOZ 2: El freno más claro vino desde los bonos.
+VOZ 1: Exactamente. El rendimiento del Treasury a diez años subió hasta 5 puntos base y rozó 4,98%. El de dos años avanzó una magnitud similar hasta 4,78%. El mercado ya descuenta una subida de al menos un cuarto de punto de la Reserva Federal el 9 de diciembre.
+VOZ 2: Entonces una economía estadounidense fuerte puede ser una mala noticia para acciones.
+VOZ 1: Puede serlo si obliga a descontar más alzas en enero y marzo. Esa es la prueba de esta semana: si buenos datos laborales sostienen utilidades y apetito por riesgo, o si elevan las tasas lo suficiente para comprimir valoraciones. La respuesta puede ser distinta entre empresas con caja y proyectos que dependen de deuda.
+VOZ 2: ¿Qué estaba haciendo el dólar?
+VOZ 1: El índice dólar se mantenía cerca de 104,38, muy próximo a un máximo de veinte meses. El yen rondaba 159,92 por dólar, cerca del nivel 160 que algunos operadores asocian con mayor riesgo de intervención japonesa.
+VOZ 2: Y el petróleo sumó otra presión.
+VOZ 1: El Brent subía 2,0% a 92 dólares con 21 centavos por barril y el WTI 2,1% a 84 dólares con 13 centavos. El mercado reaccionó a nuevos incidentes contra tanqueros en Ormuz y ataques hutíes dirigidos a Arabia Saudita.
+VOZ 2: Pero las exportaciones del Golfo estaban mejorando. ¿No es contradictorio?
+VOZ 1: No. Hay dos fuerzas distintas. Una mayor oferta pesa sobre los contratos más lejanos y limita el alza estructural. Los ataques y la menor disponibilidad de tanqueros elevan la prima inmediata. Si los flujos continúan sin interrupciones, esa prima puede caer. Si los daños se vuelven operativos, puede aumentar.
+VOZ 2: ¿Cómo se transmite todo esto a Chile?
+VOZ 1: La demanda por chips puede apoyar el cobre, pero un dólar fuerte, petróleo más caro y tasas estadounidenses altas endurecen las condiciones financieras y elevan costos. Además, Nacional mostró que la producción minera chilena cayó en octubre, por lo que una señal externa favorable no se traduce automáticamente en mayor actividad local.
+VOZ 2: ¿Qué deberíamos observar durante el día?
+VOZ 1: Primero, si Corea y Taiwán recuperan las ganancias perdidas y si Wall Street amplía el rebote más allá de las megatecnológicas. Segundo, si el Treasury a diez años cruza 5% después de los datos JOLTS e ISM. Tercero, si el Brent sostiene la prima con tránsitos efectivos por Ormuz.
+VOZ 2: Entonces la lectura no es que el ciclo de chips terminó.
+VOZ 1: Al contrario, la demanda física sigue firme. La señal es que el mercado empieza a exigir que esa demanda compense tasas, energía y financiamiento más caros. La actividad resiste, pero el múltiplo ya no tiene el mismo margen.

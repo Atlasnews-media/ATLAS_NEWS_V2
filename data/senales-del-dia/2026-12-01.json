@@ -1,0 +1,127 @@
+{
+  "status": "READY",
+  "date": "2026-12-01",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Ohalo III lleva un sistema automatizado de cultivos a la EEI",
+        "deck": "La cámara de NASA probará riego, recuperación de agua y varios cultivos en microgravedad. El lanzamiento inicia la demostración; los resultados aún están pendientes.",
+        "development": "La misión de carga NG-25 despegó el 29 de noviembre con Ohalo III, una cámara que NASA define como su primer sistema operativo de producción de cultivos en el espacio. El equipo viaja en la nave Cygnus XL hacia la Estación Espacial Internacional y fue diseñado para cultivar lechuga, tomate, albahaca, mostaza y mizuna en ciclos compartidos. Su operación será mayormente automatizada y probará tecnologías de entrega y recuperación de agua, intercambio de aire y aprovechamiento del volumen. El objetivo inmediato es observar si esas funciones mantienen varios cultivos bajo microgravedad, no demostrar todavía una fuente autosuficiente de alimentos.\n\nEl experimento convierte un problema de soporte vital en una prueba de ingeniería medible. Las tripulaciones de misiones largas necesitarían reducir insumos, residuos y atención manual, mientras una cámara compacta debe controlar humedad, nutrientes y crecimiento sin la gravedad terrestre. NASA plantea que los datos también podrían orientar sistemas de agricultura vertical e interior, pero ese uso es una posibilidad de investigación y no un resultado comprobado. Los próximos hitos verificables serán la instalación en la estación, la activación del sistema y los datos sobre entrega de agua, volumen útil, salud de las plantas y desempeño de cada cultivo.",
+        "anchor": "ohalo-iii-cultivos-automatizados-estacion-espacial-2026",
+        "sources": [
+          {
+            "name": "NASA Science — misión NG-25 y experimento Ohalo III",
+            "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
+          },
+          {
+            "name": "NASA — lanzamiento y carga científica de NG-25",
+            "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+          },
+          {
+            "name": "Northrop Grumman — misión de reabastecimiento NG-25",
+            "url": "https://www.northropgrumman.com/what-we-do/space/missions/nasa-commercial-resupply-mission-ng-25"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Kim Jong Un inicia su primera visita de Estado a China",
+        "deck": "El líder norcoreano llegó a Beijing invitado por Xi Jinping. La agenda oficial contempla relaciones bilaterales y asuntos de interés común, sin resultados anunciados aún.",
+        "development": "Kim Jong Un llegó el 1 de diciembre a Beijing para una visita de Estado invitado por el presidente chino, Xi Jinping. La Cancillería china había anunciado el viaje el día anterior y señaló que ambos líderes abordarían las relaciones bilaterales y asuntos de interés común. Se trata de la primera visita de Kim formalmente designada como visita de Estado desde que asumió el poder en 2011. El programa contempla una ceremonia de bienvenida, conversaciones y un banquete. La llegada confirma el inicio del encuentro, pero todavía no existe un comunicado conjunto ni acuerdos públicos que permitan atribuir resultados concretos a la visita.\n\nEl viaje es el séptimo de Kim a China y su tercera reunión con Xi durante 2026, según el recuento de Reuters. Beijing sigue siendo el principal socio económico y diplomático de Pyongyang, mientras Corea del Norte también ha ampliado sus vínculos con Rusia. Esos antecedentes enmarcan la reunión, pero no permiten inferir por sí solos concesiones, compromisos de seguridad o cambios en política exterior. La evidencia siguiente será el contenido de las conversaciones, cualquier declaración conjunta y los acuerdos que las partes publiquen. Hasta entonces, el hecho verificable es la apertura de una visita de máximo nivel con una agenda oficial amplia.",
+        "anchor": "kim-jong-un-primera-visita-estado-china-2026",
+        "sources": [
+          {
+            "name": "Ministerio de Relaciones Exteriores de China — anuncio de la visita",
+            "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/lxjzh/202611/t20261130_12069900.html"
+          },
+          {
+            "name": "Xinhua — confirmación oficial y programa de la visita",
+            "url": "https://english.news.cn/20261130/614b0c6317144cc4a2b9b56deca14311/c.html"
+          },
+          {
+            "name": "Reuters — llegada, precedentes y contexto bilateral",
+            "url": "https://www.reuters.com/world/china/north-korean-leader-kim-makes-first-state-visit-china-after-15-years-power-2026-12-01/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Entel aprueba venta en Perú y dividendo de $2.100",
+        "deck": "Los accionistas respaldaron la operación con Millicom por un valor empresa de US$1.714 millones. El cierre y el primer pago siguen pendientes.",
+        "development": "La junta extraordinaria de Entel aprobó el 30 de noviembre la venta del 100% de Entel Perú y Americatel Perú a Millicom. La reunión tuvo un quórum de 94,96% y la transacción recibió el respaldo de acciones equivalentes a 85,76% del total emitido. El acuerdo asigna a las filiales un valor empresa de US$1.714 millones y Entel espera percibir US$1.383 millones netos. La compañía indicó que el primer pago, equivalente al 65% de ese monto neto, se realizará al cierre, previsto para los días siguientes. La aprobación societaria no equivale todavía a una operación cerrada ni a recursos recibidos.\n\nLos accionistas también aprobaron un dividendo de $2.100 por acción, con cargo a utilidades acumuladas a septiembre de 2026 y pago desde el 2 de febrero de 2027. Entel señaló que usará los recursos para reducir deuda y concentrar inversiones en Chile, incluidos los negocios móvil, de internet hogar y digital. La empresa había estimado una utilidad extraordinaria cercana a $98.000 millones al anunciar el acuerdo, cifra que puede variar con los ajustes finales. Los próximos hitos verificables serán el cierre, el primer desembolso, el efecto efectivo sobre deuda y el calendario del dividendo.",
+        "anchor": "entel-aprueba-venta-peru-dividendo-2100-2026",
+        "sources": [
+          {
+            "name": "Entel — aprobación de venta y dividendo por la junta",
+            "url": "https://informacioncorporativa.entel.cl/comunicados-de-prensa/accionistas-de-entel-aprueban-venta-de-operacion-en-peru-y-dividendo-de-dollar-2100-por-accion"
+          },
+          {
+            "name": "Diario Financiero — términos y votación de la operación",
+            "url": "https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "CMF abre estudio de costos para el Sistema de Finanzas Abiertas",
+        "deck": "El regulador recibirá antecedentes hasta el 25 de enero para definir costos incrementales y umbrales de uso. La convocatoria no fija cobros ni una regla final.",
+        "development": "La Comisión para el Mercado Financiero abrió el 30 de noviembre una convocatoria para recibir estudios técnicos y económicos sobre los costos incrementales directos del Sistema de Finanzas Abiertas. Los trabajos deberán ser elaborados por instituciones técnicas reconocidas, presentarse en español y entregarse hasta el 25 de enero de 2027. La CMF usará esos antecedentes como insumo para el Anexo 4 de la Norma de Carácter General 514, que debe definir qué costos pueden ser reembolsados y desde qué volúmenes de solicitudes se aplicarán. La convocatoria recopila evidencia; no establece por sí misma tarifas, montos ni una decisión normativa definitiva.\n\nLa Ley Fintec dispone como regla general que el intercambio de información dentro del sistema no genere cobros al cliente o al proveedor que consulta datos. Sin embargo, permite reembolsar costos incrementales directos cuando el número de solicitudes supere un umbral determinado por la CMF. Por eso, la forma de medir capacidad, volumen y costo operativo incidirá en la implementación del sistema para bancos, emisores, plataformas y otros participantes. Los hitos siguientes serán la recepción y publicación de antecedentes, la propuesta concreta del regulador y el procedimiento normativo correspondiente. Hasta entonces, cualquier cifra de cobro sería una estimación y no una obligación vigente.",
+        "anchor": "cmf-estudio-costos-sistema-finanzas-abiertas-2026",
+        "sources": [
+          {
+            "name": "CMF — convocatoria para estudios de costos del SFA",
+            "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115287.html"
+          },
+          {
+            "name": "Biblioteca del Congreso Nacional — artículo 25 de la Ley Fintec",
+            "url": "https://www.leychile.cl/leychile/Navegar?idNorma=1187323&idParte=10393566"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Bonos en UF concentran la preferencia ante diciembre",
+        "deck": "Una encuesta a operadores favorece instrumentos reajustables de uno a cinco años, mientras las tasas nominales a cinco y diez años cierran cerca de 6%.",
+        "development": "Los bonos del Tesoro en pesos cerraron noviembre con rendimientos de 5,90% a cinco años y 6,04% a diez años, mientras sus equivalentes en UF marcaron 2,53% y 2,74%, respectivamente, según los indicadores de renta fija publicados por El Mercurio Inversiones. En una encuesta de Bloomberg a 16 participantes, nueve anticiparon que las tasas nominales subirían durante diciembre y 82% recomendó preferir instrumentos en UF. Dentro de ese grupo, la mayor inclinación estuvo en vencimientos de uno a cinco años. Son precios observados y opiniones de mercado distintas: las tasas corresponden al cierre, mientras la encuesta expresa posicionamiento y no garantiza el movimiento futuro.\n\nLa diferencia entre ambas curvas muestra cuánto rendimiento adicional exige el mercado en pesos frente a una obligación reajustada por inflación, aunque no debe leerse como un pronóstico exacto de inflación. La misma encuesta indicó que 80% esperaba que el Banco Central mantuviera la tasa de política monetaria en su reunión del 15 de diciembre. El contraste relevante será entre esa expectativa y la decisión efectiva, junto con los próximos datos de precios y actividad. También importará si la preferencia por UF se traduce en demanda y compresión de rendimientos o si las tasas nominales continúan subiendo. La señal, por ahora, es un posicionamiento defensivo en la curva local, no una certeza sobre el cierre del mes.",
+        "anchor": "bonos-uf-preferencia-curva-local-diciembre-2026",
+        "sources": [
+          {
+            "name": "Diario Financiero/Bloomberg — encuesta y expectativas de renta fija",
+            "url": "https://www.df.cl/mercados/renta-fija/traders-ven-subida-de-tasas-en-bonos-nominales-tras-debil-peso"
+          },
+          {
+            "name": "Banco Central de Chile — tasas de bonos en UF a cinco años",
+            "url": "https://si3.bcentral.cl/siete/ES/Siete/Cuadro/CAP_TASA_INTERES/MN_TASA_INTERES_09/TMS_16?idSerie=F022.BUF.TIS.AN05.UF.Z.D"
+          },
+          {
+            "name": "El Mercurio Inversiones — indicadores de renta fija local",
+            "url": "https://www.elmercurio.com/inversiones/indicadores/rentafija.aspx"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "ETF de bitcoin registran salida récord en noviembre",
+        "deck": "Los fondos al contado de Estados Unidos acumularon retiros netos por US$5.780 millones hasta el 27 de noviembre, tras ocho sesiones consecutivas de salidas.",
+        "development": "Los fondos cotizados de bitcoin al contado en Estados Unidos registraron salidas netas por US$389 millones el 27 de noviembre, su octava sesión consecutiva con retiros, según datos de Farside Investors. Con esa jornada, el flujo de noviembre llegó a US$5.780 millones negativos y superó el récord mensual anterior. BlackRock IBIT explicó US$327,2 millones de la salida del viernes. La cifra mensual está calculada hasta el día 27: la tabla de Farside aún no mostraba un flujo definitivo para el 30 de noviembre al momento de la revisión, por lo que no corresponde tratarla como un cierre final inmutable.\n\nEl movimiento coincidió con un bitcoin cercano a US$59.300 el 30 de noviembre y una caída mensual aproximada de 23%, la más pronunciada desde junio de 2022, de acuerdo con CoinDesk. En el mercado de opciones de Deribit, el volumen de puts para vencimientos hasta el 11 de diciembre casi duplicó al de calls, otra señal de demanda por protección bajista. Ninguno de esos datos demuestra por sí solo una causa única para la caída. Los siguientes contrastes serán el flujo final de noviembre, si termina la secuencia de retiros y cómo cambian el precio y la cobertura cuando se publiquen nuevas jornadas completas.",
+        "anchor": "etf-bitcoin-salidas-record-noviembre-2026",
+        "sources": [
+          {
+            "name": "Farside Investors — flujos diarios de ETF de bitcoin",
+            "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+          },
+          {
+            "name": "CoinDesk — flujo mensual, precio y mercado de opciones",
+            "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts"
+          }
+        ]
+      }
+    ]
+  }
+}
