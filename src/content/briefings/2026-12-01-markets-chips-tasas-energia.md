@@ -1,11 +1,11 @@
 ---
 title: "Los chips avanzan, pero tasas y petróleo frenan la apuesta por riesgo"
 summary: "Las acciones tecnológicas asiáticas subieron con menor impulso que al inicio, mientras Treasury, dólar y petróleo avanzaron. La demanda física por chips resiste, pero el costo de capital y la energía limitan la expansión del múltiplo."
-publishedAt: "2026-12-01T06:18:10-03:00"
+publishedAt: "2026-12-01T06:52:08-03:00"
 cutoffAt: "2026-12-01T06:17:03-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - semiconductores

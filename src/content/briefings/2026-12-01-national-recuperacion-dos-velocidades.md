@@ -1,11 +1,11 @@
 ---
 title: "La caída industrial revela una recuperación chilena cada vez más desigual"
 summary: "La producción industrial bajó 3,3% anual en octubre y el comercio mayorista retrocedió 6,3%, mientras el minorista creció 1,7%. La brecha concentra la debilidad en cobre, refinación y demanda de equipos."
-publishedAt: "2026-12-01T06:16:15-03:00"
+publishedAt: "2026-12-01T06:52:08-03:00"
 cutoffAt: "2026-12-01T06:15:22-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - industria

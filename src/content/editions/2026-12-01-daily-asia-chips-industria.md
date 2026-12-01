@@ -1,11 +1,11 @@
 ---
 title: "Los chips sostienen la industria asiática, pero China sigue rezagada"
 summary: "Corea del Sur duplicó sus exportaciones y Japón, Corea y Taiwán ampliaron su actividad manufacturera por la demanda de semiconductores. China mantiene una brecha entre producción y pedidos internos."
-publishedAt: "2026-12-01T05:59:43-03:00"
+publishedAt: "2026-12-01T06:52:08-03:00"
 cutoffAt: "2026-12-01T05:58:56-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - asia
   - semiconductores
