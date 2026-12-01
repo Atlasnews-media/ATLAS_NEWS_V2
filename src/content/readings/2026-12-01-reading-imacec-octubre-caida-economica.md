@@ -24,6 +24,8 @@ El dato central de esta edición extraordinaria es la magnitud de la contracció
 
 La serie desestacionalizada del Imacec disminuyó **0,1% respecto de septiembre** y **2,0% en doce meses**. Octubre tuvo **un día hábil menos** que el mismo mes de 2025, un factor de calendario que debe considerarse al interpretar el contraste anual.
 
+## Tesis principal
+
 ## Minería: la principal incidencia, no la única explicación
 
 La minería registró una disminución de **7,2% anual**, el retroceso más pronunciado entre los grandes componentes de actividad informados por el Banco Central. El deterioro de la producción cuprífera constituye el principal arrastre del indicador agregado.
@@ -33,6 +35,8 @@ La interpretación requiere una distinción: **caída de la producción de cobre
 También es relevante el contraste mensual: la minería **creció 6,2% desestacionalizado** respecto de septiembre, pese a su fuerte caída en doce meses. Por tanto, el resultado interanual negativo no significa que todos los componentes mineros continuaran deteriorándose frente al mes inmediatamente anterior.
 
 Entre los antecedentes que merecen seguimiento figuran las interrupciones productivas transitorias y factores de mayor persistencia, como la ley del mineral. Sin desagregar cada faena y su incidencia, no corresponde asignar un porcentaje específico de la caída nacional a una causa minera particular.
+
+## Por qué fue seleccionada
 
 ## La señal que va más allá del cobre
 
@@ -54,6 +58,8 @@ El desglose sectorial del Banco Central revela lo siguiente:
 La industria manufacturera combinó una contracción **interanual de 4,8%** con una disminución mensual desestacionalizada de **3,2%**. El comercio retrocedió **1,8% anual** y **1,2% mensual**, mientras que los servicios bajaron **0,7% anual** y **0,3% mensual**. Estas cifras no permiten restar porcentajes sectoriales para calcular su contribución exacta al Imacec: los sectores tienen ponderaciones diferentes.
 
 Los indicadores de producción y ventas publicados previamente por el Instituto Nacional de Estadísticas habían anticipado presiones adicionales. Entre los factores discutidos por analistas aparecen las mantenciones industriales, el menor dinamismo del comercio mayorista y perturbaciones operativas. Son explicaciones parciales que deben diferenciarse de la evidencia directamente medida por el Imacec.
+
+## Contexto y límites
 
 ## Factores transitorios y señales de persistencia
 
