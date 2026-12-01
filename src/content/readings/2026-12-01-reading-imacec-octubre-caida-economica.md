@@ -1,8 +1,8 @@
 ---
 title: "Imacec de octubre cae 1,7%: minería lidera la contracción, pero el deterioro alcanza a otros sectores"
 summary: "El Imacec retrocedió 1,7% anual en octubre de 2026. La minería fue el principal factor, pero el comercio, la industria y los servicios también cayeron; la actividad no minera bajó 1,0%."
-publishedAt: "2026-12-01T08:51:16-03:00"
-status: "draft"
+publishedAt: "2026-12-01T08:54:26-03:00"
+status: "published"
 tags:
   - contingencia
   - chile
