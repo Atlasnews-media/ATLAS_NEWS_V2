@@ -3,14 +3,14 @@
     {
       "id": "oil-geopolitics-inflation",
       "topic": "Petróleo, geopolítica e inflación",
-      "thesis": "La contención declarada entre Estados Unidos e Irán no equivale a desescalada: ataques recurrentes ya alcanzan tanqueros en Ormuz, infraestructura civil en Bahréin y objetivos energéticos sauditas reclamados por los hutíes, extendiendo el riesgo físico sobre energía, seguros y comercio.",
+      "thesis": "La confrontación entre Estados Unidos e Irán mantiene un riesgo físico y medible en Ormuz: incidentes repetidos sobre tanqueros y flujos petroleros inferiores a los niveles previos amplían la exposición de energía, seguros, comercio e inflación.",
       "status": "confirmed",
-      "last_evidence": "Entre el 18 y el 21 de noviembre UKMTO registró tres tanqueros alcanzados cerca de Ormuz, incluido uno con incendio y otro con un tripulante desaparecido; el 22 informó otro incidente con fuerzas militares en el Golfo de Omán. Bahréin atribuyó a Irán daños e incendio en una instalación industrial civil y los hutíes afirmaron un impacto directo sobre la refinería saudita de Rabigh, sin confirmación independiente ni evaluación de daños.",
-      "effect": "Confirma la expansión anticipada desde bases y cuellos de botella hacia navegación comercial e infraestructura civil. La frecuencia de impactos ya crea riesgo operativo verificable, aunque la reclamación sobre Rabigh todavía no permite afirmar pérdida de capacidad de refinación.",
-      "base_scenario": "Persisten ataques de baja y mediana intensidad contra navegación e infraestructura del Golfo sin cierre completo de Ormuz; los flujos continúan con mayores costos de seguridad, seguros y capacidad ociosa, mientras las afirmaciones sobre refinerías requieren verificación caso a caso.",
-      "invalidate_if": "Una reducción sostenida de incidentes, tránsito normal, ausencia de daños y acuerdos verificables debilitarían la tesis; nuevos impactos confirmados sobre puertos, refinerías, oleoductos, tripulaciones o cierres efectivos de rutas la reforzarían.",
-      "watch": "Atribución y daños de los incidentes UKMTO, situación de Rabigh, objetivo industrial en Bahréin, respuesta estadounidense e iraní, tránsito y seguros en Ormuz y mar Rojo, infraestructura saudita, capacidad de refinación, OPEC+ del 29 de noviembre y transmisión a inflación.",
-      "last_publication": "/ediciones/2026-11-23-daily-golfo-tanqueros-refineria/"
+      "last_evidence": "Irán afirmó el 2 de diciembre que cinco tanqueros tocaron minas durante el martes, aunque no identificó las naves y los reportes marítimos independientes no confirmaron todos los casos. Como antecedente histórico, Kpler registró cinco buques de carga el 15 de agosto y ninguno el 16, frente a 31 el fin de semana previo; esos datos no describen diciembre. La EIA estimó que el flujo petrolero por Ormuz fue de 9,1 millones de barriles diarios en el tercer trimestre, muy por debajo de 21,6 millones a fines de 2025.",
+      "effect": "Refuerza la tesis de riesgo operativo, pero no permite atribuir a los incidentes de diciembre una nueva caída del tráfico. La reducción del flujo trimestral frente a 2025 documenta una restricción estructural; la atribución específica a minas continúa sin verificación independiente completa.",
+      "base_scenario": "Ormuz mantiene un riesgo de operación intermitente, con rutas autorizadas por Irán, transpondedores apagados e incidentes recurrentes; inventarios, oleoductos alternativos y desvíos amortiguan sólo una parte del shock si la navegación vuelve a restringirse.",
+      "invalidate_if": "Una normalización sostenida del tránsito, caída verificable de incidentes y un acuerdo que reabra rutas debilitarían la tesis; nuevos daños confirmados, víctimas, cierres prolongados o menor flujo físico la reforzarían.",
+      "watch": "Identidad y estado de los tanqueros, avisos de UKMTO y agencias marítimas, atribución de minas o proyectiles, tránsito Kpler y Vortexa, rutas aprobadas por Irán, respuesta de Estados Unidos, inventarios, oleoductos alternativos, seguros, fletes y transmisión a inflación.",
+      "last_publication": "/ediciones/2026-12-02-daily-ormuz-restriccion-comercio-energetico/"
     },
     {
       "id": "us-employment-fed-rates",

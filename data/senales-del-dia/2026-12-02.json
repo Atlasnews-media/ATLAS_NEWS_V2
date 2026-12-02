@@ -1,0 +1,131 @@
+{
+  "status": "READY",
+  "date": "2026-12-02",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "CellGemma predice respuestas celulares para priorizar terapias",
+        "deck": "El modelo abierto de Google DeepMind simula cambios génicos ante fármacos y blancos biológicos. Una combinación para CAR T fue validada en laboratorio, no en pacientes.",
+        "development": "Google DeepMind presentó el 1 de diciembre CellGemma, un modelo abierto diseñado para predecir cómo responden células humanas a fármacos, modificaciones genéticas y otras intervenciones. El sistema representa cada célula como una secuencia de genes activos y reserva tokens completos para cerca de 20.000 genes humanos, en vez de fragmentar sus nombres. También incorpora la estructura molecular de compuestos y redes de proteínas para estimar respuestas ante tratamientos nuevos. Su salida se concentra en los genes que aumentan o disminuyen frente a la respuesta promedio, lo que permite ordenar miles de candidatos antes de llevarlos al laboratorio.\n\nEn una colaboración con la Universidad de Pensilvania, el modelo priorizó pequeñas moléculas capaces de elevar GPNMB en células tumorales resistentes; el pretratamiento permitió que células CAR T dirigidas a ese marcador eliminaran el tumor en pruebas de laboratorio. Ese resultado valida una predicción experimental concreta, pero no demuestra seguridad, eficacia clínica ni beneficio en pacientes. CellGemma se publicó con licencia Apache 2.0 y pesos disponibles para investigación local. Los próximos hitos verificables serán la reproducción independiente, la validación en más tipos celulares y la comparación con métodos existentes antes de cualquier estudio clínico.",
+        "anchor": "cellgemma-respuesta-celular-terapias-modelo-abierto-2026",
+        "sources": [
+          {
+            "name": "Google DeepMind — presentación y validación de CellGemma",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+          },
+          {
+            "name": "Google DeepMind y socios académicos — informe técnico de CellGemma",
+            "url": "https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La UE acuerda una aplicación voluntaria de viaje digital",
+        "deck": "El sistema permitirá enviar una copia digital del pasaporte antes de cruzar fronteras Schengen. El acuerdo es provisional y no elimina el documento físico.",
+        "development": "La presidencia del Consejo de la Unión Europea y representantes del Parlamento Europeo alcanzaron el 1 de diciembre un acuerdo provisional para crear una aplicación gratuita de viaje digital. Ciudadanos de la UE y de terceros países con documentos compatibles podrán generar una credencial digital con los datos de su pasaporte o documento de identidad y enviarla antes del viaje a las autoridades fronterizas. El uso será voluntario y los viajeros deberán seguir portando el pasaporte físico al cruzar una frontera exterior del espacio Schengen. La aplicación permitirá controles documentales preliminares, pero la consulta final de bases de seguridad seguirá realizándose en el paso fronterizo.\n\nEl diseño incorpora consentimiento para el tratamiento de datos y busca facilitar la verificación de autenticidad e integridad de los documentos. También podrá conectarse con el sistema de entradas y salidas, solicitudes digitales de visa y, cuando corresponda, ETIAS. La agencia eu-LISA deberá desarrollar la infraestructura, por lo que el acuerdo no implica una aplicación disponible de inmediato. El texto aún necesita el respaldo formal del Consejo y del Parlamento, revisión jurídico-lingüística y adopción definitiva. Los siguientes hitos serán el texto final, su entrada en vigor, el calendario de desarrollo y las salvaguardas operativas que se apliquen a los datos.",
+        "anchor": "union-europea-acuerdo-aplicacion-viaje-digital-2026",
+        "sources": [
+          {
+            "name": "Consejo de la Unión Europea — acuerdo provisional de viaje digital",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/eu-agrees-on-digital-travel-system-to-make-travel-easier-and-enhance-security-at-borders/"
+          },
+          {
+            "name": "Parlamento Europeo — expediente legislativo 2024/0670(COD)",
+            "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024%2F0670%28COD%29"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "CMPC cierra venta forestal en Argentina por US$170 millones",
+        "deck": "La compañía recibió el precio por dos filiales con 94 mil hectáreas. Los ajustes dejaron un efecto positivo de US$7 millones después de impuestos.",
+        "development": "Empresas CMPC informó el 1 de diciembre que cerró la venta de Forestal Bosques del Plata y Forestal Timbauva al Grupo Faro Verde por US$170 millones. Con el cierre se transfirió el 100% de ambas sociedades y CMPC recibió el precio acordado. Los activos suman cerca de 94.000 hectáreas en Corrientes y Misiones, de las cuales aproximadamente 65.000 son superficie productiva. Después de los ajustes por capital de trabajo y deuda neta, la operación generó un efecto positivo estimado de US$7 millones después de impuestos en los resultados consolidados. La compañía había anunciado el acuerdo el 16 de noviembre; la novedad es su materialización y el ingreso de los fondos.\n\nLas filiales vendidas constituían la operación forestal de CMPC en Argentina, pero la empresa mantendrá presencia en ese país a través de Softys. El cierre forma parte de una revisión de activos que también incluye ventas anunciadas en Chile, aunque esas operaciones conservan calendarios y condiciones propios y no deben tratarse como ingresos ya realizados. Para evaluar el efecto financiero importará observar el destino de la liquidez, la evolución del endeudamiento y el impacto en resultados del cuarto trimestre. También será relevante verificar el cierre separado de las demás desinversiones y cualquier reasignación de capital hacia celulosa, forestal integrada o productos de consumo.",
+        "anchor": "cmpc-cierra-venta-forestal-argentina-2026",
+        "sources": [
+          {
+            "name": "CMPC Investor Relations — hecho esencial del 1 de diciembre",
+            "url": "https://ir.cmpc.com/noticias"
+          },
+          {
+            "name": "Lesprom — cierre, precio y efecto después de impuestos",
+            "url": "https://www.lesprom.com/en/news/CMPC_completes_170_million_sale_of_Argentina_forestry_unit_125547/"
+          },
+          {
+            "name": "CMPC — alcance de los activos y comprador de la operación",
+            "url": "https://www.cmpc.com/cmpc-concreta-venta-de-su-operacion-forestal-en-argentina-por-us170-millones/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "CMF consulta reglas para contrapartes centrales extranjeras",
+        "deck": "La propuesta fija requisitos de autorización, equivalencia y cooperación supervisora. El proceso recibe comentarios hasta el 29 de diciembre y aún no es norma final.",
+        "development": "La Comisión para el Mercado Financiero abrió el 1 de diciembre una consulta pública sobre los requisitos para reconocer entidades de contraparte central extranjeras. Estas infraestructuras se interponen entre compradores y vendedores de contratos financieros, asumen el riesgo de contraparte y facilitan la compensación multilateral. La propuesta exige que la entidad esté autorizada y sometida a supervisión especial en su jurisdicción, que su marco regulatorio sea calificado como equivalente al chileno y que exista un acuerdo de cooperación o memorándum de entendimiento entre la CMF y la autoridad extranjera competente. El período para enviar comentarios termina el 29 de diciembre.\n\nEl proyecto implementa el Título VIII de la Ley 20.345, incorporado por la Ley 21.641 de resiliencia financiera. También contempla continuidad para reconocimientos ya otorgados y reemplaza el régimen de equivalencia de la Circular 2.311 mediante una adecuación al Capítulo 21-6 de la Recopilación Actualizada de Normas de Bancos. La medida puede incidir en cómo bancos y otros participantes chilenos compensan derivados con infraestructuras extranjeras, pero la consulta no concede reconocimientos ni modifica obligaciones de manera inmediata. Los próximos hitos serán los comentarios recibidos, eventuales cambios al texto y la publicación de la norma definitiva por la CMF.",
+        "anchor": "cmf-consulta-contrapartes-centrales-extranjeras-2026",
+        "sources": [
+          {
+            "name": "CMF — apertura y contenido de la consulta pública",
+            "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115335.html"
+          },
+          {
+            "name": "CMF — informe normativo y evaluación de impacto",
+            "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2026120191&seq=1"
+          },
+          {
+            "name": "CMF — registro de normativa en consulta y plazo",
+            "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Dipres mantiene ventas de hasta US$1.000 millones por semana",
+        "deck": "El programa de diciembre incorpora oferta fiscal al mercado cambiario. El peso cerró cerca de $1.028 por dólar, pero el máximo anunciado no garantiza ventas efectivas.",
+        "development": "La Dirección de Presupuestos informó que durante diciembre podrá liquidar hasta US$1.000 millones semanales mediante operaciones bilaterales con contrapartes financieras habilitadas. El organismo publicará los resultados diarios y advirtió que el monto puede cambiar por necesidades de financiamiento o por condiciones de mercado. El 1 de diciembre el Tesoro vendió US$50 millones a un precio promedio de $1.033,25, según el registro oficial procesado por Pauta Financiera. En el mercado local, el dólar terminó alrededor de $1.028,6, una caída diaria cercana a $5. El anuncio añadió oferta esperada de divisas, aunque el movimiento de una jornada no permite aislar su efecto de otros factores.\n\nEl límite semanal es una capacidad máxima y no un compromiso de vender la totalidad. Entre octubre y noviembre las liquidaciones fiscales ya habían aumentado la presencia del Tesoro en el mercado, por lo que el impacto dependerá del monto ejecutado, el calendario y la demanda privada por dólares. También pueden influir las tasas internacionales, exportaciones, importaciones y cobertura de empresas, sin que una sola variable explique el tipo de cambio. Los datos a observar serán las publicaciones diarias de Dipres, el precio promedio de cada operación y la reacción del mercado cuando las ventas efectivas difieran del techo anunciado.",
+        "anchor": "dipres-ventas-dolares-diciembre-mercado-local-2026",
+        "sources": [
+          {
+            "name": "Dipres — programa y resultados diarios de venta de dólares",
+            "url": "https://www.dipres.gob.cl/598/w3-propertyvalue-25351.html"
+          },
+          {
+            "name": "Pauta Financiera — liquidación efectiva y cierre cambiario",
+            "url": "https://pautafinanciera.cl/noticias/dolar-cae-a-1027-hacienda-vendera-hasta-us1000-millones-semanales-en-diciembre-cobre-rebota"
+          },
+          {
+            "name": "Emol — cierre del dólar bajo $1.030",
+            "url": "https://www.emol.com/noticias/Economia/2026/12/01/1218750/dolar-cierre-bajo-1030-martes.html"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Pakistán eleva a 1,5 millones de toneladas su licitación de trigo",
+        "deck": "La estatal TCP casi duplicó el volumen de una licitación internacional y recibirá ofertas el 3 de diciembre. El precio y la cantidad adjudicada siguen abiertos.",
+        "development": "La Trading Corporation of Pakistan amplió el 28 de noviembre su licitación internacional de trigo desde 800.000 hasta 1,5 millones de toneladas, con una tolerancia de 10%. El nuevo calendario contempla hasta treinta cargamentos de al menos 50.000 toneladas: quince deberán zarpar entre el 20 de diciembre y el 3 de enero, y otros quince entre el 4 y el 15 de enero. Toda la cantidad adjudicada tendría que llegar a Karachi o Gwadar a más tardar el 15 de febrero. Las ofertas se recibirán hasta el 3 de diciembre a las 11:00 de Karachi y se abrirán treinta minutos después.\n\nLa ampliación introduce una fuente material de demanda en el mercado de trigo, pero una licitación no equivale todavía a una compra cerrada. Pakistán puede adjudicar sólo parte del volumen y los precios dependerán de origen, flete y disponibilidad de buques con grúas propias, requisito incorporado en el corrigendo. El trigo de Chicago subió 1,3% el 30 de noviembre, apoyado por la mayor solicitud pakistaní y dificultades en embarques del mar Negro, según Reuters. Los próximos datos verificables serán las ofertas recibidas, las adjudicaciones, los precios CFR y el origen efectivo de los cargamentos.",
+        "anchor": "pakistan-amplia-licitacion-trigo-uno-cinco-millones-2026",
+        "sources": [
+          {
+            "name": "Gobierno de Pakistán — corrigendo oficial de la licitación",
+            "url": "https://epms.ppra.gov.pk/pdf?file=YWR2ZXJ0aXNlbWVudF9kb2NzL0NPUlJJR0VORFVNX0lOXzNSRF9XSEVBVF9URU5ERVJfLV8yOC0xMS0yMDI2LTIucGRm"
+          },
+          {
+            "name": "Business Recorder/Reuters — precio del trigo y demanda de la licitación",
+            "url": "https://www.brecorder.com/news/amp/40451446"
+          },
+          {
+            "name": "PPRA Pakistán — ficha pública del proceso de compra",
+            "url": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000080700E"
+          }
+        ]
+      }
+    ]
+  }
+}
