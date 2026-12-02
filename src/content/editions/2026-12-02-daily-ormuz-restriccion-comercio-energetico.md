@@ -27,15 +27,15 @@ featured: false
 demo: false
 highlights:
   - label: "Irán afirma que cinco tanqueros tocaron minas en Ormuz"
-    text: "La Guardia Revolucionaria atribuyó cinco incidentes del martes a minas en rutas que Teherán considera no autorizadas, sin identificar las naves ni aportar una evaluación completa de daños."
+    text: "La Guardia Revolucionaria atribuyó cinco incidentes a minas en rutas no autorizadas, sin identificar naves ni detallar todos los daños."
   - label: "El tráfico de carga por el estrecho casi se detuvo"
     text: "Kpler registró cinco buques de carga el sábado y ninguno el domingo, frente a 31 el fin de semana anterior y más de 130 tránsitos diarios antes de la guerra."
   - label: "Los reportes marítimos no confirman todos los incidentes"
     text: "UKMTO y otras agencias han documentado menos casos que Irán y varios fueron descritos como impactos de proyectiles desconocidos, no como minas verificadas."
   - label: "El bloqueo ya restringe físicamente una ruta energética clave"
-    text: "La EIA estimó 9,1 millones de barriles diarios por Ormuz en el tercer trimestre, una recuperación frente al segundo trimestre pero muy por debajo de fines de 2025."
+    text: "La EIA estimó 9,1 millones de barriles diarios por Ormuz en el tercer trimestre, muy por debajo de los 21,6 millones de fines de 2025."
   - label: "Asia concentra la mayor exposición al cierre de Ormuz"
-    text: "Los principales destinos del crudo y condensado que cruzan el estrecho son economías asiáticas, mientras las rutas alternativas sólo pueden sustituir una fracción del volumen."
+    text: "China, India, Japón y Corea del Sur concentran la exposición, mientras las rutas alternativas sólo sustituyen una parte del volumen."
 ---
 
 ## Hecho central
