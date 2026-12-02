@@ -28,8 +28,8 @@ demo: false
 highlights:
   - label: "Irán afirma que cinco tanqueros tocaron minas en Ormuz"
     text: "La Guardia Revolucionaria atribuyó cinco incidentes a minas en rutas no autorizadas, sin identificar naves ni detallar todos los daños."
-  - label: "El tráfico de carga por el estrecho casi se detuvo"
-    text: "Kpler registró cinco buques de carga el sábado y ninguno el domingo, frente a 31 el fin de semana anterior y más de 130 tránsitos diarios antes de la guerra."
+  - label: "El antecedente de agosto mostró una fuerte caída del tráfico"
+    text: "Kpler registró cinco buques de carga el 15 de agosto y ninguno el 16, frente a 31 el fin de semana previo; son cifras históricas, no de diciembre."
   - label: "Los reportes marítimos no confirman todos los incidentes"
     text: "UKMTO y otras agencias han documentado menos casos que Irán y varios fueron descritos como impactos de proyectiles desconocidos, no como minas verificadas."
   - label: "El bloqueo ya restringe físicamente una ruta energética clave"
@@ -44,12 +44,12 @@ El estrecho de Ormuz pasó de un bloqueo militar y ataques recurrentes a una res
 
 La atribución no está verificada de manera independiente. Las autoridades iraníes no identificaron las naves, sus banderas ni la situación de todas las tripulaciones. UK Maritime Trade Operations ha registrado durante las últimas semanas ataques e incendios alrededor del estrecho, pero varios avisos describen impactos de proyectiles desconocidos y las agencias marítimas han reportado menos incidentes que los anunciados por Irán. Esa diferencia obliga a separar dos conclusiones: no puede afirmarse que cinco minas hayan sido confirmadas, pero sí existe un deterioro sostenido de la seguridad de navegación.
 
-La señal más material proviene del tráfico. Datos de Kpler citados por Reuters mostraron que sólo cinco buques de carga cruzaron el estrecho el sábado y ninguno quedó registrado el domingo, frente a 31 durante el fin de semana anterior y más de 130 tránsitos diarios antes de la guerra iniciada en febrero. Algunos buques pueden navegar sin transmitir su posición, por lo que el conteo no es completo; aun así, la magnitud de la caída indica que navieras y operadores ya están restringiendo viajes ante un riesgo que dejó de ser hipotético.
+Como antecedente histórico, datos de Kpler citados por Reuters mostraron que cinco buques de carga cruzaron el estrecho el 15 de agosto y ninguno el 16, frente a 31 durante el fin de semana anterior y más de 130 tránsitos diarios antes de la guerra iniciada en febrero. Algunos buques pueden navegar sin transmitir su posición, por lo que el conteo no fue completo. Esas cifras documentan la magnitud que alcanzó la disrupción en agosto, pero no prueban una nueva caída del tráfico durante los incidentes de diciembre.
 
 ## En una mirada
 
 - Irán afirma que cinco tanqueros tocaron minas durante el martes, sin identificar las naves ni permitir una verificación completa.
-- El tráfico registrado cayó a cinco buques de carga el sábado y ninguno el domingo.
+- Como antecedente, el tráfico registrado cayó a cinco buques el 15 de agosto y ninguno el 16.
 - Los reportes independientes confirman un entorno de ataques, pero no toda la atribución iraní a minas.
 - El flujo petrolero por Ormuz ya operaba muy por debajo de los niveles previos a la guerra.
 - Asia concentra la exposición directa y las rutas alternativas sólo cubren una parte del volumen.
