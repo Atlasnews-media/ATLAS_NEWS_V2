@@ -1,11 +1,11 @@
 ---
 title: "Ormuz pasa del bloqueo a una restricción física del comercio energético"
 summary: "Irán afirma que cinco tanqueros tocaron minas mientras los datos de navegación muestran un tránsito casi detenido. La atribución sigue incompleta, pero la restricción logística ya es observable."
-publishedAt: "2026-12-02T06:00:21-03:00"
+publishedAt: "2026-12-02T07:30:15-03:00"
 cutoffAt: "2026-12-02T05:59:03-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - estrecho-de-ormuz
   - iran

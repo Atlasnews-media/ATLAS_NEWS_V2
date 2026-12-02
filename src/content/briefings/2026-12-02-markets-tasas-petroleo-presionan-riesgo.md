@@ -1,11 +1,11 @@
 ---
 title: "Treasury y petróleo enfrían el rebote tecnológico"
 summary: "Las acciones tecnológicas rebotaron, pero el Treasury a diez años superó 5%, el dólar tocó un máximo de 21 meses y el crudo extendió su alza. La dispersión revela condiciones financieras más duras."
-publishedAt: "2026-12-02T06:21:30-03:00"
+publishedAt: "2026-12-02T07:30:15-03:00"
 cutoffAt: "2026-12-02T06:20:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados-globales
   - treasury

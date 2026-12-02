@@ -1,11 +1,11 @@
 ---
 title: "El Imacec confirma que la debilidad chilena ya no es sólo minera"
 summary: "La actividad cayó 1,7% anual en octubre y el componente no minero bajó 0,9% frente a septiembre. La recuperación secuencial de la minería no alcanzó para compensar industria, comercio y servicios."
-publishedAt: "2026-12-02T06:18:05-03:00"
+publishedAt: "2026-12-02T07:30:15-03:00"
 cutoffAt: "2026-12-02T06:16:59-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - imacec
