@@ -1,0 +1,31 @@
+VOZ 1: La señal de mercado de hoy no está en un solo índice. Wall Street rebotó con fuerza en tecnología, pero los bonos, el dólar y el petróleo endurecieron simultáneamente el entorno financiero.
+VOZ 2: ¿Cómo puede subir la bolsa si también suben las tasas?
+VOZ 1: Porque el rebote fue concentrado. El martes, el S&P 500 ganó 0,8% y el Nasdaq 1,3%, impulsados por acciones ligadas a inteligencia artificial. El Dow avanzó sólo 0,2% y casi la mitad de las empresas del S&P 500 terminó a la baja.
+VOZ 2: Entonces el índice mejoró, pero no todo el mercado participó.
+VOZ 1: Exactamente. Esa diferencia se hizo más clara en Asia. El Kospi llegó a subir más de 3% y después redujo el avance a cerca de 0,9%. Taiwán pasó de ganancias a una caída de 0,7%, y el índice regional sin Japón retrocedió 0,3%.
+VOZ 2: ¿Fue sólo toma de utilidades en tecnología?
+VOZ 1: No. Los futuros del Nasdaq caían casi 1% y los del S&P 500, 0,4%, mientras el Treasury a diez años operaba en torno a 5,06%, frente a 4,93% al cierre del lunes. Ese salto cambia la tasa con la que los inversionistas valoran beneficios futuros.
+VOZ 2: ¿Qué empujó tan rápido los rendimientos?
+VOZ 1: Dos datos estadounidenses más fuertes de lo esperado. Las vacantes laborales de octubre alcanzaron su mayor nivel en casi dos años y medio, y la manufactura de noviembre se mantuvo cerca de máximos de cuatro años. El mercado aumentó la probabilidad de que la Reserva Federal suba 50 puntos base en diciembre a alrededor de 12%.
+VOZ 2: Doce por ciento sigue siendo una probabilidad baja.
+VOZ 1: Sí, no es el escenario central. Lo relevante es que antes era un riesgo menos visible y ahora entró en los precios. Cuando el mercado incorpora incluso una posibilidad limitada de un ajuste mayor, suben las tasas largas y se vuelve más exigente con las valoraciones.
+VOZ 2: ¿El dólar confirmó esa lectura?
+VOZ 1: Sí. El índice dólar alcanzó un máximo de 21 meses. El yen se debilitó más allá de 160 por dólar, y la ministra de Finanzas de Japón advirtió que el país estaba preparado para actuar de forma decisiva si fuera necesario.
+VOZ 2: ¿Cruzar 160 significa intervención inmediata?
+VOZ 1: No. Es un umbral que eleva el riesgo de intervención, no una promesa automática. Hay que observar el lenguaje oficial, la velocidad del movimiento y cualquier operación efectiva. El euro también cayó cerca de US$1,0851 y la libra operó alrededor de US$1,3015.
+VOZ 2: Falta el petróleo, que también venía subiendo.
+VOZ 1: Correcto. A las 07:56 GMT, el Brent avanzaba 0,95% a US$95,69 por barril y el WTI 1,2% a US$87,45. Ambos habían saltado más de cuatro dólares en la sesión anterior.
+VOZ 2: ¿Eso refleja una escasez ya comprobada?
+VOZ 1: Refleja sobre todo una prima por riesgo físico y geopolítico. Nuevos incidentes y afirmaciones iraníes sobre minas en Ormuz aumentaron el temor por navegación y suministro. La atribución de cada episodio sigue incompleta, por eso no corresponde tratar todo el movimiento como una pérdida definitiva de oferta.
+VOZ 2: Entonces tenemos tecnología rebotando, pero bonos, dólar y crudo ejerciendo presión.
+VOZ 1: Esa es la jerarquía. Un Treasury sobre 5% encarece el descuento de beneficios; un dólar fuerte presiona monedas y financiamiento fuera de Estados Unidos; y petróleo más caro añade riesgo inflacionario. La suma puede enfriar un rebote bursátil aunque algunas compañías sigan subiendo.
+VOZ 2: ¿Qué conexión material tiene esto con Chile?
+VOZ 1: Nacional mostró que la actividad no minera se debilitó en octubre. Para Chile, un dólar global más fuerte, tasas estadounidenses más altas y petróleo más caro pueden elevar costos importados y la competencia por capital justo cuando el crecimiento interno pierde amplitud.
+VOZ 2: ¿Eso determina al peso o la tasa del Banco Central?
+VOZ 1: No por sí solo. Son condiciones externas que deben combinarse con inflación local, expectativas y datos domésticos. Pero hacen menos simple responder a la desaceleración: apoyar actividad es más difícil si energía y tipo de cambio reabren presión de precios.
+VOZ 2: ¿Qué confirmaría que el apetito por riesgo se está recuperando de verdad?
+VOZ 1: Una apertura positiva de Wall Street con mayor participación de bancos, industria, consumo e inmobiliarias, acompañada por rendimientos y dólar más estables. No bastaría otro avance aislado del Nasdaq.
+VOZ 2: ¿Y qué reforzaría la lectura restrictiva?
+VOZ 1: Que el Treasury se mantenga sobre 5%, que los futuros negativos se trasladen al mercado efectivo, que el yen obligue a Japón a intervenir o que el petróleo extienda su prima por nuevos incidentes verificables.
+VOZ 2: En resumen, el mercado está premiando algunas historias de crecimiento, pero cobrando más por financiarlas.
+VOZ 1: Exactamente. La dispersión entre tecnología, tasas, divisas y energía muestra que el rebote existe, pero todavía no equivale a una mejora general de las condiciones financieras.
