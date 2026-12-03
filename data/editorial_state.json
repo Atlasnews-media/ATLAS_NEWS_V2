@@ -167,6 +167,18 @@
       "invalidate_if": "Retrasos legislativos, ausencia de entrada en vigor o divergencia regulatoria material debilitarían la tesis; recuperación verificable del comercio, menores tiempos fronterizos y nuevos acuerdos sectoriales la confirmarían.",
       "watch": "Textos legales y fechas de entrada en vigor, comercio agroalimentario, precios y controles fronterizos, reglas del esquema juvenil, matrículas, enlace de carbono, Made in Europe, China y reglas de origen.",
       "last_publication": "/ediciones/2026-11-20-daily-reino-unido-ue-acuerdos/"
+    },
+    {
+      "id": "ai-cryptography-migration",
+      "topic": "Inteligencia artificial y migración criptográfica",
+      "thesis": "La IA está acelerando la capacidad de descubrir debilidades matemáticas y convierte la migración a criptografía poscuántica en una prioridad de infraestructura, aunque no existe evidencia pública de un quiebre inmediato y generalizado del cifrado desplegado.",
+      "status": "new",
+      "last_evidence": "El 2 de diciembre la NSA pidió acelerar de inmediato la transición de sus sistemas de seguridad nacional; ONCD, NSA y CISA dijeron que no hay una amenaza inmediata y generalizada, NCSC sostuvo que ML-KEM y ML-DSA siguen seguros y NIST ya publicó su plan de transición IR 8547.",
+      "effect": "Abre un hilo de infraestructura digital: el riesgo económico no es un colapso probado del cifrado, sino el costo y la urgencia de inventariar algoritmos, renovar sistemas heredados y coordinar proveedores antes de que la capacidad ofensiva madure.",
+      "base_scenario": "Gobiernos y grandes plataformas aceleran una migración gradual hacia ML-KEM, ML-DSA y SLH-DSA, priorizando sistemas sensibles y coexistiendo durante años con algoritmos clásicos.",
+      "invalidate_if": "Auditorías públicas que descarten nuevas implicancias y una migración ordenada sin incidentes debilitarían la urgencia; una vulnerabilidad práctica, explotación confirmada o retiro anticipado de algoritmos la reforzarían.",
+      "watch": "Detalles técnicos de los descubrimientos, guías de NSA, NIST, CISA y NCSC, adopción por nubes y navegadores, inventarios criptográficos, plazos de proveedores, incidentes, costos y compatibilidad.",
+      "last_publication": "/ediciones/2026-12-03-daily-ia-acelera-migracion-criptografica/"
     }
   ]
 }
