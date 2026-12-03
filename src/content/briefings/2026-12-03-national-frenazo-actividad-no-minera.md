@@ -1,11 +1,11 @@
 ---
 title: "El frenazo de octubre se extiende más allá de la minería"
 summary: "El Imacec cayó 1,7% anual en octubre, pero la señal más relevante está en el retroceso desestacionalizado de la actividad no minera, con debilidad en manufactura, comercio mayorista y servicios."
-publishedAt: "2026-12-03T06:22:00-03:00"
+publishedAt: "2026-12-03T06:52:02-03:00"
 cutoffAt: "2026-12-03T06:21:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - actividad

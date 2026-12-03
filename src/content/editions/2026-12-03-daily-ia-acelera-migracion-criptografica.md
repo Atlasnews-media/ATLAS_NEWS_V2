@@ -1,11 +1,11 @@
 ---
 title: "La IA acelera la migración criptográfica sin romper el cifrado actual"
 summary: "Gobiernos y tecnológicas piden adelantar la transición poscuántica tras nuevos avances de IA, aunque las agencias descartan un quiebre inmediato y generalizado."
-publishedAt: "2026-12-03T06:06:21-03:00"
+publishedAt: "2026-12-03T06:52:02-03:00"
 cutoffAt: "2026-12-03T06:06:21-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - inteligencia-artificial
   - ciberseguridad

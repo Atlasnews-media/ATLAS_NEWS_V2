@@ -1,11 +1,11 @@
 ---
 title: "El rebote bursátil avanza sin confirmación de tasas ni divisas"
 summary: "Asia encadena una sexta sesión de recuperación, pero el Treasury a diez años sobre 5%, el dólar firme, la dispersión tecnológica y la caída de cripto impiden leer el movimiento como un regreso completo del apetito por riesgo."
-publishedAt: "2026-12-03T06:24:00-03:00"
+publishedAt: "2026-12-03T06:52:02-03:00"
 cutoffAt: "2026-12-03T06:23:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - tasas
