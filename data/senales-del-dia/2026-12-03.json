@@ -1,0 +1,127 @@
+{
+  "status": "READY",
+  "date": "2026-12-03",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Un electrodo de polímero prolonga las baterías de cloruro",
+        "deck": "El prototipo de UMass Amherst duró cinco veces más que diseños comparables al sustituir metales que se disuelven por polímeros conductores.",
+        "development": "Investigadores de la Universidad de Massachusetts Amherst fabricaron una batería de ion cloruro con electrodos compuestos por dos polímeros conductores, PEDOT:Cl y PANI:Cl. El trabajo, publicado en ACS Applied Polymer Materials, aborda una limitación básica de esta química: los electrodos metálicos de los prototipos convencionales se disuelven gradualmente durante los ciclos de carga y descarga. El equipo integró ambos materiales mediante deposición química oxidativa de vapor para combinar conducción electrónica y almacenamiento reversible de iones cloruro. Según las pruebas reportadas, la celda mantuvo operación durante un número de ciclos cinco veces mayor que otros prototipos de cloruro comparables.\n\nEl resultado sigue en etapa de laboratorio y no demuestra una batería lista para vehículos, teléfonos o redes eléctricas. Su aporte es separar el almacenamiento de cloruro de un electrodo metálico que se autodegrada, abriendo una ruta para estudiar sistemas basados en haluros con materiales menos tóxicos. Los autores plantean que la misma arquitectura podría orientar investigaciones futuras con fluoruro, pero la densidad energética teórica de esa química no equivale a rendimiento ya conseguido. Las siguientes pruebas deberán medir estabilidad por muchos más ciclos, eficiencia, escalamiento del proceso de fabricación y comportamiento de una celda completa antes de comparar costos o seguridad con baterías de ion litio.",
+        "anchor": "umass-electrodos-polimero-bateria-cloruro-2026",
+        "sources": [
+          {
+            "name": "UMass Amherst — presentación del prototipo de batería de cloruro",
+            "url": "https://www.umass.edu/news/article/these-new-batteries-will-keep-going-and-going-and-going"
+          },
+          {
+            "name": "ACS Applied Polymer Materials — artículo sobre los electrodos conductores",
+            "url": "https://pubs.acs.org/aapmcd/article/doi/10.1021/acsapm.6c03729/5473808/Microstructural-Engineering-of-Conducting-Polymer"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La asamblea de la CPI renueva un tercio de sus jueces",
+        "deck": "Los Estados parte eligieron seis magistrados por nueve años y a Nicolae Comănescu para presidir la asamblea desde el 8 de diciembre.",
+        "development": "La Asamblea de los Estados Partes de la Corte Penal Internacional eligió seis jueces que ocuparán mandatos de nueve años y renovarán un tercio de los 18 puestos del tribunal. Los seleccionados son Mette Lyster Knudsen, Ana Peyró Llopis, Yoshimitsu Yamauchi, Guénaël Mettraux, Veronic Wright y Njoki Ndungu, procedentes de Dinamarca, España, Japón, Suiza, Gambia y Kenia. Cinco fueron escogidos por experiencia en derecho penal y una por competencia en otras áreas pertinentes del derecho internacional. La asamblea también eligió al diplomático rumano Nicolae Comănescu como su presidente por tres años, con mandato desde el 8 de diciembre.\n\nLa votación define la composición institucional, pero no resuelve causas ni anticipa decisiones judiciales. Los nuevos magistrados asumirán el 11 de marzo de 2027 y participarán en la asignación de salas según las reglas de la Corte. El proceso ocurrió durante la sesión anual en La Haya, donde los 125 Estados parte también deben tratar el presupuesto de 2027 y el mecanismo para elegir al próximo fiscal. La renovación llega mientras sanciones estadounidenses afectan a la institución y una licencia temporal para transacciones ordinarias vence en abril. Ese contexto operativo es distinto de la independencia judicial de cada magistrado; los hitos verificables serán la toma de posesión, la distribución de funciones y las decisiones administrativas que adopte la asamblea.",
+        "anchor": "cpi-asamblea-elige-seis-jueces-presidente-2026",
+        "sources": [
+          {
+            "name": "Asamblea de los Estados Partes — elección de presidente y seis jueces",
+            "url": "https://asp.icc-cpi.int/node/16091"
+          },
+          {
+            "name": "Courthouse News — contexto institucional y calendario de asunción",
+            "url": "https://api.courthousenews.com/shadow-of-us-sanctions-looms-over-new-icc-judges/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "La SMA ordena reducir descargas de Los Bronces",
+        "deck": "Anglo American deberá monitorear diariamente el río San Francisco y desviar agua tratada dentro de la faena tras dos contingencias en una semana.",
+        "development": "La Superintendencia del Medio Ambiente dictó medidas urgentes y transitorias contra Anglo American Sur por descargas desde Los Bronces hacia el río San Francisco, afluente del Mapocho. La autoridad ordenó disminuir de inmediato los vertimientos, destinar la solución tratada a tranques y embalses de la propia faena cuando sea posible, e informar cada día los volúmenes derivados. También exigió análisis diarios de la solución que entra y sale de la planta de neutralización, incluidos acidez y manganeso, y monitoreo en cinco puntos del río mediante laboratorios acreditados. Tres ejecutivos fueron citados a declarar el 3 de diciembre para explicar las decisiones adoptadas.\n\nLa resolución responde a dos episodios distintos. El 25 de noviembre, una falla eléctrica detuvo bombas y una solución usada en el proceso de cobre alcanzó el cauce durante cerca de tres horas. Desde el 27 de noviembre, la compañía descargó agua neutralizada a unos 150 litros por segundo, según la fiscalización del 1 de diciembre. Anglo American atribuyó la acumulación extraordinaria de agua al deshielo tras una temporada de nieve excepcional y afirmó que mantendrá monitoreo y coordinación con autoridades y la sanitaria. Las medidas son cautelares: no constituyen todavía una sanción ni determinan responsabilidad. La SMA evaluará declaraciones, reportes y calidad del agua antes de decidir los pasos posteriores.",
+        "anchor": "sma-medidas-descargas-los-bronces-diciembre-2026",
+        "sources": [
+          {
+            "name": "SMA — medidas urgentes y monitoreo en Los Bronces",
+            "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+          },
+          {
+            "name": "Anglo American Chile — declaración sobre deshielo y descargas controladas",
+            "url": "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-01"
+          },
+          {
+            "name": "Reuters — orden ambiental y respuesta de la compañía",
+            "url": "https://www.reuters.com/legal/litigation/chile-regulator-orders-anglo-american-curb-los-bronces-discharges-summons-2026-12-02/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Trabajo unifica el trámite de jornadas excepcionales",
+        "deck": "La nueva orden regirá desde el 14 de diciembre, limita las solicitudes de antecedentes y mantiene topes de horas, descansos y acuerdo de trabajadores.",
+        "development": "La Dirección del Trabajo emitió la Orden de Servicio 2000-30/2026 para unificar la autorización, renovación y modificación de jornadas excepcionales, utilizadas en faenas alejadas o procesos continuos que no pueden organizarse con la distribución común. La instrucción regirá desde el 14 de diciembre y se aplicará también a solicitudes que sigan en trámite en esa fecha. Mantiene los requisitos sustantivos: acuerdo de los trabajadores involucrados, compatibilidad con seguridad y salud, máximo de 11 horas de trabajo efectivo, hasta 12 horas de permanencia, descanso mínimo de 10 horas entre jornadas y promedio máximo de 42 horas semanales.\n\nEl cambio se concentra en el procedimiento administrativo. La autoridad enumerará de antemano los documentos exigibles, podrá pedir una sola subsanación con todos los antecedentes faltantes y dará cinco días hábiles para completarlos. Si una parte de la solicitud cumple y otra no, podrá autorizarse sólo la sección conforme; los rechazos deberán identificar el requisito legal o reglamentario incumplido y pasar por revisión previa. Las renovaciones requerirán cuatro antecedentes y deberán solicitarse al menos 45 días hábiles antes del vencimiento. La decisión corresponderá normalmente a la dirección regional donde se ubica la faena. La orden no crea por sí sola una jornada excepcional: cada empleador deberá obtener resolución expresa y conservar el acuerdo laboral requerido.",
+        "anchor": "dt-orden-tramite-jornadas-excepcionales-2026",
+        "sources": [
+          {
+            "name": "Dirección del Trabajo — nueva orden sobre jornadas excepcionales",
+            "url": "https://www.dt.gob.cl/portal/1627/w3-article-129988.html"
+          },
+          {
+            "name": "Dirección del Trabajo — procedimiento legal para solicitar autorización",
+            "url": "https://www.dt.gob.cl/portal/1628/w3-article-60106.html"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Los cinco multifondos de AFP cierran noviembre con pérdidas",
+        "deck": "El fondo C cayó 1,70% real y lideró las bajas mensuales. En el año, A y B conservan ganancias, mientras C, D y E siguen en terreno negativo.",
+        "development": "Los cinco multifondos de pensiones registraron rentabilidades reales negativas en noviembre, según datos divulgados por la Superintendencia de Pensiones. El fondo C anotó la mayor baja mensual, de 1,70%, seguido por D con 1,57%, B con 1,46%, A con 1,28% y E con 0,83%. La composición fue distinta según el nivel de riesgo: la corrección de las acciones extranjeras afectó principalmente a A y B, mientras el aumento de las tasas locales redujo la valorización de los instrumentos de renta fija que pesan más en D y E. La apreciación del dólar frente al peso amortiguó parte del descenso de activos externos sin cobertura cambiaria.\n\nLa fotografía acumulada mantiene una divergencia importante. Entre enero y noviembre, A y B conservan retornos reales positivos de 6,90% y 3,68%, mientras C cae 2,23%, D retrocede 6,23% y E pierde 8,33%. Esos resultados describen valores cuota históricos y no aseguran el desempeño posterior ni implican que un fondo sea adecuado para toda persona. También deben distinguirse de la rentabilidad nominal y de la experiencia individual, que depende de fechas de cotización, traspasos y comisiones. Las próximas referencias serán la evolución de las tasas locales, el dólar y las bolsas extranjeras, además de la publicación oficial detallada por administradora.",
+        "anchor": "multifondos-afp-rentabilidad-noviembre-2026",
+        "sources": [
+          {
+            "name": "Superintendencia de Pensiones — estadísticas y rentabilidad de fondos",
+            "url": "https://www.spensiones.cl/"
+          },
+          {
+            "name": "La Tercera — resultados mensuales y factores de mercado",
+            "url": "https://www.latercera.com/pulso/noticia/todos-los-multifondos-de-las-afp-rentaron-negativo-en-noviembre-impactos-por-acciones-extranjeras-y-bonos-locales/"
+          },
+          {
+            "name": "Emol — desglose por fondo y retorno acumulado",
+            "url": "https://www.emol.com/noticias/Economia/2026/12/02/1218895/multifondos-tendrian-perdidas-rentabilidad-noviembre.html"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Hapag-Lloyd prevé volver por completo a Suez en 2027",
+        "deck": "La naviera espera completar el retorno de su red en el primer trimestre, tras reubicar gradualmente servicios desde la ruta más larga por el cabo de Buena Esperanza.",
+        "development": "Hapag-Lloyd prevé completar durante el primer trimestre de 2027 el retorno de todos sus buques al canal de Suez, después de iniciar una transición gradual de servicios desde la ruta alrededor del cabo de Buena Esperanza. La naviera informó que varias conexiones ya volvieron al mar Rojo y que los servicios NE1, NE2 y NE3 del acuerdo Gemini cambiarán estructuralmente a Suez mediante salidas escalonadas desde diciembre. La empresa mantiene cada tránsito sujeto a evaluación de seguridad y coordinación con autoridades. El trayecto por Suez acorta la conexión entre Asia y Europa frente al desvío por África y puede liberar capacidad efectiva al reducir días de navegación.\n\nEl anuncio no equivale a una normalización inmediata del mercado de contenedores. Hapag-Lloyd señaló que la congestión portuaria, los altos costos energéticos y otras disrupciones siguen restringiendo capacidad, mientras una proporción relevante de la flota mundial todavía rodea África. Un regreso más amplio podría reducir tiempos de tránsito y parte de los costos que sostuvieron tarifas elevadas, pero su efecto dependerá del ritmo de incorporación de servicios, la demanda y la seguridad en Bab el-Mandeb. La compañía dijo que aplicará el cambio paso a paso para evitar perturbaciones operativas. Los indicadores a observar son itinerarios efectivamente ejecutados, puntualidad, capacidad semanal y tarifas Asia-Europa, no sólo el calendario anunciado.",
+        "anchor": "hapag-lloyd-retorno-completo-suez-2027",
+        "sources": [
+          {
+            "name": "Hapag-Lloyd — actualización sobre retorno gradual a Suez",
+            "url": "https://www.hapag-lloyd.com/content/dam/website/downloads/pdf/01-12-26.pdf"
+          },
+          {
+            "name": "Hapag-Lloyd — cambios estructurales de servicios NE1, NE2 y NE3",
+            "url": "https://www.hapag-lloyd.com/de/services-information/news/2026/11/routing-update-for-our-ne1--ne2-and-ne3-services.html"
+          },
+          {
+            "name": "Reuters — calendario de retorno completo y contexto de tarifas",
+            "url": "https://www.reuters.com/markets/europe/hapag-lloyd-make-full-return-suez-canal-early-2027-ceo-says-2026-12-01/"
+          }
+        ]
+      }
+    ]
+  }
+}

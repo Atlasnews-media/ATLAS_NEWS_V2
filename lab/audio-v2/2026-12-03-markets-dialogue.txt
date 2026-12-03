@@ -1,0 +1,31 @@
+VOZ 1: Las bolsas asiáticas avanzaron por sexta sesión consecutiva, pero el mensaje de mercado no es un risk-on limpio.
+VOZ 2: ¿Por qué no, si Asia fuera de Japón subió 1%, Corea del Sur 3,1% y el Nikkei 1,6%?
+VOZ 1: Porque tasas, dólar, China y cripto no acompañaron. El rebote de acciones recupera parte del daño de noviembre, pero sigue siendo selectivo y enfrenta un costo de capital elevado.
+VOZ 2: Empecemos por la dispersión. ¿Qué sectores y países lideraron?
+VOZ 1: Corea y Japón empujaron la sesión, con fortaleza en tecnología asiática. En cambio, el Hang Seng cayó 0,9% y el CSI 300 bajó 0,6%, aunque una encuesta privada mostró una expansión más rápida de los servicios chinos en noviembre.
+VOZ 2: O sea, no hay una sola historia para toda Asia.
+VOZ 1: Exacto. Tampoco la hubo en Wall Street. El S&P 500 terminó prácticamente plano, el Nasdaq cayó 0,5% y el Dow subió 0,6%. La investigación en Estados Unidos sobre cómo chips de Nvidia llegaron a China agregó riesgo regulatorio y la acción perdió otro 1% después del cierre.
+VOZ 2: ¿Ese riesgo puede afectar a toda la cadena de inteligencia artificial?
+VOZ 1: Puede aumentar la dispersión. Una restricción específica sobre chips avanzados no golpea igual a diseñadores, fabricantes, proveedores de memoria o centros de datos. El mercado está comprando algunos segmentos castigados, pero todavía no resolvió el alcance regulatorio.
+VOZ 2: Dijiste que las tasas no confirmaron el optimismo.
+VOZ 1: El Treasury a diez años rondó 5,07%. Además, los futuros de fondos federales asignaban 92,1% de probabilidad a un alza de 25 puntos base de la Reserva Federal el 9 de diciembre, y el resto a un aumento de 50 puntos base.
+VOZ 2: Entonces no se discute si sube la tasa, sino cuánto.
+VOZ 1: Esa era la señal de precios durante la sesión asiática. Y el dólar avanzó 0,3%, hasta 105,04 en su índice. Acciones al alza con rendimientos altos y dólar firme es una combinación menos cómoda para compañías de crecimiento y activos emergentes.
+VOZ 2: ¿Qué pasa con el yen?
+VOZ 1: Operó cerca de 160,97 por dólar, un nivel que reavivó el riesgo de intervención. Una conversación prevista entre autoridades financieras de Japón y Estados Unidos puede mover expectativas. Un fortalecimiento brusco del yen también podría desarmar posiciones financiadas en esa moneda.
+VOZ 2: El petróleo venía subiendo por ataques en el estrecho de Ormuz. ¿Por qué retrocedió hoy?
+VOZ 1: Porque el mercado está separando el riesgo de interrupción de una pérdida real de oferta. El Brent de febrero cayó 0,7%, a 94 dólares con 71 centavos, y el WTI de enero bajó 0,4%, a 86 dólares con 64 centavos.
+VOZ 2: ¿Qué contuvo la prima geopolítica?
+VOZ 1: Los inventarios comerciales de crudo de Estados Unidos aumentaron 3,3 millones de barriles la semana pasada, hasta 422,2 millones. La producción alcanzó 14,1 millones de barriles diarios. Los ataques sostienen un piso, pero la oferta y los inventarios limitan el alza mientras no haya una interrupción verificable de flujos.
+VOZ 2: También cayó bitcoin. ¿Tiene relación con la noticia de migración criptográfica de la edición General?
+VOZ 1: No hay evidencia de esa conexión. Bitcoin perdió 3,7%, hasta cerca de 56.930 dólares, y ether cayó 4,2%. Las fuentes de mercado lo muestran dentro de una sesión con presión de tasas y menor apetito en activos volátiles.
+VOZ 2: Y la edición General explicaba que no existe una ruptura inmediata del cifrado actual.
+VOZ 1: Correcto. Las autoridades descartaron una amenaza generalizada inmediata. Vincular automáticamente la caída de cripto con ese anuncio sería confundir simultaneidad con causalidad.
+VOZ 2: ¿Cuál es entonces la señal más importante de la mañana?
+VOZ 1: Que el rebote bursátil sigue vivo, pero carece de confirmación cross-asset. Bonos, dólar y cripto dicen que las condiciones financieras permanecen exigentes.
+VOZ 2: ¿Qué dato puede decidir si el movimiento continúa?
+VOZ 1: La nómina oficial de Estados Unidos del viernes será clave. Un empleo más fuerte reforzaría las alzas de la Fed y podría presionar tecnología y duración. Un dato más débil podría aliviar rendimientos, aunque también abrir dudas sobre crecimiento.
+VOZ 2: ¿Y qué debemos mirar antes?
+VOZ 1: Titulares sobre Nvidia, la conversación entre Japón y Estados Unidos por el yen y cualquier evidencia de pérdida física de petróleo en Ormuz. Para hablar de un risk-on más durable deberían subir las acciones mientras bajan o se estabilizan los rendimientos, se modera el dólar y deja de caer cripto.
+VOZ 2: Hoy sólo se cumplió la primera parte.
+VOZ 1: Así es. Hay recuperación en índices, pero no una relajación general de precios financieros. La diferencia importa porque define cuánto puede resistir el rebote ante la próxima sorpresa.
