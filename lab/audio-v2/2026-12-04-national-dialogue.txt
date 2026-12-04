@@ -1,0 +1,31 @@
+VOZ 1: La nueva señal local no es que todos los costos empresariales sigan acelerándose. Es que la presión se está concentrando cada vez más en el tipo de cambio.
+VOZ 2: ¿Qué muestra exactamente la encuesta del Banco Central?
+VOZ 1: La Encuesta de Determinantes y Expectativas de Precios, levantada entre agosto y octubre, indica que el alza de costos percibida por las empresas se moderó ligeramente. Los precios de venta, en cambio, se mantuvieron respecto del período anterior.
+VOZ 2: Eso suena favorable para la inflación.
+VOZ 1: Es favorable, pero incompleto. La mayoría de los factores que influyen en los precios se moderó, salvo el tipo de cambio. Su presión sobre los precios de venta siguió aumentando.
+VOZ 2: ¿Y las empresas creen que esa presión continuará?
+VOZ 1: Aumentó la proporción que espera mayores costos de insumos y también la que prevé subir sus precios durante los próximos doce meses. Por eso no basta con mirar que el costo corriente perdió algo de intensidad.
+VOZ 2: ¿Qué pasó con las expectativas de inflación?
+VOZ 1: Las medianas se mantuvieron en 4% a doce meses y 3,5% a veinticuatro meses. No volvieron a subir, lo que evita hablar de un nuevo desanclaje, pero siguen por encima de la meta de 3%.
+VOZ 2: Entonces las empresas no anticipan una convergencia rápida.
+VOZ 1: Exacto. Ven cierta moderación ahora, pero todavía esperan una inflación superior a la meta en los próximos dos años.
+VOZ 2: ¿Cómo entra la actividad económica en esta lectura?
+VOZ 1: Las ventas y los márgenes de ganancia permanecen bajo su nivel neutral. Además, el Imacec no minero cayó 0,9% mensual desestacionalizado en octubre. La demanda débil limita la capacidad de subir precios, aunque no elimina el encarecimiento de insumos importados.
+VOZ 2: ¿Qué hacen las empresas cuando el tipo de cambio sube costos pero las ventas están débiles?
+VOZ 1: Tienen dos opciones imperfectas. Pueden absorber parte del shock y reducir márgenes, o trasladarlo con rezago a precios y arriesgar menores volúmenes. La encuesta muestra que ambas tensiones siguen presentes.
+VOZ 2: ¿Eso significa que la inflación puede bajar más lento incluso con menor actividad?
+VOZ 1: Sí. Una economía débil reduce presión de demanda, pero el tipo de cambio puede mantener inflación de costos. El resultado depende de cuánto dura la presión cambiaria, qué sectores la reciben y cuánta capacidad tienen para traspasarla.
+VOZ 2: La edición General habla de Japón y una probable nueva alza de tasas. ¿Hay una conexión con Chile?
+VOZ 1: Es una conexión potencial, no un hecho ya observado. Una normalización monetaria más rápida en Japón puede cambiar flujos de capital y aumentar la volatilidad sobre monedas emergentes. No hay evidencia de que ese canal explique la encuesta chilena, pero sí puede alterar la presión externa en adelante.
+VOZ 2: ¿La EDEP anticipa entonces un alza de la TPM chilena?
+VOZ 1: No automáticamente. El Banco Central necesita confirmar si el tipo de cambio está pasando efectivamente a la inflación subyacente. Una encuesta informa expectativas y decisiones empresariales, pero no reemplaza los datos observados.
+VOZ 2: ¿Cuál es el próximo dato decisivo?
+VOZ 1: El IPC de noviembre, programado para el 7 de diciembre. Habrá que mirar su composición: bienes importados, energía, alimentos y servicios. El número total por sí solo no dirá dónde está la presión.
+VOZ 2: Después vienen las encuestas de analistas y operadores.
+VOZ 1: Sí, el 10 de diciembre. Servirán para comparar si la visión empresarial de 4% a doce meses coincide con la lectura de expertos y mercado.
+VOZ 2: ¿Y la decisión de tasas?
+VOZ 1: La reunión será el 15 de diciembre y el IPoM se publicará al día siguiente. Allí el Consejo tendrá que integrar tres señales: actividad débil, costos algo más moderados y una presión cambiaria que todavía aumenta.
+VOZ 2: ¿Qué cambiaría la lectura más favorablemente?
+VOZ 1: Que el IPC muestre poco traspaso, que el tipo de cambio pierda influencia y que menos empresas planeen subir precios. Eso acercaría las expectativas a 3%.
+VOZ 2: ¿Y qué la volvería más preocupante?
+VOZ 1: Una inflación subyacente persistente, mayor difusión de aumentos y expectativas empresariales sobre la meta durante más tiempo. En resumen, los costos se moderan, pero el canal cambiario impide declarar resuelto el problema.

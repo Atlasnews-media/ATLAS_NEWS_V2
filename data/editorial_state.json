@@ -135,14 +135,14 @@
     {
       "id": "japan-monetary-normalization",
       "topic": "Normalización monetaria y balance del Banco de Japón",
-      "thesis": "Japón pasó de combatir la deflación y sostener activos a administrar una inflación subyacente en torno a 2%, acercar gradualmente la tasa a neutral y reducir sus tenencias de ETF sin desestabilizar el financiamiento global.",
-      "status": "new",
-      "last_evidence": "El 30 de octubre el Banco de Japón mantuvo la tasa en 1,25% por ocho votos contra uno, declaró la inflación subyacente consistente con su meta de 2% y elevó la venta anual de ETF desde ¥330.000 millones a ¥860.000 millones desde enero de 2027.",
-      "effect": "Abre un hilo de normalización japonesa: el debate deja de ser cómo generar inflación y pasa a la velocidad de las alzas, el anclaje salarial y el retiro de estímulos que durante años sostuvieron activos y financiamiento barato en yenes.",
-      "base_scenario": "El Banco de Japón avanza de forma gradual, mantiene cada reunión abierta a nuevas alzas y ejecuta ventas de ETF equivalentes a cerca de 0,1% del volumen de mercado, mientras inflación y salarios convergen alrededor de 2% sin una contracción brusca.",
-      "invalidate_if": "Una caída sostenida de inflación y salarios, debilidad severa del consumo o suspensiones repetidas de las ventas de ETF debilitarían la tesis; expectativas sobre 2%, mayor traspaso de costos y nuevas alzas hacia una tasa neutral la reforzarían.",
-      "watch": "Reunión de diciembre, inflación subyacente y expectativas, negociaciones salariales de 2027, consumo e ingreso real, yen, diferencial de tasas, ritmo efectivo de ventas de ETF, liquidez y flujos de capital japoneses.",
-      "last_publication": "/ediciones/2026-10-30-daily-japon-normaliza-inflacion-etf/"
+      "thesis": "Japón pasó de combatir la deflación a administrar una inflación subyacente en torno a 2% con nuevas presiones de alimentos, transporte y costos productivos, acercando gradualmente la tasa a neutral sin perder de vista un consumo debilitado.",
+      "status": "confirmed",
+      "last_evidence": "El 4 de diciembre fuentes citadas por Reuters señalaron que el Banco de Japón ve mayores riesgos de inflación en 2027 y una probable alza a 1,5% el 17-18 de diciembre. Teikoku Databank registró 4.144 alimentos con aumentos anunciados hasta abril, mientras la confianza del consumidor bajó a 34,5 puntos en noviembre.",
+      "effect": "Confirma y amplía la normalización: el riesgo ya no proviene sólo de una inflación subyacente cercana a 2%, sino de una nueva ola de costos en alimentos, transporte y servicios. La debilidad del consumo limita la velocidad de las alzas y mantiene abierto el nivel final de la tasa.",
+      "base_scenario": "El Banco de Japón eleva la tasa a 1,5% en diciembre y continúa gradualmente hacia 1,75%-2% durante 2027 si los costos se trasladan a precios, sin asumir una espiral salarial y preservando pausas si consumo y actividad se deterioran.",
+      "invalidate_if": "Una moderación sostenida de alimentos, transporte, servicios e inflación subyacente, junto con mayor debilidad del consumo, reduciría la necesidad de nuevas alzas; expectativas sobre 2%, mayor traspaso y salarios firmes la reforzarían.",
+      "watch": "Reunión del 17-18 de diciembre, votación y lenguaje sobre tasa neutral, inflación subyacente, precios de alimentos y servicios, yen, consumo, confianza, salarios de 2027, ritmo de ventas de ETF, liquidez y flujos de capital japoneses.",
+      "last_publication": "/ediciones/2026-12-04-daily-japon-inflacion-tasas-consumo/"
     },
     {
       "id": "eu-canada-economic-security",

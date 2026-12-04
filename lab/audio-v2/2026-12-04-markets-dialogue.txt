@@ -1,0 +1,35 @@
+VOZ 1: El movimiento dominante de la mañana fue una rotación muy específica: bitcoin cayó, mientras oro y ciberseguridad captaron capital.
+VOZ 2: ¿Qué tan grande fue la caída?
+VOZ 1: Bitcoin perdió otro 2,5% durante la sesión asiática y operó cerca de 52.358 dólares. Eso ocurrió después de una caída nocturna de 9% que lo llevó a su nivel más bajo en dos años.
+VOZ 2: ¿Qué provocó la venta?
+VOZ 1: Grandes tecnológicas y autoridades estadounidenses pidieron acelerar la migración hacia criptografía poscuántica. El llamado elevó el temor a que avances de inteligencia artificial reduzcan la seguridad de sistemas de cifrado.
+VOZ 2: ¿Eso significa que bitcoin ya fue vulnerado?
+VOZ 1: No. Ésa es la distinción central. Reuters recogió que no se ha divulgado un ataque práctico contra la criptografía que usa bitcoin. Existe una urgencia preventiva de migración, pero no una demostración pública de que la red haya sido quebrada.
+VOZ 2: Entonces el mercado está cobrando una prima por incertidumbre.
+VOZ 1: Exactamente. Y esa prima no se distribuyó de manera uniforme. Las empresas directamente ligadas a cripto fueron castigadas, mientras las compañías de ciberseguridad avanzaron.
+VOZ 2: ¿Qué tan clara fue esa rotación?
+VOZ 1: Palo Alto Networks y CrowdStrike subieron más de 13%. Coinbase y Strategy cayeron entre 10% y 15%. El oro ganó cerca de 2% y operó alrededor de 3.728 dólares por onza.
+VOZ 2: El oro funciona como refugio y la ciberseguridad como posible beneficiaria del gasto de actualización.
+VOZ 1: Esa es la lectura. El mercado premia a quienes pueden vender protección y castiga a quienes dependen directamente de la confianza en firmas digitales irreversibles.
+VOZ 2: ¿Hubo contagio al resto de la tecnología?
+VOZ 1: No de forma completa. El Kospi de Corea del Sur subió 2,7% y el Nikkei japonés avanzó 0,7%, apoyados por semiconductores. Los futuros del Nasdaq estaban estables y los del S&P 500 cedían sólo 0,1%.
+VOZ 2: Eso sugiere que no fue un risk-off general.
+VOZ 1: Correcto. Fue un shock de exposición. Cripto y sus intermediarios absorbieron el impacto, mientras segmentos tecnológicos vinculados a chips o seguridad mantuvieron demanda.
+VOZ 2: ¿Qué dijeron las tasas y el dólar?
+VOZ 1: El Treasury a diez años cerró cerca de 5,08%. Primero bajó hacia 5,01% por la búsqueda de refugio, pero revirtió cuando se recuperaron las acciones tecnológicas. El dólar permaneció firme, alrededor de 105,05 en su índice.
+VOZ 2: ¿Por qué siguen altos los rendimientos?
+VOZ 1: Las solicitudes de desempleo de Estados Unidos cayeron a mínimos de varias décadas. Eso reforzó la expectativa de una Reserva Federal restrictiva justo antes de la nómina oficial de noviembre.
+VOZ 2: ¿Y el yen, considerando la historia de la edición General?
+VOZ 1: Siguió débil, sobre 160 por dólar, y llegó a 161,48. La expectativa de que el Banco de Japón suba tasas no compensó la brecha con Estados Unidos. Las autoridades de ambos países coordinaron posiciones, pero el mercado todavía espera medidas más concretas.
+VOZ 2: ¿Una intervención podría cambiar la tendencia?
+VOZ 1: Puede mover el precio de corto plazo y obligar a cerrar posiciones, pero la dirección más persistente depende de las tasas relativas. Si la Fed sigue endureciendo y Japón avanza gradualmente, la brecha continúa amplia.
+VOZ 2: ¿Qué pasó con el petróleo?
+VOZ 1: Cedió parte de la prima geopolítica. El WTI operó cerca de 84 dólares con 35 centavos y el Brent alrededor de 92 con 94. El riesgo en Ormuz mantiene un piso, pero las perspectivas de oferta abundante para 2027 limitaron el precio.
+VOZ 2: ¿Cuál es el riesgo principal para las próximas horas?
+VOZ 1: La nómina estadounidense. Un dato fuerte podría elevar rendimientos y dólar, presionando cripto y activos de larga duración. Un dato débil podría aliviar tasas, aunque aumentaría dudas sobre crecimiento.
+VOZ 2: ¿Qué transformaría este episodio en un problema sistémico?
+VOZ 1: Una prueba técnica verificable de que se puede atacar la criptografía utilizada por sistemas financieros o redes blockchain. Eso extendería la venta hacia pagos, banca, software y crédito.
+VOZ 2: ¿Y qué podría contenerla?
+VOZ 1: Detalles que confirmen un impacto limitado, calendarios de migración creíbles y ausencia de ataques. Si bitcoin se estabiliza sin nueva evidencia, parte de la prima de pánico puede revertirse.
+VOZ 2: La clave, entonces, es separar prevención de vulneración.
+VOZ 1: Exactamente. El mercado ya cobró el miedo, pero todavía no tiene una prueba pública del daño. Oro, ciberseguridad, cripto, tasas y yen muestran cómo se está distribuyendo esa incertidumbre.
