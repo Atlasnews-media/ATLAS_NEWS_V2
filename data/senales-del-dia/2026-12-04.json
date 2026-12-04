@@ -1,0 +1,123 @@
+{
+  "status": "READY",
+  "date": "2026-12-04",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "NASA cierra la primera fase de su núcleo híbrido para aviones",
+        "deck": "HyTEC cumplió sus metas iniciales y un modelo integrado proyectó 6,23% menos consumo de combustible; la siguiente etapa probará el núcleo completo.",
+        "development": "La NASA informó que la primera mitad de su proyecto Hybrid Thermally Efficient Core (HyTEC) cumplió los objetivos técnicos definidos junto con Pratt & Whitney y GE Aerospace. El programa trabajó en componentes para un núcleo de motor más pequeño y con mayor relación de presión, además de materiales capaces de operar a temperaturas más altas. Al integrar los resultados en un modelo de motor, la agencia calculó una reducción de 6,23% en el consumo de combustible frente a sistemas actuales comparables. Esa cifra corresponde a una simulación de desempeño del conjunto y no a un ahorro ya demostrado en una flota comercial.\n\nLa segunda fase debe reunir las innovaciones en un núcleo híbrido-eléctrico y someterlo a pruebas integradas. El valor del hito es que reduce incertidumbre sobre piezas que luego deberán funcionar simultáneamente bajo cargas, temperaturas y ciclos representativos de la aviación. NASA trasladará la continuidad del trabajo al proyecto Subsonic Vehicle Technologies. Antes de proyectar uso en aeronaves de pasillo único, todavía deben verificarse durabilidad, peso, gestión térmica, certificación y economía de fabricación. El resultado anunciado establece una referencia técnica y un camino de ensayo; no fija una fecha de entrada en servicio ni prueba por sí solo que el ahorro modelado se mantendrá en operación real.",
+        "anchor": "nasa-hytec-primera-fase-nucleo-hibrido-2026",
+        "sources": [
+          {
+            "name": "NASA — resultados de la primera fase del proyecto HyTEC",
+            "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+          },
+          {
+            "name": "Mirage News — síntesis independiente del hito y sus socios",
+            "url": "https://www.miragenews.com/nasa-hybrid-jet-engine-project-scores-early-1788190/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La UE acuerda su reserva migratoria para 2027",
+        "deck": "Los ministros fijaron una referencia de 30.000 traslados o €600 millones, pero la adopción jurídica de las decisiones quedó pendiente para diciembre.",
+        "development": "Los ministros del Interior de la Unión Europea alcanzaron un acuerdo político sobre la reserva anual de solidaridad migratoria para 2027. El mecanismo parte de una referencia común equivalente a 30.000 reubicaciones de solicitantes de asilo o €600 millones en aportes financieros. Cada Estado puede combinar traslados, dinero y apoyo operativo, mientras seis países evaluados bajo presión migratoria recibieron deducciones. La composición publicada por el Consejo muestra que la referencia agregada no equivale a 30.000 traslados comprometidos: Euronews informó que las promesas efectivas de reubicación quedaron por debajo de 11.000 y que una parte importante del apoyo se canalizará por otras modalidades.\n\nEl acuerdo activa una etapa política, no la aplicación inmediata. El Consejo todavía debe adoptar formalmente las decisiones que establecen la reserva y las deducciones, una vez finalizadas las versiones en todas las lenguas de la Unión. Sólo entonces las contribuciones nacionales pasarán a ser jurídicamente vinculantes y públicas en su forma definitiva. La señal relevante es la manera en que los Estados repartieron el primer ciclo completo del sistema: mantuvieron el umbral de referencia, pero privilegiaron aportes financieros y operativos sobre los traslados físicos. La prueba posterior será comparar lo adoptado con lo ejecutado durante 2027, sin confundir una promesa nacional con una reubicación ya realizada.",
+        "anchor": "ue-reserva-solidaridad-migratoria-2027",
+        "sources": [
+          {
+            "name": "Consejo de la UE — acuerdo político sobre la reserva de solidaridad 2027",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/"
+          },
+          {
+            "name": "Euronews — desglose de promesas de reubicación y otras contribuciones",
+            "url": "https://www.euronews.com/2026/12/03/eu-cuts-asylum-relocation-pledges-leaving-frontline-countries-with-less-support"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Quiñenco repartirá casi $100 mil millones en diciembre",
+        "deck": "El holding aprobó un dividendo provisorio de $60 por acción con cargo a 2026, pagadero el 23 de diciembre a los accionistas registrados.",
+        "development": "El directorio de Quiñenco acordó distribuir un dividendo provisorio por $99.765.575.580, equivalente a $60 por acción, con cargo a las utilidades líquidas del ejercicio 2026. El pago se realizará el 23 de diciembre y corresponderá a quienes figuren en el registro de accionistas a la medianoche del 17 de diciembre. La compañía comunicó la decisión como hecho esencial a la Comisión para el Mercado Financiero. A un precio de cierre de $4.660 el 3 de diciembre, el monto representa cerca de 1,3% por acción, una relación que depende del precio de referencia y no constituye una rentabilidad futura asegurada.\n\nEl directorio también habilitó la opción de acogerse al Impuesto Único y Sustitutivo de los Impuestos Finales, para lo cual Quiñenco publicará el formulario y los antecedentes el 9 de diciembre. El anuncio define monto, calendario y tratamiento tributario disponible, pero no determina todavía el dividendo definitivo del ejercicio ni implica que futuros pagos mantendrán la misma cuantía. Para el accionista, los hitos verificables son la fecha de registro, la publicación de la documentación tributaria y el desembolso efectivo. La decisión debe leerse como una distribución provisional de caja respaldada por el acuerdo del directorio, separada de cualquier evaluación sobre el precio de la acción o las perspectivas de las filiales del holding.",
+        "anchor": "quinenco-dividendo-provisorio-diciembre-2026",
+        "sources": [
+          {
+            "name": "Quiñenco — anuncio del dividendo provisorio",
+            "url": "https://www.quinenco.cl/quinenco-informa-distribucion-de-dividendo-provisorio/"
+          },
+          {
+            "name": "Espabila — calendario y relación del pago con el precio de cierre",
+            "url": "https://www.espabila.cl/dividendo/quinenco"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Hacienda respalda el reajuste del sector público",
+        "deck": "La comisión aprobó la idea de legislar y parte del articulado; el proyecto contempla 4,6% en dos tramos y seguirá votándose el 14 de diciembre.",
+        "development": "La Comisión de Hacienda de la Cámara aprobó por unanimidad la idea de legislar el reajuste general del sector público y respaldó en una sola votación las normas salariales pactadas entre el Gobierno y los gremios. El proyecto fija un aumento nominal de 4,6% en dos etapas: 2,3% desde el 1 de diciembre de 2026 y otro 2,3% desde septiembre de 2027. Si la inflación acumulada a noviembre supera 4,6%, la diferencia positiva se añadirá al segundo tramo. También incorpora aguinaldos, bonos y otras modificaciones legales. El informe financiero estima un mayor gasto de $213.988 millones en 2026 y $1.470.191 millones en 2027.\n\nLa aprobación no despachó el proyecto a la Sala ni lo convirtió en ley. La comisión acordó retomar la votación particular el 14 de diciembre, cuando deberá resolver las disposiciones pendientes antes de emitir su informe. El acuerdo con organizaciones del sector público facilita la tramitación, pero el texto aún puede cambiar durante las votaciones legislativas. Para evaluar su efecto fiscal corresponde distinguir el costo anual informado por Dipres del porcentaje nominal aplicado a remuneraciones y de la cláusula condicionada a inflación. Los próximos hitos son el término de la discusión particular, la votación en la Cámara y el posterior examen del Senado.",
+        "anchor": "camara-reajuste-sector-publico-diciembre-2026",
+        "sources": [
+          {
+            "name": "Cámara de Diputadas y Diputados — respaldo en Comisión de Hacienda",
+            "url": "https://www.camara.cl/prensa/radio.aspx"
+          },
+          {
+            "name": "Cámara de Diputadas y Diputados — estado y próxima sesión del proyecto",
+            "url": "https://www.camara.cl/legislacion/comisiones/resultado_detalle.aspx?prmId=4890&prmIdSesion=82560"
+          },
+          {
+            "name": "Diario Financiero — costo fiscal informado para el proyecto",
+            "url": "https://www.df.cl/economia-y-politica/laboral-personas/proyecto-de-reajuste-del-sector-publico-tendra-un-costo-fiscal-de-us-1-427"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "El IPSA recupera 0,91% y vuelve sobre los 10.800 puntos",
+        "deck": "El índice cerró en 10.815,65 puntos tras rebotar desde el mínimo intradía; Entel, Parque Arauco y Cencosud lideraron las alzas visibles.",
+        "development": "El MSCI IPSA cerró el 3 de diciembre en 10.815,65 puntos, un avance diario de 0,91% o 97,64 puntos. La sesión mostró una recuperación desde un mínimo intradía de 10.660,90 y terminó cerca de la parte alta del rango, cuyo máximo fue 10.851,27. Entel subió 3,25%, Parque Arauco 3,09% y Cencosud 2,13% entre los componentes con mayores avances publicados por las corredoras consultadas. El IGPA, que representa un universo más amplio de acciones locales, ganó 0,88%. La coincidencia entre ambos índices muestra que la recuperación no quedó confinada al indicador selectivo, aunque no permite atribuir el movimiento a una causa única.\n\nUna jornada positiva no establece por sí sola un cambio de tendencia. El IPSA seguía por debajo de su máximo de 52 semanas de 11.720,12 puntos, aunque acumulaba un retorno positivo en 2026 al cierre. La lectura útil está en separar nivel, rango y persistencia: el rebote desde el mínimo muestra una mejora durante la sesión, la cercanía al máximo diario describe la fortaleza del cierre y las próximas ruedas dirán si se conserva. Para evitar atribuciones no demostradas, el dato debe observarse junto con volumen, resultados empresariales y condiciones externas, sin convertir la simultaneidad de esos factores en causalidad automática.",
+        "anchor": "ipsa-cierre-amplitud-3-diciembre-2026",
+        "sources": [
+          {
+            "name": "Scotiabank Chile — cierre y rango intradía del IPSA",
+            "url": "https://scotiabankchile.finmarketslive.cl/www/corredora.html"
+          },
+          {
+            "name": "LarrainVial — indicadores de mercado y principales acciones",
+            "url": "https://mercados.larrainvial.com/www/v2/index.html"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "El cobre rebota mientras China paga una prima elevada",
+        "deck": "El contrato a tres meses cerró en US$12.322 por tonelada y la prima de Yangshan se sostuvo en US$405, señal de oferta física ajustada.",
+        "development": "El cobre a tres meses de la Bolsa de Metales de Londres terminó el 3 de diciembre en torno a US$12.322 por tonelada, mientras el precio de contado se ubicó en US$12.276,50. El metal acumuló una tercera sesión de recuperación después de la fuerte corrección de noviembre. En paralelo, Shanghai Metals Market mantuvo en US$405 por tonelada la prima promedio de los warrants de cobre en Yangshan, con un rango de US$360 a US$450. Esa prima se paga sobre la referencia internacional para ingresar metal a China y funciona como indicador de disponibilidad y demanda de importación en el mercado físico.\n\nLas dos señales no son equivalentes. El rebote del futuro refleja expectativas globales, posicionamiento y condiciones financieras; la prima de Yangshan describe un mercado físico específico y puede subir por retrasos de cargamentos o escasez inmediata. Los inventarios aduaneros de zonas francas chinas bajaron a 10.400 toneladas en la semana, según SMM, reforzando la lectura de estrechez local. Aun así, las existencias registradas en la LME rondaban 347.525 toneladas, por lo que no corresponde inferir una escasez mundial uniforme. La prueba para la recuperación será que los precios sostengan el avance sin perder las primas físicas y que los inventarios disminuyan de forma más amplia, en vez de limitarse a una reasignación regional de metal.",
+        "anchor": "cobre-rebote-prima-yangshan-diciembre-2026",
+        "sources": [
+          {
+            "name": "London Metal Exchange — precios oficiales del cobre",
+            "url": "https://www.lme.com/en/Market-data/Reports-and-data/LME-Official-Prices"
+          },
+          {
+            "name": "Shanghai Metals Market — prima de Yangshan e inventarios en China",
+            "url": "https://news.metal.com/newscontent/FZSXK5CZMCMLNJTQRVAJ4GLEANZUET64MA34HLA-trading-in-the-market-heated-up-again-during-the-week-and-imported-copper-premiums-rose-smm-yangshan-copper-weekly-review"
+          },
+          {
+            "name": "CME Group — tercera sesión de avance en futuros de cobre",
+            "url": "https://www.cmegroup.com/videos/2026/12/03/copper-futures-rally-for-3rd-straight-session-as-ore-tightens-1.html"
+          }
+        ]
+      }
+    ]
+  }
+}
