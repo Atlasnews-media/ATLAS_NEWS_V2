@@ -1,11 +1,11 @@
 ---
 title: "Las empresas moderan costos, pero el tipo de cambio mantiene presión sobre precios"
 summary: "La EDEP muestra menor intensidad en el alza de costos y ventas débiles, pero una influencia creciente del tipo de cambio y expectativas empresariales de inflación todavía en 4% a doce meses."
-publishedAt: "2026-12-04T06:16:00-03:00"
+publishedAt: "2026-12-04T06:47:07-03:00"
 cutoffAt: "2026-12-04T06:15:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - inflacion
