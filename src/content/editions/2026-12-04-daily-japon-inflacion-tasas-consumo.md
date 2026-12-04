@@ -1,11 +1,11 @@
 ---
 title: "Japón enfrenta más inflación y tasas mientras el consumo se debilita"
 summary: "El Banco de Japón anticipa mayores presiones de precios en 2027 y una probable alza en diciembre, aunque el consumo y la actividad limitan la velocidad del ajuste."
-publishedAt: "2026-12-04T05:59:22-03:00"
+publishedAt: "2026-12-04T06:46:57-03:00"
 cutoffAt: "2026-12-04T05:59:21-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - japon
   - banco-de-japon
