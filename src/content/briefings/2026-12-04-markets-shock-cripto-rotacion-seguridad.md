@@ -1,11 +1,11 @@
 ---
 title: "El shock criptográfico rota capital hacia oro y ciberseguridad"
 summary: "Bitcoin extendió su caída a un mínimo de dos años, mientras oro y acciones de ciberseguridad captaron flujos. La ausencia de un ataque práctico demostrado limita el contagio, pero no elimina la prima de incertidumbre."
-publishedAt: "2026-12-04T06:20:00-03:00"
+publishedAt: "2026-12-04T06:47:17-03:00"
 cutoffAt: "2026-12-04T06:19:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - criptomonedas
