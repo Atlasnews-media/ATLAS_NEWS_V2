@@ -1,11 +1,11 @@
 ---
 title: "La economía global resiste, pero agota los amortiguadores del shock"
 summary: "La OCDE elevó sus proyecciones por la inversión en IA y una mejor adaptación energética, pero advierte que inventarios, ahorro y espacio fiscal están perdiendo capacidad."
-publishedAt: "2026-12-05T06:07:11-03:00"
+publishedAt: "2026-12-05T06:46:49-03:00"
 cutoffAt: "2026-12-05T06:07:10-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - economia-global
   - ocde
