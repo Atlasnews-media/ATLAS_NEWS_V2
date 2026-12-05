@@ -1,11 +1,11 @@
 ---
 title: "La caída tecnológica no arrastró a todo el mercado"
 summary: "El Nasdaq cedió 2,4% y los Treasury ganaron terreno tras el débil empleo de Estados Unidos, pero la amplitud positiva reveló una corrección concentrada en IA."
-publishedAt: "2026-12-05T06:19:18-03:00"
+publishedAt: "2026-12-05T06:47:15-03:00"
 cutoffAt: "2026-12-05T06:19:17-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - tecnologia
