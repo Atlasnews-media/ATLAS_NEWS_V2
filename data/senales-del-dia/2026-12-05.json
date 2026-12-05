@@ -1,0 +1,119 @@
+{
+  "status": "READY",
+  "date": "2026-12-05",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "AWS abre acceso general a servidores Vera Rubin",
+        "deck": "Las instancias P7 ofrecen hasta 2,6 veces más cómputo GPU que la generación anterior y ya se contratan por bloques de capacidad en dos regiones.",
+        "development": "Amazon Web Services anunció la disponibilidad general de sus EC2 P7-VeraRubin UltraServers y P7-Rubin, la primera oferta comercial de la nube basada en la nueva arquitectura de Nvidia. Cada UltraServer enlaza 72 GPU Rubin dentro de un único dominio NVLink y entrega, según AWS, 2,3 veces el cómputo y 2,4 veces el ancho de banda de memoria de los P6e-GB300. Las instancias P7-Rubin integran ocho GPU y elevan el cómputo hasta 2,6 veces frente a P6-B300. La disponibilidad inicial se limita a bloques de capacidad: los UltraServers operan en Virginia del Norte y las instancias en Oregón.\n\nEl anuncio convierte una hoja de ruta de hardware en capacidad que clientes pueden reservar para entrenamiento, inferencia, modelos multimodales y posentrenamiento por refuerzo. Nvidia agregó que las empresas ampliaron integraciones de software para procesamiento de datos, agentes y robótica, pero las cifras publicadas comparan configuraciones del proveedor y no costos completos por tarea. La decisión de migrar dependerá de precio, utilización, disponibilidad regional, consumo eléctrico y rendimiento de cada modelo. El próximo indicador verificable será la expansión a más regiones y la evidencia de cargas reales que mantengan las ventajas declaradas fuera de pruebas controladas.",
+        "anchor": "aws-ec2-p7-vera-rubin-disponibilidad-2026",
+        "sources": [
+          {
+            "name": "AWS — disponibilidad general de EC2 P7 Vera Rubin y P7 Rubin",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-p7-verarubin-rubin-available/"
+          },
+          {
+            "name": "NVIDIA — lanzamiento de Vera Rubin en Amazon EC2",
+            "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Etiopía unifica la jefatura del Estado y del Gobierno",
+        "deck": "La reforma elimina el cargo de primer ministro, mantiene la elección parlamentaria del Ejecutivo y entrará en vigor el 8 de diciembre.",
+        "development": "Las dos cámaras del Parlamento etíope ratificaron una reforma constitucional que fusiona las funciones de presidente y primer ministro en una sola jefatura ejecutiva. El nuevo presidente será jefe de Estado, jefe de Gobierno, presidente del Consejo de Ministros y comandante en jefe. La Cámara de Representantes lo elegirá entre sus miembros y podrá removerlo mediante una moción de censura. El texto también crea una vicepresidencia y limita al titular a dos mandatos de seis años. Una proclamación aprobada el 4 de diciembre fijó la entrada en vigor para el día 8.\n\nEl cambio de título no transforma a Etiopía en un sistema presidencial con elección directa. La reforma conserva la dependencia del Ejecutivo respecto de la mayoría parlamentaria y exige consentimiento legislativo para convocar elecciones anticipadas. Durante la transición, el primer ministro Abiy Ahmed pasará a la presidencia sin una votación nacional separada; Associated Press informó que su juramento está previsto para abril de 2027. La magnitud institucional exige distinguir lo ya aprobado de su implementación: quedan por observar la publicación íntegra en la gaceta, la aplicación de las nuevas reglas regionales y la forma en que el Parlamento ejerza sus facultades de control.",
+        "anchor": "etiopia-reforma-constitucional-ejecutivo-unificado-2026",
+        "sources": [
+          {
+            "name": "Ethiopian Broadcasting Corporation — contenido de la reforma constitucional",
+            "url": "https://www.ebc.et/English/Home/NewsDetails?NewsId=10189"
+          },
+          {
+            "name": "Associated Press — alcance parlamentario y transición de la reforma",
+            "url": "https://apnews.com/article/3f1f75dae38fff0c193bc52cfc4c1741"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "SAAM distribuirá US$40 millones en diciembre",
+        "deck": "El dividendo provisorio equivale a US$0,0041083 por acción, con fecha de corte el 21 y pago desde el 28 de diciembre.",
+        "development": "El directorio de Sociedad Matriz SAAM aprobó un dividendo provisorio por US$40 millones con cargo al ejercicio 2026. El monto equivale a US$0,0041083190941 por acción y se pagará a partir del 28 de diciembre a quienes estén inscritos en el registro de accionistas al cierre del 21 de diciembre. La compañía comunicó la decisión como hecho esencial a la Comisión para el Mercado Financiero. El valor definitivo recibido en pesos dependerá de las condiciones de conversión informadas por la sociedad, por lo que no corresponde convertir el monto por acción con un tipo de cambio observado hoy.\n\nEl pago duplica el dividendo provisorio de US$20 millones acordado en noviembre de 2025, antecedente consignado en los estados financieros del tercer trimestre de SAAM. Esa comparación describe un aumento de la distribución interina, pero no anticipa el dividendo definitivo de 2026 ni demuestra que la política futura vaya a mantener el mismo ritmo. Para el accionista, los hitos verificables son la fecha de registro, la publicación de la equivalencia en moneda local y el desembolso. La señal corporativa es una decisión concreta de distribución de caja; su efecto sobre la acción dependerá también del ajuste por dividendo, resultados operacionales y expectativas del mercado.",
+        "anchor": "saam-dividendo-provisorio-diciembre-2026",
+        "sources": [
+          {
+            "name": "CMF — buscador oficial de hechos esenciales",
+            "url": "https://www.cmfchile.cl/portal/principal/623/w4-propertyvalue-48683.html"
+          },
+          {
+            "name": "BolsaChile — hecho esencial y calendario del dividendo de SAAM",
+            "url": "https://bolsachile.com/cl/hechos-esenciales"
+          },
+          {
+            "name": "SAAM — estados financieros del tercer trimestre de 2026",
+            "url": "https://www.saam.com/wp-content/uploads/2026/11/Estados-Financieros-3T2026.pdf"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "CMF reabre consulta sobre modelos internos de riesgo bancario",
+        "deck": "La segunda propuesta elimina plazos rígidos de adopción, fija etapas de evaluación y ajusta parámetros para provisiones y capital crediticio.",
+        "development": "La Comisión para el Mercado Financiero abrió por tres semanas una segunda consulta pública sobre el uso de metodologías internas para calcular provisiones y activos ponderados por riesgo de crédito. La propuesta crea el Capítulo 21-9 de la normativa bancaria y modifica reglas prudenciales y contables relacionadas. Frente al borrador inicial, elimina el umbral mínimo de 20% para la primera solicitud y el plazo de cinco años para completar la adopción. Cada banco deberá proponer su propia secuencia y materialidad en un plan aprobado por su directorio, sujeto a revisión de la CMF bajo un principio de cumplir o explicar.\n\nEl regulador también propone tres etapas de evaluación: hasta cuatro meses para pronunciarse sobre el plan, una preevaluación esperada de seis meses y una revisión de candidatura estimada en 18 meses. La pérdida dado el incumplimiento para exposiciones sin garantía elegible bajaría a 45% en contrapartes financieras y 40% en las demás, en lugar del 75% planteado antes. La consulta no equivale a una norma vigente ni autoriza automáticamente modelos. La adopción seguirá requiriendo evaluación supervisora y capacidad de datos, gobernanza y personal especializado. Los comentarios podrán modificar el texto antes de su emisión; por eso el efecto definitivo sobre provisiones y capital sólo podrá evaluarse con la versión final.",
+        "anchor": "cmf-segunda-consulta-modelos-internos-riesgo-2026",
+        "sources": [
+          {
+            "name": "CMF — segunda consulta sobre metodologías internas bancarias",
+            "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115398.html"
+          },
+          {
+            "name": "CMF — propuesta inicial y marco de adopción de modelos internos",
+            "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-112311.html"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "El IPSA devuelve parte del rebote y cierra en 10.755 puntos",
+        "deck": "El índice cayó 0,55% el viernes y el IGPA retrocedió 0,48%; Santander Chile avanzó mientras Falabella y Enel Américas bajaron.",
+        "development": "El S&P IPSA terminó la sesión del 4 de diciembre en 10.755,75 puntos, una baja diaria de 0,55% o 59,90 puntos. El movimiento devolvió parte del avance de 0,91% registrado el día anterior, cuando el índice había cerrado en 10.815,65. El IGPA, que abarca un universo más amplio de acciones locales, retrocedió 0,48%. La coincidencia entre ambos índices confirma una sesión negativa, aunque la variación fue menor que la observada en los grandes indicadores tecnológicos estadounidenses y no permite atribuir el cierre chileno a un único catalizador.\n\nLa composición fue desigual. Santander Chile subió 1,62% y Banco de Chile quedó casi sin cambios, mientras BCI perdió 1,6%. En consumo y servicios, Falabella bajó 1,75%, Cencosud 1,09% y Latam 1,34%; Mallplaza retrocedió cerca de 3,4%. SQM-B y Copec avanzaron levemente. Esa dispersión indica que el cierre no fue una venta uniforme de todas las acciones del IPSA. La próxima prueba será la persistencia: volumen, amplitud, tipo de cambio y desempeño sectorial permitirán distinguir una pausa después del rebote de una corrección más extendida, sin convertir una sola rueda en cambio de tendencia.",
+        "anchor": "ipsa-cierre-4-diciembre-2026",
+        "sources": [
+          {
+            "name": "LarrainVial — cierre del IPSA e IGPA del 4 de diciembre",
+            "url": "https://mercados.larrainvial.com/www/v2/index.html"
+          },
+          {
+            "name": "The Rio Times — tablero y dispersión de acciones chilenas",
+            "url": "https://www.riotimesonline.com/chile-markets-ipsa-peso-friday-december-4-2026/"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Los fletes de graneles repuntan al cierre de la semana",
+        "deck": "El índice Capesize 5TC recuperó US$5.052 diarios desde el mínimo del martes, apoyado por más carga en el Pacífico y menor oferta de naves.",
+        "development": "Los fletes de carga seca recuperaron terreno en la segunda mitad de la semana. El índice Capesize 5TC de Baltic Exchange subió desde US$43.012 diarios el martes hasta US$48.064 el viernes. En el Pacífico, cuatro grandes mineras volvieron a contratar naves hacia el jueves y las referencias para la ruta Australia Occidental-China avanzaron desde US$14,40-US$15 por tonelada al inicio de la semana hasta operaciones cercanas a US$16. El Atlántico Norte también se fortaleció por una disponibilidad más estrecha de barcos y mayor actividad transatlántica y de viajes largos.\n\nEl repunte no fue homogéneo. El Atlántico Sur permaneció más débil y las ofertas Brasil-China cedieron desde la zona de US$36 hacia US$34, aunque una lista de buques más corta dio soporte al cierre. Panamax mantuvo una tendencia ascendente y Ultramax/Supramax mejoró en varias regiones, con demanda de granos, chatarra y petcoke. Los fletes miden el costo de mover materias primas y responden simultáneamente a carga disponible, posición de la flota y duración de rutas; no son una lectura directa del crecimiento mundial. La continuidad dependerá de nuevos cargamentos de mineral y granos, capacidad disponible y estabilidad de las rutas durante diciembre.",
+        "anchor": "fletes-graneles-baltic-cierre-semana-diciembre-2026",
+        "sources": [
+          {
+            "name": "Baltic Exchange vía The Edge Malaysia — reporte semanal de fletes",
+            "url": "https://theedgemalaysia.com/node/828559"
+          },
+          {
+            "name": "BalticDryIndex.com — cierre diario de los índices de carga seca",
+            "url": "https://www.balticdryindex.com/"
+          }
+        ]
+      }
+    ]
+  }
+}
