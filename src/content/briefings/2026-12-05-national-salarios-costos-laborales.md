@@ -1,11 +1,11 @@
 ---
 title: "Los salarios reales mejoran, pero el costo laboral presiona la contratación"
 summary: "Las remuneraciones reales crecieron 2,9% anual en octubre, pero los costos laborales avanzaron más que los salarios en un mercado con 10% de desocupación."
-publishedAt: "2026-12-05T06:18:30-03:00"
+publishedAt: "2026-12-05T06:47:00-03:00"
 cutoffAt: "2026-12-05T06:18:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - salarios
