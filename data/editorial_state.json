@@ -3,14 +3,14 @@
     {
       "id": "oil-geopolitics-inflation",
       "topic": "Petróleo, geopolítica e inflación",
-      "thesis": "La confrontación entre Estados Unidos e Irán mantiene un riesgo físico y medible en Ormuz: incidentes repetidos sobre tanqueros y flujos petroleros inferiores a los niveles previos amplían la exposición de energía, seguros, comercio e inflación.",
+      "thesis": "La confrontación en Medio Oriente mantiene un riesgo físico sobre energía, comercio e inflación; la economía global absorbió parte del shock mediante inventarios, oferta alternativa y apoyo fiscal, pero esos amortiguadores están perdiendo capacidad.",
       "status": "confirmed",
-      "last_evidence": "Irán afirmó el 2 de diciembre que cinco tanqueros tocaron minas durante el martes, aunque no identificó las naves y los reportes marítimos independientes no confirmaron todos los casos. Como antecedente histórico, Kpler registró cinco buques de carga el 15 de agosto y ninguno el 16, frente a 31 el fin de semana previo; esos datos no describen diciembre. La EIA estimó que el flujo petrolero por Ormuz fue de 9,1 millones de barriles diarios en el tercer trimestre, muy por debajo de 21,6 millones a fines de 2025.",
-      "effect": "Refuerza la tesis de riesgo operativo, pero no permite atribuir a los incidentes de diciembre una nueva caída del tráfico. La reducción del flujo trimestral frente a 2025 documenta una restricción estructural; la atribución específica a minas continúa sin verificación independiente completa.",
-      "base_scenario": "Ormuz mantiene un riesgo de operación intermitente, con rutas autorizadas por Irán, transpondedores apagados e incidentes recurrentes; inventarios, oleoductos alternativos y desvíos amortiguan sólo una parte del shock si la navegación vuelve a restringirse.",
-      "invalidate_if": "Una normalización sostenida del tránsito, caída verificable de incidentes y un acuerdo que reabra rutas debilitarían la tesis; nuevos daños confirmados, víctimas, cierres prolongados o menor flujo físico la reforzarían.",
-      "watch": "Identidad y estado de los tanqueros, avisos de UKMTO y agencias marítimas, atribución de minas o proyectiles, tránsito Kpler y Vortexa, rutas aprobadas por Irán, respuesta de Estados Unidos, inventarios, oleoductos alternativos, seguros, fletes y transmisión a inflación.",
-      "last_publication": "/ediciones/2026-12-02-daily-ormuz-restriccion-comercio-energetico/"
+      "last_evidence": "El 4 de diciembre la OCDE elevó el crecimiento mundial de 2026 a 3,2%, pero indicó que el shock energético fue amortiguado con inventarios, refinación alternativa y apoyo fiscal. Las reservas europeas de gas están en su menor nivel estacional en más de quince años y la inflación del G20 seguiría en 3,7% durante 2027.",
+      "effect": "Confirma que la disrupción energética no detuvo el crecimiento, pero amplía la tesis desde el riesgo operativo de Ormuz hacia la pérdida de capacidad global para absorber otro shock. Menores inventarios y mayor presión fiscal elevan el costo de una nueva interrupción.",
+      "base_scenario": "La economía global mantiene crecimiento cercano a 3,3% en 2027 con energía cara, oferta alternativa y adaptación empresarial, pero inventarios reducidos y menor espacio fiscal hacen más vulnerable el escenario a nuevas interrupciones en Golfo, Ormuz o Bab el-Mandeb.",
+      "invalidate_if": "Una normalización sostenida de rutas, reposición amplia de inventarios y caída duradera de energía e inflación debilitarían la tesis; nuevas interrupciones, reservas más bajas o un repunte persistente de costos la reforzarían.",
+      "watch": "Tránsito por Ormuz y Bab el-Mandeb, avisos marítimos, inventarios de petróleo y gas, refinación fuera del Golfo, oferta alternativa, seguros, fletes, subsidios fiscales, inflación del G20 y transmisión a actividad.",
+      "last_publication": "/ediciones/2026-12-05-daily-crecimiento-global-amortiguadores/"
     },
     {
       "id": "us-employment-fed-rates",
@@ -27,14 +27,14 @@
     {
       "id": "ai-monetization-selectivity",
       "topic": "Inteligencia artificial y selectividad bursátil",
-      "thesis": "La inversión en inteligencia artificial conserva impulso real y acceso excepcional a capital, y ya se transmite desde comercio e inversión hacia crecimiento e inflación; en economías exportadoras de chips puede exigir tasas más altas antes de que la monetización final del ciclo quede plenamente demostrada.",
+      "thesis": "La inversión en inteligencia artificial ya sostiene producción, comercio y crecimiento global, pero su concentración en pocas empresas y relaciones financieras circulares aumenta la selectividad y el riesgo de contagio antes de que la productividad final quede plenamente demostrada.",
       "status": "confirmed",
-      "last_evidence": "El 1 de diciembre Corea del Sur informó que sus exportaciones de noviembre aumentaron 100,2% anual hasta un récord de US$121.640 millones: los semiconductores crecieron 264,9% y los computadores 410,3%. Los PMI manufactureros de Japón, Corea del Sur y Taiwán subieron a 53,6, 52,4 y 55,7, mientras el PMI oficial chino permaneció en 49,4.",
-      "effect": "Confirma que la demanda física por inteligencia artificial sobrevivió a la corrección bursátil de noviembre y ya sostiene producción y comercio a escala regional. La divergencia china y el riesgo de nuevas restricciones estadounidenses mantienen, sin embargo, la concentración y la selectividad del ciclo.",
-      "base_scenario": "La inversión en IA continúa, sostiene exportaciones y capacidad manufacturera asiática y mantiene acceso selectivo a capital; los bancos centrales de economías beneficiadas retiran estímulo gradualmente, mientras proyectos dependientes de deuda, contratos circulares o nuevas emisiones enfrentan mayor costo de financiamiento.",
-      "invalidate_if": "Una caída sostenida de pedidos de chips, revisiones fuertes a la baja de crecimiento e inversión, menor inflación y recortes de tasas debilitarían la transmisión macroeconómica; continuidad exportadora, ampliación sectorial y nuevos ajustes monetarios la reforzarían.",
-      "watch": "Exportaciones coreanas de semiconductores y computadores, PMI y pedidos de Japón, Corea del Sur, Taiwán y China, gasto de capital en centros de datos, regulación estadounidense, demanda de memoria y servidores, energía, ingresos y caja, crédito privado y spreads.",
-      "last_publication": "/ediciones/2026-12-01-daily-asia-chips-industria/"
+      "last_evidence": "El 4 de diciembre la OCDE atribuyó parte de la mejora del crecimiento mundial a la inversión y el comercio asociados a IA. También advirtió que el ciclo está concentrado en pocas empresas, con financiamientos circulares y diferenciales de crédito más amplios frente a otros emisores de alta calidad.",
+      "effect": "Confirma la transmisión macroeconómica del ciclo de IA más allá de exportaciones asiáticas, pero refuerza su fragilidad financiera. Una corrección bursátil combinada con energía cara y mayores primas de riesgo podría restar 0,7 puntos al crecimiento mundial de 2027.",
+      "base_scenario": "La inversión en IA continúa sosteniendo crecimiento, exportaciones y capacidad industrial durante 2027, con acceso selectivo a capital; la productividad se amplía gradualmente, mientras proyectos dependientes de deuda o contratos circulares enfrentan mayor escrutinio.",
+      "invalidate_if": "Una caída sostenida de inversión, pedidos e ingresos o una ruptura del financiamiento circular debilitarían el soporte al crecimiento; productividad verificable, ampliación sectorial y caja suficiente confirmarían un ciclo más durable.",
+      "watch": "Gasto de capital en centros de datos, pedidos de chips y servidores, energía, productividad, ingresos y caja, crédito privado, CDS y spreads, relaciones circulares entre proveedores y clientes, regulación y comercio asiático.",
+      "last_publication": "/ediciones/2026-12-05-daily-crecimiento-global-amortiguadores/"
     },
     {
       "id": "chile-inflation-activity-rates",

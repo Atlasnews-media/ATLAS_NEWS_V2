@@ -1,0 +1,21 @@
+VOZ 1: El cierre del viernes dejó una señal más precisa que una simple caída de Wall Street. El Nasdaq perdió 2,4% y el S&P 500 bajó 1,5%, pero más acciones del S&P subieron que bajaron. Eso significa que el daño estuvo muy concentrado.
+VOZ 2: ¿Concentrado dónde?
+VOZ 1: En las grandes tecnológicas vinculadas a inteligencia artificial. Nvidia cayó 7,8% después de un reporte sobre un posible retraso en su presentación trimestral. Al mismo tiempo, reaparecieron dudas sobre si los ingresos y la productividad del ecosistema de IA justificarán todo el gasto en chips y centros de datos.
+VOZ 2: Pero si el S&P cayó 1,5%, ¿cómo puede hablarse de amplitud positiva?
+VOZ 1: Porque el índice está ponderado por capitalización. Unas pocas empresas gigantes pueden arrastrarlo aunque la acción mediana se comporte mejor. El Russell 2000, que reúne compañías más pequeñas, cedió sólo 0,2%. La lectura no es que todo el mercado abandonó el riesgo, sino que el castigo se concentró en los nombres con mayor peso y expectativas más exigentes.
+VOZ 2: ¿Qué papel jugó el informe de empleo de Estados Unidos?
+VOZ 1: Cambió sobre todo tasas y monedas. En noviembre se perdieron 6.000 empleos, cuando el consenso esperaba cerca de 90.000 nuevos puestos. Además, septiembre y octubre fueron revisados a la baja en 78.000 empleos combinados. Los Treasury subieron de precio y sus rendimientos bajaron cerca de cinco puntos base tanto a dos como a diez años.
+VOZ 2: ¿Eso confirma una recesión o un giro inmediato de la Reserva Federal?
+VOZ 1: No. La tasa de desocupación bajó a 4,0% y los salarios por hora crecieron 0,2% mensual y 3,0% anual. El dato muestra menor impulso en la creación de empleo, pero no un deterioro uniforme. Para la Fed, eso reduce el argumento a favor de movimientos más agresivos, aunque no elimina la preocupación por inflación.
+VOZ 2: Entonces las acciones tecnológicas y los bonos reaccionaron a historias diferentes.
+VOZ 1: En buena medida, sí. Los bonos respondieron al empleo débil y a la búsqueda de refugio cuando se profundizó la caída tecnológica. Las acciones castigaron la concentración en IA y las dudas específicas sobre reportes e ingresos. Esa separación explica por qué los rendimientos bajaron sin que toda la bolsa cayera por igual.
+VOZ 2: ¿Qué ocurrió en dólar y commodities?
+VOZ 1: El dólar retrocedió tras el informe laboral, aunque todavía se encaminó a una sexta semana de avance. El petróleo extendió sus pérdidas porque el empleo débil añadió dudas de demanda a un aumento de inventarios de crudo y combustibles en Estados Unidos. El oro, en cambio, recortó sus pérdidas cuando bajaron los rendimientos y el dólar.
+VOZ 2: ¿Cómo se conecta esto con la General del día?
+VOZ 1: La General explica que la inversión en IA sostiene parte del crecimiento mundial, pero también que está concentrada en pocas empresas y relaciones financieras. El cierre del viernes llevó esa advertencia al precio: una duda sobre el núcleo tecnológico hizo caer los índices grandes, aunque la amplitud siguió siendo relativamente resistente.
+VOZ 2: ¿Y hay una conexión material con Nacional?
+VOZ 1: Sólo una muy acotada. Nacional muestra salarios reales mejores, pero costos laborales más altos y desempleo de 10% en Chile. Mercados añade que el escenario externo combina tasas largas todavía elevadas, dólar firme en la semana y alta selectividad tecnológica. Son condiciones financieras relevantes, pero no prueban una transmisión inmediata hacia empleo o precios chilenos.
+VOZ 2: ¿Qué debe observarse cuando reabra el mercado?
+VOZ 1: Primero, si la venta se amplía desde semiconductores hacia crédito, empresas pequeñas y sectores defensivos. Si eso ocurre, la corrección dejaría de ser concentrada. Segundo, la diferencia entre el S&P ponderado por capitalización y su versión equiponderada: una brecha persistente confirmaría que el problema sigue en los gigantes.
+VOZ 2: ¿Y la tercera señal?
+VOZ 1: El Treasury a dos años y el dólar antes de la decisión de la Fed. Si ambos siguen bajando, el mercado estará descontando menos endurecimiento. Si rebotan, significará que la caída del empleo no bastó para cambiar la lectura de inflación. En IA, las aclaraciones sobre reportes, ingresos y gasto de capital decidirán si fue un ajuste de valoración o una revisión más profunda del ciclo.

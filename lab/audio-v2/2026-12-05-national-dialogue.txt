@@ -1,0 +1,19 @@
+VOZ 1: La señal local de hoy tiene dos caras. En octubre, las remuneraciones reales crecieron 2,9% frente al mismo mes del año anterior. Eso significa que, en promedio, los salarios avanzaron por encima de los precios y recuperaron poder de compra.
+VOZ 2: ¿Entonces es una buena noticia para el consumo y para los hogares?
+VOZ 1: Es favorable para quienes mantienen un empleo, pero no describe a todo el mercado laboral. El índice nominal de remuneraciones aumentó 7,6% anual, mientras la tasa de desocupación llegó a 10% en el trimestre agosto-octubre. Además, el número de personas ocupadas cayó 0,4% anual y los asalariados formales disminuyeron 2,6%.
+VOZ 2: O sea, mejora el ingreso de los ocupados, pero se vuelve más difícil entrar o permanecer en el empleo formal.
+VOZ 1: Exactamente. Por eso no conviene leer el dato salarial de forma aislada. Los hogares con empleo pueden recomponer consumo, pero el beneficio es menos amplio si aumenta la desocupación o si parte del empleo se desplaza hacia la informalidad.
+VOZ 2: ¿Y cuál es la segunda cara de la señal?
+VOZ 1: El costo para las empresas creció más que los salarios. El índice de costos laborales aumentó 8,4% anual, ocho décimas por encima de las remuneraciones nominales. El costo laboral medio por hora total llegó a 8.847 pesos y subió 9,3%, mientras la remuneración media por hora ordinaria fue de 7.671 pesos y aumentó 8,8%.
+VOZ 2: ¿Esa diferencia implica automáticamente menos contratación?
+VOZ 1: No automáticamente. Una empresa puede absorber el mayor costo con menores márgenes, traspasar parte a precios o ajustar horas y nuevas contrataciones. Los datos del INE muestran la presión, pero todavía no identifican qué canal dominará. Comercio, industria manufacturera y construcción fueron los sectores con mayores incidencias positivas en remuneraciones y costos, de modo que habrá que observar su empleo, ventas y precios.
+VOZ 2: ¿Puede esta combinación alimentar inflación?
+VOZ 1: Puede hacerlo si los costos persisten y las empresas logran traspasarlos, especialmente en servicios. Pero también hay una fuerza en sentido contrario: una desocupación de 10% y una caída del empleo formal indican holgura y demanda laboral débil. El dato observado es que el costo laboral sube más que el salario; el traspaso a precios es una posibilidad, no un hecho comprobado.
+VOZ 2: ¿Y qué agrega esto a la lectura de la General de hoy?
+VOZ 1: La General describe una economía mundial que resiste, aunque con menos amortiguadores. En Chile aparece un contraste parecido en capacidad de absorción: el ingreso real mejora para quienes conservan trabajo, mientras las empresas enfrentan una cuenta laboral mayor y las personas que buscan empleo encuentran un mercado más estrecho. No es una causalidad directa, sino una forma de ordenar los riesgos locales.
+VOZ 2: Entonces, ¿qué habría que mirar para saber si la mejora salarial es sostenible y amplia?
+VOZ 1: Primero, la próxima encuesta de empleo: si se estabiliza la desocupación y vuelven a crecer los asalariados formales, el avance del salario real tendrá una base más sólida. Segundo, la brecha entre remuneraciones y costos laborales: si se reduce, baja la presión sobre márgenes y contratación.
+VOZ 2: ¿Y el tercer punto?
+VOZ 1: El IPC de noviembre y, dentro de él, los servicios. Si los precios de servicios se mantienen persistentes junto con costos laborales altos, aumentará la evidencia de traspaso. Si la inflación se modera y el empleo se estabiliza, la lectura será más favorable: recuperación de poder de compra sin una nueva presión generalizada.
+VOZ 2: La conclusión, entonces, no es simplemente que los salarios suben.
+VOZ 1: La conclusión es más precisa: los salarios reales mejoran, pero el costo laboral avanza todavía más y esa diferencia aparece en un mercado con alta desocupación. La próxima etapa consiste en comprobar quién absorbe la brecha: márgenes, precios o contratación.
