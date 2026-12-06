@@ -1,11 +1,11 @@
 ---
 title: "El gas cerró a la baja antes de conocer el retraso de Qatar"
 summary: "El TTF cayó 3,7% el viernes por mayores llegadas de GNL, pero la demora de capacidad qatarí se conoció con los mercados cerrados y aún no tiene precio observable."
-publishedAt: "2026-12-06T06:16:05-03:00"
+publishedAt: "2026-12-06T06:49:11-03:00"
 cutoffAt: "2026-12-06T06:16:04-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - gas-natural

@@ -1,11 +1,11 @@
 ---
 title: "Ormuz retrasa la capacidad de GNL y prolonga el shock energético"
 summary: "Qatar confirmó demoras en dos fases de North Field porque equipos críticos no pueden cruzar Ormuz. El daño ya alcanza la inversión futura y la oferta plena no se recuperaría antes de 2029."
-publishedAt: "2026-12-06T06:02:36-03:00"
+publishedAt: "2026-12-06T06:49:11-03:00"
 cutoffAt: "2026-12-06T06:00:55-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - estrecho-de-ormuz
   - qatar

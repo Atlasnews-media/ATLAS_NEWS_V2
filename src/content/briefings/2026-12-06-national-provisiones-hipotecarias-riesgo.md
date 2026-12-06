@@ -1,11 +1,11 @@
 ---
 title: "La CMF recalibra el riesgo hipotecario y abre un espacio acotado al crédito"
 summary: "La propuesta reduce de forma acotada las provisiones totales y baja el costo prudencial de créditos con LTV entre 80% y 90%, sin obligar a los bancos a prestar más."
-publishedAt: "2026-12-06T06:14:25-03:00"
+publishedAt: "2026-12-06T06:49:11-03:00"
 cutoffAt: "2026-12-06T06:14:24-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - vivienda
