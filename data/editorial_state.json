@@ -3,14 +3,14 @@
     {
       "id": "oil-geopolitics-inflation",
       "topic": "Petróleo, geopolítica e inflación",
-      "thesis": "La confrontación en Medio Oriente mantiene un riesgo físico sobre energía, comercio e inflación; la economía global absorbió parte del shock mediante inventarios, oferta alternativa y apoyo fiscal, pero esos amortiguadores están perdiendo capacidad.",
+      "thesis": "La confrontación en Medio Oriente ya restringe flujos energéticos y también inversión futura: inventarios, oferta alternativa y apoyo fiscal amortiguaron el shock inicial, pero los retrasos de capacidad de GNL y las reparaciones prolongadas reducen el margen global de adaptación.",
       "status": "confirmed",
-      "last_evidence": "El 4 de diciembre la OCDE elevó el crecimiento mundial de 2026 a 3,2%, pero indicó que el shock energético fue amortiguado con inventarios, refinación alternativa y apoyo fiscal. Las reservas europeas de gas están en su menor nivel estacional en más de quince años y la inflación del G20 seguiría en 3,7% durante 2027.",
-      "effect": "Confirma que la disrupción energética no detuvo el crecimiento, pero amplía la tesis desde el riesgo operativo de Ormuz hacia la pérdida de capacidad global para absorber otro shock. Menores inventarios y mayor presión fiscal elevan el costo de una nueva interrupción.",
-      "base_scenario": "La economía global mantiene crecimiento cercano a 3,3% en 2027 con energía cara, oferta alternativa y adaptación empresarial, pero inventarios reducidos y menor espacio fiscal hacen más vulnerable el escenario a nuevas interrupciones en Golfo, Ormuz o Bab el-Mandeb.",
-      "invalidate_if": "Una normalización sostenida de rutas, reposición amplia de inventarios y caída duradera de energía e inflación debilitarían la tesis; nuevas interrupciones, reservas más bajas o un repunte persistente de costos la reforzarían.",
-      "watch": "Tránsito por Ormuz y Bab el-Mandeb, avisos marítimos, inventarios de petróleo y gas, refinación fuera del Golfo, oferta alternativa, seguros, fletes, subsidios fiscales, inflación del G20 y transmisión a actividad.",
-      "last_publication": "/ediciones/2026-12-05-daily-crecimiento-global-amortiguadores/"
+      "last_evidence": "El 5 de diciembre QatarEnergy confirmó que los proyectos North Field South y West sufrirán retrasos porque equipos de largo plazo no pueden cruzar Ormuz; dos trenes que representan 17% de su producción seguirán en reparación hasta mediados o fines de 2029, mientras la fuerza mayor se extenderá según la navegación.",
+      "effect": "Confirma y amplía la tesis desde la restricción de flujos actuales hacia la capacidad futura: la crisis ya retrasa infraestructura de GNL, prolonga pérdidas de oferta y obliga a Qatar a comprar volúmenes externos para sostener su cartera.",
+      "base_scenario": "North Field East inicia producción en el primer semestre de 2027, pero South y West avanzan con retrasos; Qatar compensa parcialmente con compras externas y diversificación, mientras Ormuz mantiene una prima logística y limita la recuperación completa de oferta hasta 2029.",
+      "invalidate_if": "Una normalización sostenida de Ormuz, entrega de equipos sin nuevos retrasos y reparación anticipada de los trenes debilitarían la tesis; más ataques, extensiones de fuerza mayor o nuevas demoras de capacidad la reforzarían.",
+      "watch": "Tránsito y ataques en Ormuz y Fujairah, avisos de UKMTO, calendario de North Field East, South y West, fuerza mayor, reparación de los trenes 4 y 6, compras externas de LNG, inventarios de gas y transmisión a inflación.",
+      "last_publication": "/ediciones/2026-12-06-daily-ormuz-retrasa-capacidad-lng/"
     },
     {
       "id": "us-employment-fed-rates",
