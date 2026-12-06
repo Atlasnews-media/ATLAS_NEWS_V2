@@ -1,0 +1,27 @@
+VOZ 1: Mercados abre hoy con una diferencia importante entre lo que cerró el viernes y lo que se supo el sábado. El gas europeo bajó 3,7% antes de conocerse el retraso de capacidad de Qatar.
+VOZ 2: ¿Por qué cayó el gas si Europa mantiene inventarios bajos?
+VOZ 1: Porque el contrato más cercano respondió al abastecimiento inmediato. Las llegadas de GNL aumentaron, los flujos noruegos se recuperaron, la demanda asiática fue más débil y el clima esperado se moderó. El TTF del mes próximo terminó cerca de 78,52 euros por megavatio hora, un mínimo aproximado de dos meses.
+VOZ 2: ¿Y cuánto gas tiene almacenado Europa?
+VOZ 1: Alrededor de 62,5% de su capacidad, unos 19 puntos porcentuales por debajo del promedio de cinco años para esta fecha. Es decir, llegaron más cargamentos y eso alivió el precio cercano, pero el colchón de inventarios sigue siendo estrecho.
+VOZ 2: Luego Qatar confirmó que North Field South y West se retrasarán.
+VOZ 1: Exacto. Esa noticia llegó durante el fin de semana, con los futuros de referencia cerrados. Equipos críticos no pueden cruzar Ormuz, y dos trenes que representan 17% de la producción qatarí permanecerían en reparación hasta 2029. No tenemos todavía una reacción observable de TTF, Brent o acciones energéticas a esa información.
+VOZ 2: Entonces no sería correcto decir que el gas subió por Qatar.
+VOZ 1: Correcto. El último precio disponible bajó antes de la noticia. Lo que sí podemos decir es que la reapertura deberá reconciliar dos horizontes: más GNL disponible ahora y menos flexibilidad de oferta en los próximos años.
+VOZ 2: ¿Cómo podría verse esa diferencia en la curva?
+VOZ 1: Los vencimientos cercanos pueden seguir contenidos si llegan cargamentos y el clima ayuda. Los contratos posteriores podrían incorporar una prima mayor por capacidad qatarí demorada. Pero esa inclinación es una condición a observar, no un movimiento ya confirmado.
+VOZ 2: ¿Qué pasó con el petróleo el viernes?
+VOZ 1: También cayó. Brent perdió 1,4% hasta 91,63 dólares por barril y WTI bajó 1,43% hasta 83,15 dólares. Pesaron el empleo débil de Estados Unidos y el aumento de inventarios de crudo y combustibles. La prima por Ormuz no dominó esa sesión.
+VOZ 2: ¿El retraso del GNL debería empujar también al petróleo?
+VOZ 1: Puede haber sustitución entre combustibles, pero no es automática. El petróleo necesita evidencia de pérdida física de barriles, interrupciones de carga o aumento persistente de fletes y seguros para que la geopolítica vuelva a dominar. El retraso de una planta futura de gas no equivale hoy a menos petróleo disponible.
+VOZ 2: ¿Quiénes podrían beneficiarse si el gas futuro se vuelve más escaso?
+VOZ 1: Exportadores de GNL fuera del Golfo, dueños de cargamentos flexibles, navieras y aseguradores capaces de operar con el riesgo. Estados Unidos es un proveedor alternativo importante. En el otro lado están utilities e industrias intensivas en energía, porque el alivio spot puede no asegurar costos bajos a futuro.
+VOZ 2: ¿Cómo se conecta con la General?
+VOZ 1: La General entrega el hecho físico: Ormuz ya retrasa equipos, contratos e inversión. Mercados agrega la formación de precios: el viernes se descontó alivio inmediato, pero el shock de capacidad llegó después del cierre. La primera prueba real será la reapertura.
+VOZ 2: ¿Y hay una conexión útil con Nacional?
+VOZ 1: Sí, pero acotada. Nacional explica una propuesta que podría reducir el costo prudencial de ciertos hipotecarios. Si la energía global vuelve a presionar inflación y tasas largas, ese alivio regulatorio podría convivir con fondeo todavía caro. Son dos canales distintos y aún no sabemos cuál dominará.
+VOZ 2: ¿Qué debemos mirar entre esta noche y el lunes?
+VOZ 1: Primero, petróleo en la reapertura y gas europeo el lunes. Segundo, la diferencia entre contratos cercanos y diferidos. Tercero, el spread entre TTF y el gas asiático JKM, porque mostrará si Europa debe competir más por cargamentos.
+VOZ 2: ¿Alguna señal fuera del precio del gas?
+VOZ 1: Fletes de metaneros, seguros de guerra y disponibilidad de equipos para cruzar Ormuz. Si suben mientras Qatar extiende la fuerza mayor, el riesgo será más persistente. Si North Field East avanza y las rutas se normalizan, el mercado puede limitar la prima.
+VOZ 2: La conclusión, entonces, es esperar precio antes de declarar reacción.
+VOZ 1: Exactamente. El viernes cerró con gas y petróleo a la baja. El sábado aumentó el riesgo de oferta futura. Hasta que reabran los mercados, la señal correcta es un riesgo pendiente de formación, no una subida ya observada.
