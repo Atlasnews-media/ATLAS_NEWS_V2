@@ -1,0 +1,127 @@
+{
+  "status": "READY",
+  "date": "2026-12-06",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "OpenAI y Anthropic aceleran su migración criptográfica",
+        "deck": "Ambas hallaron debilidades matemáticas con modelos no publicados y llevarán sistemas críticos a estándares poscuánticos durante el primer semestre de 2027.",
+        "development": "OpenAI y Anthropic informaron que, durante pruebas separadas con modelos aún no disponibles al público, sus equipos identificaron debilidades matemáticas en parte de la criptografía utilizada en internet. Las compañías comunicaron los hallazgos al Gobierno de Estados Unidos y coordinaron el alcance y el momento de la divulgación. El anuncio no identifica los sistemas afectados ni publica métodos de explotación. Ambas empresas afirmaron que las debilidades siempre estuvieron en la matemática subyacente, no comprometen los estándares poscuánticos del NIST y no representan una amenaza inmediata para el público.\n\nLa respuesta operativa es adelantar una migración que estaba prevista para varios años: OpenAI y Anthropic llevarán sus propios sistemas hacia estándares poscuánticos durante el primer semestre de 2027, con los sistemas críticos primero. También restringieron el acceso a los hallazgos y reforzaron controles sobre modelos comerciales e internos para reducir su uso en nuevos ataques criptográficos. La declaración conjunta sigue al aviso del 2 de diciembre de ONCD, NSA y CISA, que pidió acelerar la preparación. El hito verificable no es una ruptura pública de cifrado, sino un cambio de calendario defensivo; habrá que observar qué sistemas migran, qué plazos se cumplen y qué orientación técnica adicional publican las autoridades.",
+        "anchor": "openai-anthropic-migracion-criptografia-poscuantica-2026",
+        "sources": [
+          {
+            "name": "Anthropic — declaración conjunta sobre avances criptográficos",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          },
+          {
+            "name": "NSA — declaración conjunta de ONCD, NSA y CISA",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/"
+          },
+          {
+            "name": "EFE — alcance público del anuncio de OpenAI y Anthropic",
+            "url": "https://efe.com/ciencia-y-tecnologia/2026-12-05/openai-anthropic-vulnerabilidades-sistemas-criptograficos-internet/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Países coordinan abordajes contra la flota sombra rusa",
+        "deck": "La conferencia de París acordó ampliar sanciones, controles e intercambio de información, siempre bajo jurisdicción nacional y derecho marítimo internacional.",
+        "development": "Francia y Reino Unido reunieron en París a ministros y representantes de cerca de 40 países para coordinar medidas contra la denominada flota sombra vinculada al comercio energético ruso. La declaración conjunta propone ampliar sanciones a buques, operadores y servicios auxiliares, examinar restricciones al acceso ruso a productos petroleros importados desde terceros países y reforzar la responsabilidad de los Estados de bandera. Los participantes también acordaron mejorar el intercambio de información y desarrollar enfoques operativos comunes para controles e inspecciones.\n\nEl texto no autoriza una incautación automática de cualquier buque señalado. Los abordajes deberán realizarse bajo la jurisdicción de cada Estado y conforme a la Convención de las Naciones Unidas sobre el Derecho del Mar. Algunos países estudiarán mecanismos propios de reporte de seguros para comprobar si las naves que atraviesan sus aguas cuentan con cobertura adecuada; esa información podría sustentar inspecciones cuando exista base legal. Associated Press informó que el objetivo es aumentar las intercepciones y reducir la capacidad de evasión de sanciones, pero la declaración política todavía requiere medidas nacionales y europeas concretas. Los próximos hitos serán nuevas designaciones, normas de seguro, operaciones efectivamente ejecutadas y su revisión jurídica.",
+        "anchor": "paris-coordinacion-flota-sombra-rusa-2026",
+        "sources": [
+          {
+            "name": "France Diplomatie — declaración conjunta sobre la flota sombra",
+            "url": "https://www.diplomatie.gouv.fr/en/presse-et-ressources/decouvrir-et-informer/actualites/conference-ministerielle-consacree-a-la-lutte-contre-la-flotte-fantome-et-contre-le-contournement"
+          },
+          {
+            "name": "Associated Press — alcance operativo de la conferencia de París",
+            "url": "https://apnews.com/article/1ac499830e322741ba81105fbfa8ab52"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Azul Azul ordena una auditoría forense preventiva",
+        "deck": "El nuevo directorio pidió cotizaciones a cinco firmas para revisar los estados financieros; todavía no hay adjudicación, plazo ni hallazgos informados.",
+        "development": "Azul Azul comunicó a la Comisión para el Mercado Financiero que someterá sus estados financieros a una auditoría forense preventiva. La decisión fue adoptada por el directorio que asumió el 16 de noviembre y responde, según el hecho esencial, a que sus integrantes aún no cuentan con un conocimiento profundo de la información financiera de la sociedad. La administración solicitó cotizaciones a EY, PwC, Deloitte, Grant Thornton y CCL AC. Al cierre de la información disponible, la compañía no había adjudicado el encargo ni definido públicamente su calendario.\n\nLa palabra forense describe el alcance de una revisión más focalizada que una auditoría financiera ordinaria, pero el anuncio no reporta irregularidades, pérdidas ni responsabilidades. Tampoco modifica por sí mismo estados financieros ya publicados. La secuencia relevante será identificar a la firma seleccionada, el período examinado, los procedimientos incluidos y la forma en que el directorio comunique resultados materiales. Para accionistas y mercado, la señal actual es de gobierno corporativo: una nueva mesa decidió elevar el nivel de revisión antes de afirmar conclusiones sobre las cuentas. Cualquier evaluación posterior deberá basarse en los hallazgos efectivos y no en la mera contratación del trabajo.",
+        "anchor": "azul-azul-auditoria-forense-preventiva-2026",
+        "sources": [
+          {
+            "name": "CMF — ficha oficial y hechos esenciales de Azul Azul",
+            "url": "https://www.cmfchile.cl/institucional/mercados/entidad.php?control=svs&grupo=&mercado=V&pestania=25&row=&rut=76838140&tipoentidad=RVEMI&vig=VI"
+          },
+          {
+            "name": "Emol — alcance y firmas invitadas a la auditoría",
+            "url": "https://www.emol.com/noticias/Economia/2026/12/04/1219148/azul-azul-auditoria-interna-directorio.html"
+          },
+          {
+            "name": "Espabila — registro documental de Azul Azul",
+            "url": "https://www.espabila.cl/AZUL%20AZUL/financiero"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "BCCh fija nuevas tarifas para el sistema LBTR desde 2027",
+        "deck": "El acceso mensual costará $5,9 millones para bancos y $1,18 millones para participantes menores; las transferencias normales pagarán $1.380.",
+        "development": "El Banco Central actualizó los cargos del Sistema de Liquidación Bruta en Tiempo Real en pesos y dólares, con vigencia desde el 1 de enero de 2027. Bancos, cooperativas participantes e infraestructuras de mercado pagarán $5,9 millones mensuales por acceso y mantención de su cuenta de liquidación. Los participantes no bancarios de sistemas de pago y ciertas cámaras de bajo procesamiento pagarán $1,18 millones. Una cuenta adicional tendrá un cargo de $5,9 millones y permitirá acceso a ambos subsistemas, salvo las excepciones previstas para determinadas administradoras de sistemas de compensación y pagos.\n\nCada instrucción procesada normalmente por SWIFT costará $1.380; si utiliza mecanismos de contingencia habilitados por el Banco Central, el cargo sustitutivo será de $5.440. La liquidación de resultados netos de cámaras costará $1.380. Las extensiones de horario originadas en fallas atribuibles al participante tendrán un cargo de $415.000 por la primera media hora y $2.075.000 por cada fracción adicional, siempre sujetas a aprobación del instituto emisor. Los cobros serán mensuales y se efectuarán durante los primeros diez días hábiles bancarios del mes siguiente. La circular define precios operativos; no cambia la tasa de política monetaria ni las reglas de firmeza de los pagos.",
+        "anchor": "bcch-tarifas-sistema-lbtr-2027",
+        "sources": [
+          {
+            "name": "Banco Central de Chile — Circular 3013-1002",
+            "url": "https://www.bcentral.cl/contenido/-/detalle/normativas/circulares/circular-3013-1002"
+          },
+          {
+            "name": "Banco Central de Chile — texto íntegro de la Circular 3013-1002",
+            "url": "https://www.bcentral.cl/documents/33528/8845380/Circular%2B3013-1002.pdf/59cf9736-8ee1-448c-fc13-e11aee3a20f0?t=1796160250423"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "La curva swap chilena se aplana en los plazos largos",
+        "deck": "El SPC nominal a diez años bajó 5 puntos base hasta 5,82%, mientras el tramo a un año permaneció en 4,81% al cierre del viernes.",
+        "development": "La curva chilena de swaps promedio cámara terminó el 4 de diciembre con estabilidad en los plazos cortos y descensos en la parte larga. El SPC nominal a un año se mantuvo en 4,81% y el de dos años en 5,12%. Desde allí, la tasa a tres años bajó 2 puntos base hasta 5,25%, la de cinco años cayó 4 puntos base a 5,44% y la de diez años retrocedió 5 puntos base hasta 5,82%. El movimiento redujo la pendiente entre uno y diez años sin modificar el nivel inmediato que el mercado asignó al próximo año.\n\nLa curva en UF mostró otra composición: el plazo a un año subió 10 puntos base hasta 1,58%, mientras los tramos de cinco y diez años bajaron 2 y 4 puntos base, a 2,18% y 2,64%, respectivamente. Estas tasas son precios de contratos swap y no deben confundirse con rendimientos de un bono específico ni con una proyección directa de inflación. La señal observable es una compresión de tasas largas junto con mayor presión en el extremo corto real. Para evaluar continuidad habrá que comparar nuevas ruedas, montos transados, bonos nominales y en UF, y expectativas de política monetaria, sin derivar una causa única de una sola sesión.",
+        "anchor": "curva-spc-chile-aplanamiento-4-diciembre-2026",
+        "sources": [
+          {
+            "name": "Banco Central de Chile — serie oficial SPC nominal a un año",
+            "url": "https://si3.bcentral.cl/siete/ES/Siete/Cuadro/CAP_TASA_INTERES/MN_TASA_INTERES_09/TI__TPM4_DIAS?idSerie=F022.SPC.TPR.D360.NO.Z.D"
+          },
+          {
+            "name": "MacroClave — niveles y cambios de la curva SPC chilena",
+            "url": "https://macroclave.cl/mercados"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Los granos bajan pese al salto de ventas de soja y trigo",
+        "deck": "La soja, el trigo y el maíz cerraron el viernes a la baja, aunque las ventas semanales de soja subieron 89% y las de trigo avanzaron 48%.",
+        "development": "Los futuros de granos de Chicago terminaron el 4 de diciembre con bajas generalizadas, aunque los datos de exportación mostraron demanda activa. El maíz de marzo perdió 4,75 centavos y cerró en 460,2 centavos por bushel; la soja de enero bajó 4 centavos hasta 1.258,0; y el trigo de marzo cayó 5 centavos a 584,4, su cierre semanal más bajo desde diciembre de 2025. La debilidad simultánea de precios no coincidió con un deterioro uniforme de las ventas externas.\n\nLas ventas semanales estadounidenses de soja aumentaron 89% hasta 1,427 millones de toneladas, con China explicando aproximadamente 60% del total. Las de trigo subieron 48% a 835.000 toneladas. En maíz, los compromisos alcanzaron 1,325 millones de toneladas, dentro de las estimaciones pero 31% por debajo de la semana anterior. La divergencia muestra que un dato favorable de demanda no determina por sí solo el precio: inventarios esperados, cosechas, posiciones financieras y momento de embarque también forman la cotización. La siguiente prueba será comprobar si las ventas se convierten en despachos y si la demanda china persiste, junto con las nuevas estimaciones de oferta y existencias del USDA.",
+        "anchor": "granos-chicago-ventas-exportacion-diciembre-2026",
+        "sources": [
+          {
+            "name": "CME Group — cierre de futuros y ventas semanales de granos",
+            "url": "https://www.cmegroup.com/videos/2026/12/04/grain-futures-settle-lower-as-soybean-and-wheat-export-sales-cli.html"
+          },
+          {
+            "name": "USDA Foreign Agricultural Service — reporte semanal de ventas de exportación",
+            "url": "https://fas-prod.azureedge.us/report-release-announcement/weekly-export-sales-315"
+          },
+          {
+            "name": "Feed & Grain — desglose de ventas de soja por destino",
+            "url": "https://www.feedandgrain.com/grain-supply-chain/grain-trade-export/news/16579916/china-leads-weekly-us-soybean-export-sales-of-143-million-metric-tons"
+          }
+        ]
+      }
+    ]
+  }
+}
