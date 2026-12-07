@@ -179,6 +179,18 @@
       "invalidate_if": "Auditorías públicas que descarten nuevas implicancias y una migración ordenada sin incidentes debilitarían la urgencia; una vulnerabilidad práctica, explotación confirmada o retiro anticipado de algoritmos la reforzarían.",
       "watch": "Detalles técnicos de los descubrimientos, guías de NSA, NIST, CISA y NCSC, adopción por nubes y navegadores, inventarios criptográficos, plazos de proveedores, incidentes, costos y compatibilidad.",
       "last_publication": "/ediciones/2026-12-03-daily-ia-acelera-migracion-criptografica/"
+    },
+    {
+      "id": "cyber-physical-manufacturing",
+      "topic": "Ciberseguridad y continuidad de manufactura global",
+      "thesis": "La digitalización industrial convierte un ataque informático en un riesgo físico sincronizado: redes corporativas, plantas y proveedores pueden detenerse en varios países aun sin daño confirmado a maquinaria ni filtración de datos.",
+      "status": "new",
+      "last_evidence": "El 7 de diciembre LG Energy Solution informó que un ataque externo obligó a detener sus 15 plantas globales; siete reanudaron producción tras inspecciones, mientras LG CNS bloqueó sistemas de escritorios virtuales de varias filiales por indicios de intrusión sin confirmar filtraciones.",
+      "effect": "Abre un hilo de resiliencia industrial: la ciberseguridad deja de ser sólo protección de información y pasa a determinar continuidad de producción, entregas y capacidad de recuperación en cadenas globales de baterías.",
+      "base_scenario": "LG completa una recuperación escalonada sin interrupción prolongada de suministro, pero fabricantes globales aceleran segmentación de redes, respaldo local, auditorías de proveedores y planes de operación manual para reducir paradas coordinadas.",
+      "invalidate_if": "Una recuperación completa y rápida, sin impacto en entregas ni conexión entre los incidentes, limitaría el alcance sistémico; paradas prolongadas, filtración tecnológica, repetición en proveedores o incumplimientos de clientes lo reforzarían.",
+      "watch": "Reinicio de las ocho plantas restantes, causa y atribución del ataque, vínculo con las intrusiones de LG CNS, filtración de datos o propiedad intelectual, entregas a automotrices, interrupciones en proveedores y cambios de seguridad industrial.",
+      "last_publication": "/ediciones/2026-12-07-daily-ciberataque-lg-produccion-global/"
     }
   ]
 }

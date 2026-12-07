@@ -1,0 +1,135 @@
+{
+  "status": "READY",
+  "date": "2026-12-07",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Europa estrena un servidor de IA con chips propios",
+        "deck": "SiPearl y Axelera combinaron el CPU Rhea1 y el acelerador Europa en un equipo soberano, con primeras entregas este mes y disponibilidad amplia desde 2027.",
+        "development": "SiPearl y Axelera AI anunciaron el primer servidor dedicado a inteligencia artificial que integra procesadores y aceleradores diseñados en Europa. El equipo combina el CPU Rhea1 de SiPearl, basado en arquitectura Arm y desarrollado para computación de alto rendimiento, con cuatro aceleradores Europa de Axelera. Las compañías presentaron la plataforma el 3 de diciembre durante el Tech Creators Summit en París y señalaron que las primeras unidades se entregarían durante la semana siguiente. La disponibilidad comercial más amplia está prevista para 2027, tanto en Europa como en otros mercados.\n\nEl atributo soberano describe el origen y control de la tecnología, no una equivalencia automática con los sistemas más potentes de Nvidia o AMD. The Register observó que Europa ofrece menor ancho de banda de memoria que aceleradores de primera línea, aunque consume bastante menos energía y puede atender inferencia, visión computacional y otras cargas menos dependientes de ancho de banda. El hito verificable es que dos diseñadores europeos llevaron CPU y aceleración a una configuración comercial conjunta. Quedan por comprobar precios, software soportado, rendimiento en aplicaciones reales, volumen de entregas y capacidad de fabricación antes de medir cuánto reduce la dependencia de proveedores estadounidenses.",
+        "anchor": "sipearl-axelera-servidor-ia-europeo-2026",
+        "sources": [
+          {
+            "name": "SiPearl — anuncio del servidor soberano de IA",
+            "url": "https://sipearl.com/wp-content/uploads/2026/12/PR_SiPearl_Axelera_Ai_first_AI_European_server_VEN.pdf"
+          },
+          {
+            "name": "The Register — características y límites técnicos del equipo",
+            "url": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Jordan reúne a 133 países para reforzar las reglas de la guerra",
+        "deck": "La conferencia Humanity in War busca convertir dos años de consultas en compromisos políticos sobre protección civil, ayuda humanitaria y aplicación uniforme del derecho.",
+        "development": "Representantes de 133 Estados se reúnen este 7 de diciembre en Jordan para la Conferencia de Alto Nivel Humanity in War, convocada por Jordan, Brasil, China, Francia, Kazajistán y Sudáfrica junto con el Comité Internacional de la Cruz Roja. La iniciativa comenzó en septiembre de 2024 y desarrolló cinco rondas de consultas abiertas, encuentros regionales y siete líneas de trabajo sobre protección de civiles, asistencia humanitaria y desafíos contemporáneos de los conflictos. La agenda incluye intervenciones de jefes de Estado, ministros, organismos internacionales y del secretario general de Naciones Unidas.\n\nLa conferencia es un foro de compromiso político y no crea por sí sola nuevas obligaciones jurídicas ni mecanismos automáticos de cumplimiento. El derecho internacional humanitario ya obliga a las partes de los conflictos; el objetivo declarado es mejorar su aplicación universal, imparcial y consistente. El CICR vinculó el encuentro con medidas concretas como proteger hospitales, evitar ataques contra personal humanitario y permitir que la ayuda llegue a la población. Al corte editorial todavía no corresponde atribuir acuerdos finales. La evaluación deberá basarse en la declaración de cierre, compromisos verificables de los gobiernos, mecanismos de seguimiento y cualquier traducción posterior en doctrina militar, legislación nacional o prácticas operativas.",
+        "anchor": "jordan-conferencia-humanity-in-war-2026",
+        "sources": [
+          {
+            "name": "CICR — conferencia para reforzar las reglas de la guerra",
+            "url": "https://www.icrc.org/en/article/drawing-humanitys-red-line-states-meet-jordan-uphold-rules-war"
+          },
+          {
+            "name": "Humanity in War — agenda oficial del 7 de diciembre",
+            "url": "https://www.upholdhumanityinwar.org/sites/default/files/2026-12/1.%20HLC%20HIW%20Agenda_6.12.2026.pdf"
+          },
+          {
+            "name": "Petra — alcance y participación anunciada por Jordan",
+            "url": "https://petra.gov.jo/NoticeBoardPro/index.php/en/news/jordan-to-host-high-level-conference-on-humanity-in-war-%C2%A0"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "SAAM distribuirá US$40 millones como dividendo provisorio",
+        "deck": "El pago equivale a US$0,004108319 por acción y se realizará el 28 de diciembre a quienes figuren en el registro cinco días hábiles antes.",
+        "development": "El directorio de Sociedad Matriz SAAM acordó distribuir un dividendo provisorio de US$40 millones con cargo a las utilidades del ejercicio 2026. El monto corresponde al dividendo número 18 y equivale a US$0,0041083190941 por acción. La compañía informó el acuerdo a la Comisión para el Mercado Financiero el 4 de diciembre y fijó el pago para el 28 de diciembre. Tendrán derecho los accionistas inscritos en el registro a la medianoche del quinto día hábil anterior, por lo que el calendario operativo ubica el corte el 21 de diciembre.\n\nEl valor definitivo en pesos no puede fijarse usando simplemente el tipo de cambio del día del anuncio. Como el dividendo fue declarado en dólares, el pago se convertirá de acuerdo con las condiciones informadas por la sociedad y la documentación aplicable en la fecha correspondiente. Tampoco debe confundirse este desembolso con la rentabilidad anual de la acción: es una distribución puntual y su rendimiento depende del precio de mercado usado para compararla. Los datos siguientes a observar son el aviso formal de pago, el tipo de cambio utilizado, la ejecución el 28 de diciembre y la evolución de las utilidades que respaldan el dividendo provisorio.",
+        "anchor": "saam-dividendo-provisorio-diciembre-2026",
+        "sources": [
+          {
+            "name": "CMF — registro de hechos esenciales del 4 de diciembre",
+            "url": "https://www.cmfchile.cl/portal/principal/623/w4-channel.html?theme_id=194267"
+          },
+          {
+            "name": "Documento CMF — hecho esencial de Sociedad Matriz SAAM",
+            "url": "https://bolsachile.com/cl/hechos-esenciales/doc/2026120758591"
+          },
+          {
+            "name": "BolsaChile — calendario y detalle del dividendo",
+            "url": "https://bolsachile.com/cl/hechos-esenciales"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "SII activa la exención temporal de IVA para viviendas nuevas",
+        "deck": "El beneficio opcional rige hasta el 1 de diciembre de 2027 para primeras ventas que cumplan los requisitos; operaciones previas pueden solicitar devolución.",
+        "development": "El Servicio de Impuestos Internos publicó la Circular 46 con las instrucciones para aplicar la exención transitoria y opcional de IVA a la primera venta de viviendas nuevas. La medida, creada por el artículo cuarto transitorio de la Ley 21.850, rige entre el 1 de diciembre de 2026 y el 1 de diciembre de 2027. Puede incluir estacionamientos y bodegas adquiridos en la misma operación. La vivienda debe destinarse a habitación, contar con recepción municipal definitiva anterior al 17 de octubre y formalizarse mediante escritura pública dentro del período legal.\n\nLa exención no opera automáticamente en todas las ventas: el vendedor debe optar por el régimen, emitir una factura exenta y cumplir los controles definidos por el SII. Las operaciones realizadas entre el 23 de abril y el 30 de noviembre de 2026 pueden acceder a una devolución especial si reúnen los requisitos y el vendedor restituye previamente el impuesto al comprador. Las ventas entre partes relacionadas quedan excluidas. La norma permite al vendedor conservar el crédito fiscal asociado a construcción, desarrollo o comercialización. Los efectos efectivos dependerán de cuántas inmobiliarias se acojan, cuántas viviendas elegibles mantengan recepción definitiva y cómo se documenten las devoluciones de operaciones anteriores.",
+        "anchor": "sii-exencion-iva-viviendas-nuevas-2026",
+        "sources": [
+          {
+            "name": "SII — Circular 46 sobre exención transitoria de IVA",
+            "url": "https://www.sii.cl/normativa_legislacion/circulares/2026/circu46.pdf"
+          },
+          {
+            "name": "SII — entrada en vigencia y procedimiento general",
+            "url": "https://www.sii.cl/noticias/2026/301126noti02pcr.htm"
+          },
+          {
+            "name": "BCN — texto vigente de la Ley 21.850",
+            "url": "https://www.bcn.cl/leychile/navegar?idNorma=1229250&idParte=10613958&idVersion=2026-10-17"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "El dólar observado vuelve a $1.035,90 para este lunes",
+        "deck": "La referencia oficial sube $9,80 frente al valor del viernes y recoge las operaciones del 4 de diciembre, no una cotización en tiempo real.",
+        "development": "El Banco Central fijó el dólar observado aplicable este lunes 7 de diciembre en $1.035,90, frente a $1.026,10 el viernes anterior. La diferencia es de $9,80, equivalente a aproximadamente 0,96%. La serie oficial recoge el promedio ponderado de transacciones del mercado cambiario formal realizadas en la jornada hábil previa; por eso el valor vigente hoy refleja operaciones del viernes 4 y no el precio spot que pueda observarse durante la sesión de este lunes. Esta distinción es relevante para contratos, contabilidad y conversiones que usan la referencia oficial.\n\nEl viernes, el dólar contado cerró cerca de $1.035,20 después de aproximarse a $1.040 durante la mañana. La caída del cobre sostuvo presión sobre el peso, mientras el débil informe de empleo estadounidense moderó posteriormente la fortaleza global de la moneda norteamericana. Esos antecedentes describen la sesión, pero no permiten atribuir todo el movimiento a una sola causa. La próxima comprobación será comparar la cotización spot de hoy con la referencia de $1.035,90 y observar cobre, dólar global y flujos locales. El programa de compras y renovaciones del Banco Central pertenece a otra operación y sus resultados deben evaluarse por separado.",
+        "anchor": "dolar-observado-chile-7-diciembre-2026",
+        "sources": [
+          {
+            "name": "Banco Central de Chile — serie oficial del dólar observado",
+            "url": "https://si3.bcentral.cl/siete/EN/Siete/Cuadro/CAP_TIPO_CAMBIO/MN_TIPO_CAMBIO4/DOLAR_OBS_ADO?idSerie=F073.TCO.PRE.Z.D"
+          },
+          {
+            "name": "Diario Financiero — cierre cambiario del 4 de diciembre",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-gg8xh"
+          },
+          {
+            "name": "La Tercera — reacción intradía del peso y del cobre",
+            "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-4-de-diciembre-de-2026/"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "El empleo de EE.UU. cae y los bonos recortan rendimientos",
+        "deck": "Las nóminas no agrícolas bajaron en 6.000 puestos en noviembre; el Treasury a dos años cedió cerca de 5 puntos base tras la sorpresa.",
+        "development": "Estados Unidos registró una disminución de 6.000 empleos no agrícolas en noviembre, frente al aumento revisado de 144.000 en octubre, informó la Oficina de Estadísticas Laborales el 4 de diciembre. La tasa de desempleo bajó levemente a 4,0%, mientras el empleo privado aumentó en 6.000 puestos y los servicios privados perdieron 15.000. La combinación impide una lectura lineal: las nóminas se estancaron, pero el desempleo no subió y la contracción no se extendió de manera uniforme a todas las industrias.\n\nLos bonos del Tesoro reaccionaron con compras. El rendimiento a dos años cayó cerca de 5 puntos base hasta aproximadamente 4,81% y el de diez años retrocedió unos 4 puntos base hacia 5,04% después del informe. Las acciones abrieron a la baja, con mayor presión sobre el Nasdaq, en una jornada que también incorporaba dudas sobre tecnología. La respuesta de los bonos muestra que el mercado redujo parte del riesgo de un endurecimiento más agresivo, pero no resuelve por sí sola la decisión de la Reserva Federal. Los próximos datos relevantes serán inflación, salarios, participación laboral y la comunicación del banco central; una sola lectura mensual puede revisarse y no define una tendencia.",
+        "anchor": "empleo-eeuu-bonos-tesoro-noviembre-2026",
+        "sources": [
+          {
+            "name": "BLS — informe de empleo de noviembre de 2026",
+            "url": "https://www.bls.gov/news.release/empsit.htm"
+          },
+          {
+            "name": "Reuters — reacción de acciones y bonos al informe laboral",
+            "url": "https://finance.yahoo.com/economy/policy/articles/soft-november-jobs-report-complicates-141350372.html"
+          },
+          {
+            "name": "BLS — tabla sectorial de empleo no agrícola",
+            "url": "https://www.bls.gov/news.release/empsit.b.htm"
+          }
+        ]
+      }
+    ]
+  }
+}
