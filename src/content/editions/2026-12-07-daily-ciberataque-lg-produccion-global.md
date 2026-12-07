@@ -1,11 +1,11 @@
 ---
 title: "Un ciberataque detiene las plantas globales de LG Energy Solution"
 summary: "La fabricante de baterías paralizó sus 15 instalaciones tras una intrusión externa. Siete ya reiniciaron, pero el episodio muestra cómo un ataque digital puede cortar producción física en varios países."
-publishedAt: "2026-12-07T06:02:26-03:00"
+publishedAt: "2026-12-07T06:49:58-03:00"
 cutoffAt: "2026-12-07T06:01:20-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - ciberseguridad
   - manufactura

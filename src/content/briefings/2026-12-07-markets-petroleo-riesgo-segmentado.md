@@ -1,11 +1,11 @@
 ---
 title: "El petróleo revierte la baja, pero el refugio no se generaliza"
 summary: "El Brent giró desde pérdidas iniciales hasta US$93,05 por nuevos ataques a tanqueros, mientras el dólar firme presionó al oro y Asia mostró una corrección concentrada en tecnología."
-publishedAt: "2026-12-07T06:18:15-03:00"
+publishedAt: "2026-12-07T06:49:58-03:00"
 cutoffAt: "2026-12-07T06:17:45-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - petroleo
   - divisas

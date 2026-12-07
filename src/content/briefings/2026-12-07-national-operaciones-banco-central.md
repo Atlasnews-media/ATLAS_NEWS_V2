@@ -1,11 +1,11 @@
 ---
 title: "El Banco Central concentra la semana en renovar coberturas y liquidez"
 summary: "El programa que comienza hoy contempla renovar US$504 millones en forwards, comprar hasta US$100 millones al contado y renovar íntegramente $11,8 billones en PDBC."
-publishedAt: "2026-12-07T06:18:00-03:00"
+publishedAt: "2026-12-07T06:49:58-03:00"
 cutoffAt: "2026-12-07T06:16:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - banco-central
