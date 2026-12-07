@@ -1,0 +1,21 @@
+VOZ 1: La señal local de esta mañana no es una decisión nueva de tasa, sino el calendario con que el Banco Central administrará coberturas cambiarias y liquidez durante una semana acortada.
+VOZ 2: ¿Qué operaciones están realmente sobre la mesa?
+VOZ 1: El programa contempla renovar US$504 millones en ventas forward, comprar hasta US$100 millones al contado y licitar $11,8 billones en PDBC. Como el martes es feriado, todo se reparte entre lunes, miércoles, jueves y viernes.
+VOZ 2: Partamos por los forwards. ¿Vender dólares a futuro significa una intervención nueva por US$504 millones?
+VOZ 1: No. El documento marca cero en nueva emisión. Los US$504 millones corresponden a renovaciones de vencimientos y a montos no adjudicados previamente. Hoy se ofrecen US$150 millones, el miércoles US$86 millones, el jueves otros US$150 millones y el viernes US$118 millones.
+VOZ 2: Entonces el hecho relevante es que las coberturas existentes siguen vivas, no que el Banco Central esté ampliando el programa.
+VOZ 1: Exactamente. Esa distinción evita confundir continuidad con un impulso adicional. Los contratos tienen plazos de 30 a 32 días y trasladan sus vencimientos hacia enero.
+VOZ 2: ¿Y por qué al mismo tiempo aparece una compra de dólares al contado?
+VOZ 1: La ventanilla permite al Banco Central comprar hasta US$25 millones por jornada hábil, con un máximo semanal de US$100 millones. Es una capacidad disponible, no una compra garantizada. Hay que mirar los resultados diarios para saber cuánto se ejecutó.
+VOZ 2: ¿Es lo mismo que las ventas de dólares que realiza Hacienda?
+VOZ 1: No. Son instituciones y operaciones distintas. Hacienda vende divisas para financiar obligaciones fiscales en pesos; aquí el Banco Central anuncia compras spot dentro de su propio programa operativo. Mezclarlas llevaría a una lectura equivocada de la oferta y demanda de dólares.
+VOZ 2: Pasemos a los PDBC. ¿Licitar $11,8 billones significa retirar esa cantidad de liquidez?
+VOZ 1: El Banco Central informa $11,8 billones de licitaciones y exactamente $11,8 billones de vencimientos a renovar. Por lo tanto, el plan no anuncia un retiro neto adicional por esa vía. Sí puede cambiar la distribución por plazos, porque la mayor parte se concentra cerca de dos semanas.
+VOZ 2: ¿Qué debería mirar un lector para saber si el programa cambia las condiciones financieras?
+VOZ 1: Primero, cuánto se adjudica en la subasta forward de hoy frente a los US$150 millones ofrecidos. Segundo, cuánto compra efectivamente la ventanilla respecto del máximo diario de US$25 millones. Tercero, la adjudicación de PDBC y el comportamiento de la tasa interbancaria.
+VOZ 2: ¿Esto dice algo directo sobre la próxima decisión de TPM?
+VOZ 1: No por sí solo. Son operaciones de implementación y balance. Para una lectura monetaria se necesitan además inflación, actividad, expectativas y el lenguaje del Consejo. Convertir este calendario automáticamente en una señal de tasa sería ir más allá de la evidencia.
+VOZ 2: Esta mañana también aparece el ciberataque que detuvo plantas de LG Energy Solution. ¿Hay una conexión local inmediata?
+VOZ 1: Sólo potencial. Una interrupción prolongada podría afectar plazos o costos de equipos con baterías, pero el programa del Banco Central no responde a ese incidente. Son dos señales distintas y conviene mantenerlas separadas.
+VOZ 2: ¿Qué puede cambiar la lectura durante la mañana?
+VOZ 1: A las 8:30 se publicará un paquete de estadísticas sobre coyuntura, avisos laborales, ventas online, empresas y variables monetarias. Al cierre de esta edición esos resultados aún no existían. La disciplina correcta es esperar los datos y no anticiparlos.
