@@ -1,0 +1,23 @@
+VOZ 1: La principal novedad local es que la inflación de noviembre fue mayor de lo esperado y, además, mostró una composición más compleja que un simple aumento de combustibles.
+VOZ 2: ¿Cuál fue el resultado exacto?
+VOZ 1: El IPC subió 0,6% mensual, acumuló 5,0% en el año y llegó a 4,8% en doce meses. Las estimaciones de mercado se concentraban entre 0,4% y 0,5%.
+VOZ 2: ¿Qué parte del aumento provino de energía?
+VOZ 1: La energía subió 1,8%. La gasolina aumentó 2,4% y aportó 0,088 puntos al índice; el gas licuado avanzó 5,1% y sumó 0,080 puntos. Entre ambos explicaron cerca de 28% de toda la inflación mensual.
+VOZ 2: ¿Y el transporte aéreo?
+VOZ 1: El transporte aéreo internacional subió 8,4% y aportó 0,052 puntos. Si sumamos gasolina, gas licuado y pasajes internacionales, esos tres productos explican algo más de un tercio del IPC de noviembre.
+VOZ 2: Entonces parece un shock bastante concentrado.
+VOZ 1: En parte, sí. Transporte y vivienda explicaron casi 46% del avance total. Pero hay una segunda capa: el IPC menos alimentos y energía también subió 0,5%, y ocho de las trece divisiones tuvieron aportes positivos.
+VOZ 2: ¿Qué diferencia hay con el IPC sin volátiles, que subió sólo 0,3%?
+VOZ 1: Esa medida más baja confirma que componentes cambiantes tuvieron un peso importante. Pero el 0,5% sin alimentos ni energía advierte que la presión no quedó encerrada en combustibles. Ambas cifras deben leerse juntas.
+VOZ 2: ¿Hubo productos que ayudaran a moderar el resultado?
+VOZ 1: Sí. Bajaron bebidas alcohólicas y tabaco, salud, seguros y servicios financieros. También descendieron los gastos comunes y algunos medicamentos. Sin esas caídas, el IPC habría sido mayor.
+VOZ 2: ¿Este dato obliga al Banco Central a subir la tasa?
+VOZ 1: No de forma automática. Aumenta la preocupación por persistencia y reduce el espacio para relajar pronto, pero el Consejo también debe considerar actividad débil, inversión en retroceso y desempleo elevado.
+VOZ 2: ¿Cuál será la siguiente información relevante?
+VOZ 1: El jueves se publican la Encuesta de Expectativas Económicas y la Encuesta de Operadores Financieros. Ahí veremos si el IPC cambia las proyecciones de uno y dos años o sólo el perfil de corto plazo.
+VOZ 2: ¿Cómo llega esto a los hogares?
+VOZ 1: Parte ya llegó por gasolina, gas, carne y pasajes. Otra parte se transmite con rezago mediante la UF y contratos indexados. Lo que todavía no sabemos es si habrá efectos de segunda vuelta sobre otros bienes y servicios.
+VOZ 2: ¿La noticia sobre el superávit de China que abre la General explica esta inflación?
+VOZ 1: No. El IPC de noviembre corresponde a un período anterior. China puede influir hacia adelante mediante precios de importaciones, comercio y costos tecnológicos, pero no debe usarse para explicar retrospectivamente este dato local.
+VOZ 2: ¿Qué confirmaría una inflación más persistente?
+VOZ 1: Nuevas alzas de energía junto con servicios firmes, una medida sin alimentos ni energía todavía alta y expectativas que se alejen del 3%. Una reversión rápida de combustibles y menor inflación subyacente debilitarían esa lectura.
