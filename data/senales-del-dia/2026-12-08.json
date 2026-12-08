@@ -1,0 +1,131 @@
+{
+  "status": "READY",
+  "date": "2026-12-08",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Grandes tecnológicas acuerdan portar el contexto de agentes",
+        "deck": "OpenAI, Microsoft, Nvidia y Notion impulsan una especificación para mover instrucciones, habilidades y complementos entre herramientas de inteligencia artificial.",
+        "development": "OpenAI, Microsoft, Nvidia y Notion anunciaron el 7 de diciembre Interoperable Context, una iniciativa para que el contexto de los agentes de inteligencia artificial pueda trasladarse entre productos y proveedores. El alcance incluye instrucciones, habilidades y complementos que hoy suelen quedar encerrados en formatos o repositorios particulares. Los participantes plantean trabajar sobre mecanismos ya usados por desarrolladores, entre ellos Model Context Protocol, AGENTS.md, Agent Skills y Agent Plugins, y publicar especificaciones y herramientas abiertas para facilitar la portabilidad. El anuncio no equivale todavía a un estándar técnico terminado ni garantiza compatibilidad automática entre asistentes.\n\nLa diferencia práctica estará en lo que se implemente: un usuario o una empresa podría reutilizar reglas operativas, capacidades y conexiones sin reconstruirlas desde cero al cambiar de plataforma. Reuters y The Verge informaron que el grupo busca una base común para la interoperabilidad de agentes, pero aún quedan por definir gobernanza, versiones, seguridad, permisos y tratamiento de datos sensibles. También deberá comprobarse si otros proveedores adoptan las especificaciones y si las implementaciones producen resultados equivalentes. Los próximos hitos verificables son la publicación de documentación técnica, repositorios de referencia, pruebas cruzadas y adhesiones fuera del grupo fundador.",
+        "anchor": "interoperable-context-agentes-ia-2026",
+        "sources": [
+          {
+            "name": "Interoperable Context — declaración y alcance de la iniciativa",
+            "url": "https://interoperable-context.org/"
+          },
+          {
+            "name": "Reuters — consorcio para interoperabilidad de agentes",
+            "url": "https://www.investing.com/news/stock-market-news/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports-5071503"
+          },
+          {
+            "name": "The Verge — contexto portable entre agentes de IA",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Abu Dhabi abre la Conferencia de la ONU sobre el Agua",
+        "deck": "La cita del 8 al 10 de diciembre reúne a gobiernos y otros actores para acelerar el Objetivo 6; su resultado será un resumen de la presidencia, no un tratado.",
+        "development": "La Conferencia de las Naciones Unidas sobre el Agua de 2026 comienza este 8 de diciembre en Abu Dhabi y se extenderá hasta el día 10. La Asamblea General convocó la reunión, copresidida por Emiratos Árabes Unidos y Senegal, para acelerar el Objetivo de Desarrollo Sostenible 6 sobre acceso y gestión sostenible del agua y el saneamiento. La agenda contempla seis diálogos interactivos: agua para las personas, la prosperidad, el planeta, la cooperación, los procesos multilaterales y las inversiones. Naciones Unidas estima que 2.100 millones de personas no tienen agua potable gestionada de forma segura y 3.400 millones carecen de saneamiento gestionado bajo ese estándar.\n\nLa conferencia reúne a gobiernos, organismos internacionales, sociedad civil y empresas, pero su diseño no produce por sí solo un tratado vinculante. El resultado institucional previsto es un resumen de las deliberaciones elaborado por las presidencias, que debe reflejar las posiciones de los Estados y áreas de acción colectiva. Por eso, los anuncios de financiamiento, asociaciones o políticas nacionales deberán evaluarse individualmente y no atribuirse al conjunto antes del cierre. Los elementos a observar son compromisos cuantificados, responsables, calendarios y mecanismos de seguimiento, además de la forma en que las propuestas se incorporen a la revisión internacional del Objetivo 6.",
+        "anchor": "onu-conferencia-agua-abu-dhabi-2026",
+        "sources": [
+          {
+            "name": "ONU — información oficial de la Conferencia del Agua 2026",
+            "url": "https://sdgs.un.org/conferences/water2026/about"
+          },
+          {
+            "name": "ONU-Agua — fechas revisadas de la conferencia",
+            "url": "https://www.unwater.org/news/2026-un-water-conference-revised-dates"
+          },
+          {
+            "name": "ONU — información para participantes",
+            "url": "https://digitallibrary.un.org/record/4132257/files/A_CONF.240_2026_INF_1-EN.pdf"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Quiñenco pagará $60 por acción el 23 de diciembre",
+        "deck": "El holding distribuirá $99.765 millones como dividendo provisorio con cargo a 2026; el registro de accionistas se cerrará a la medianoche del día 17.",
+        "development": "El directorio de Quiñenco acordó distribuir un dividendo provisorio total de $99.765.575.580, equivalente a $60 por acción, con cargo a las utilidades líquidas del ejercicio 2026. La compañía comunicó la decisión mediante un hecho esencial y fijó el pago para el 23 de diciembre. Tendrán derecho los accionistas inscritos en el registro de la sociedad a la medianoche del 17 de diciembre. El monto informado permite calcular el desembolso por título, pero no constituye por sí solo la rentabilidad anual de la inversión: esa comparación depende del precio de mercado elegido y de todas las distribuciones del período.\n\nEl directorio también ofreció a los accionistas la posibilidad de acogerse al Impuesto Único y Sustitutivo de los Impuestos Finales. Quiñenco indicó que el formulario y los antecedentes adicionales para esa opción estarán disponibles en su sitio el 9 de diciembre. La elección tributaria corresponde a cada accionista conforme a las condiciones aplicables y no debe asumirse automáticamente. Los hitos siguientes son la publicación de ese material, la fecha de corte del registro y la ejecución del pago. Al tratarse de un dividendo provisorio, su fuente son resultados del ejercicio en curso y no una aprobación definitiva de la junta sobre la distribución anual completa.",
+        "anchor": "quinenco-dividendo-provisorio-diciembre-2026",
+        "sources": [
+          {
+            "name": "Quiñenco — anuncio del dividendo provisorio",
+            "url": "https://www.quinenco.cl/quinenco-informa-distribucion-de-dividendo-provisorio/"
+          },
+          {
+            "name": "Quiñenco — información oficial para el mercado",
+            "url": "https://www.quinenco.cl/informacion-para-el-mercado/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "CMF consulta reglas contables para inversiones bancarias",
+        "deck": "El proyecto extiende a bancos regulados en el extranjero un tratamiento vigente desde 2009 y conserva la revelación de diferencias frente a IFRS.",
+        "development": "La Comisión para el Mercado Financiero abrió el 7 de diciembre una consulta pública para reemplazar el Oficio Circular 506 de 2009 y actualizar el tratamiento contable de emisores con inversiones en bancos. La propuesta abarca a entidades con valores inscritos en el Registro de Valores, salvo compañías de seguros, que mantengan asociadas o subsidiarias bancarias en Chile o entidades sometidas a regulación bancaria en el extranjero. Esas inversiones podrían quedar eximidas de ciertos ajustes destinados a homologar a IFRS las normas contables distintas aplicables al negocio bancario. El texto está en consulta y, por tanto, no corresponde presentarlo como una regla vigente.\n\nEl proyecto mantiene obligaciones de transparencia: los emisores deberán explicar en notas las diferencias entre el marco contable de las entidades bancarias e IFRS y, en la medida de lo posible, cuantificarlas separadas por industria. La CMF fundamenta el cambio en la evolución de estructuras societarias y en la necesidad de cubrir inversiones bancarias fuera de Chile. Su evaluación de impacto sostiene que la actualización no crea costos de implementación adicionales, una conclusión del regulador que puede recibir observaciones durante la consulta. Los próximos pasos verificables son los comentarios recibidos, el texto definitivo que apruebe el Consejo, la fecha de vigencia y la derogación efectiva del oficio de 2009.",
+        "anchor": "cmf-consulta-inversiones-bancarias-ifrs-2026",
+        "sources": [
+          {
+            "name": "CMF — comunicado sobre la consulta pública",
+            "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115425.html"
+          },
+          {
+            "name": "CMF — proyecto normativo y evaluación de impacto",
+            "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2026120794&seq=1"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "IPSA encadena dos bajas y termina en 10.705 puntos",
+        "deck": "El índice perdió 0,47% el lunes con $68 mil millones transados; Copec, Sonda y Ripley encabezaron las caídas de la sesión local.",
+        "development": "El MSCI IPSA cerró el lunes 7 de diciembre con una baja de 0,47% hasta 10.705,38 puntos, su segunda sesión consecutiva de retroceso después de caer 0,55% el viernes. El monto transado en acciones alcanzó cerca de $68 mil millones. Copec registró la mayor baja del selectivo, con 2,37%, seguida por Sonda, que cedió 1,88%, y Ripley, que perdió 1,86%. Entre los títulos de mayor ponderación, Banco de Chile retrocedió 1% y Latam Airlines bajó 1,59%. La combinación muestra una sesión negativa en varios componentes relevantes y no solamente el movimiento de una acción aislada.\n\nEl cierre describe la rueda ya terminada y no anticipa la dirección de este martes. La caída coincidió con pérdidas en índices estadounidenses, pero esa simultaneidad no prueba una causa única para cada acción chilena: también intervienen flujos locales, liquidez, noticias corporativas y exposición sectorial. El volumen relativamente acotado aconseja separar el cambio diario de una señal concluyente sobre tendencia. Para evaluar continuidad conviene observar la amplitud de mercado, los montos negociados, el desempeño de los títulos de mayor peso y si el índice recupera o perfora el nivel de cierre del lunes durante las sesiones siguientes.",
+        "anchor": "ipsa-cierre-10705-puntos-7-diciembre-2026",
+        "sources": [
+          {
+            "name": "Diario Financiero — cierre del IPSA del 7 de diciembre",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/ipsa-abre-plano-mientras-tesla-arrastra-al-nasdaq-tras-romper"
+          },
+          {
+            "name": "LarrainVial — datos del mercado accionario chileno",
+            "url": "https://mercados.larrainvial.com/www/v2/index.html"
+          },
+          {
+            "name": "Santander Inversiones — cotizaciones de acciones chilenas",
+            "url": "https://bancosantanderinversiones.finmarketslive.cl/www/acciones.html"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Japón revisa a -0,8% la contracción anualizada del PIB",
+        "deck": "La segunda estimación del tercer trimestre profundizó la caída desde -0,1%; las exportaciones bajaron más, mientras la inversión empresarial fue revisada al alza.",
+        "development": "La Oficina del Gabinete de Japón revisó la contracción real del producto interno bruto del tercer trimestre a 0,2% frente al trimestre previo, equivalente a una tasa anualizada de 0,8%. La primera estimación había mostrado una variación trimestral prácticamente nula y una caída anualizada de 0,1%. La corrección publicada este 8 de diciembre incorporó información más completa y estimó que las exportaciones disminuyeron 0,9%, frente al retroceso de 0,2% calculado inicialmente. El consumo privado fue ajustado a una baja de 0,2% y la inversión residencial a una contracción de 1,5%.\n\nLa revisión no fue uniformemente negativa. La inversión empresarial aumentó 1,8%, por encima del 1,6% preliminar, y el consumo del gobierno pasó a una expansión de 0,1%. Inventarios y obras públicas también modificaron la composición del cálculo. Para los mercados, el dato aporta una fotografía más débil de la actividad entre julio y septiembre, pero no determina por sí solo la próxima decisión del Banco de Japón ni la trayectoria del yen o de los bonos. Las siguientes referencias serán los indicadores del cuarto trimestre, salarios, precios y la reunión monetaria del 17 y 18 de diciembre; además, las cifras de PIB permanecen sujetas a revisiones posteriores.",
+        "anchor": "japon-pib-tercer-trimestre-revision-2026",
+        "sources": [
+          {
+            "name": "Gobierno de Japón — segunda estimación del PIB del tercer trimestre",
+            "url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/toukei_2026.html"
+          },
+          {
+            "name": "Gobierno de Japón — tablas de la segunda estimación",
+            "url": "https://www.esri.cao.go.jp/en/sna/data/sokuhou/files/2026/qe263_2/gdemenuea.html"
+          },
+          {
+            "name": "Reuters — revisión de la contracción del PIB japonés",
+            "url": "https://www.marketscreener.com/news/japan-s-q3-gdp-contracts-more-than-initially-estimated-on-weak-exports-ce7851d3de88f326"
+          }
+        ]
+      }
+    ]
+  }
+}
