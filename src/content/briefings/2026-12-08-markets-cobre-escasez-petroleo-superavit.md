@@ -1,11 +1,11 @@
 ---
 title: "El cobre sube por escasez en China mientras el petróleo descuenta superávit"
 summary: "El cobre avanzó 1,24% con primas físicas elevadas e importaciones chinas al alza; el crudo cayó pese a nuevos ataques, y bonos y divisas esperaron las decisiones de bancos centrales."
-publishedAt: "2026-12-08T06:14:00-03:00"
+publishedAt: "2026-12-08T06:44:40−03:00"
 cutoffAt: "2026-12-08T06:13:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - cobre
   - china
