@@ -1,7 +1,7 @@
 ---
 title: "La inflación de noviembre se concentra en energía, transporte y vivienda"
 summary: "El IPC subió 0,6% mensual y 4,8% anual. Energía explicó buena parte del avance, pero la medida sin alimentos ni energía también aumentó 0,5%, señal de presión más amplia."
-publishedAt: "2026-12-08T06:44:40−03:00"
+publishedAt: "2026-12-08T06:45:31-03:00"
 cutoffAt: "2026-12-08T06:11:30-03:00"
 section: "national"
 editionSlot: "morning"

@@ -1,7 +1,7 @@
 ---
 title: "El superávit récord de China convierte el auge de la IA en una prueba para el comercio global"
 summary: "China acumuló US$1,16 billones de superávit hasta noviembre mientras la demanda de IA impulsa exportaciones tecnológicas y el consumo interno sigue débil. La brecha eleva la presión comercial antes de la cumbre Xi-Trump y del nuevo plan europeo de diversificación."
-publishedAt: "2026-12-08T06:44:40−03:00"
+publishedAt: "2026-12-08T06:45:31-03:00"
 cutoffAt: "2026-12-08T06:00:29-03:00"
 type: "daily"
 editionSlot: "morning"
