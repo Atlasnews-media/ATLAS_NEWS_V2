@@ -1,11 +1,11 @@
 ---
 title: "Tecnología y crédito chino concentran la cautela antes de la Fed"
 summary: "Las acciones tecnológicas asiáticas y los futuros del Nasdaq lideran las caídas, mientras el dólar y los Treasury mantienen condiciones restrictivas. Cobre y petróleo resisten: la aversión al riesgo sigue siendo selectiva."
-publishedAt: "2026-12-09T06:18:00-03:00"
+publishedAt: "2026-12-09T06:45:25-03:00"
 cutoffAt: "2026-12-09T06:17:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - tecnologia

@@ -1,11 +1,11 @@
 ---
 title: "La crisis inmobiliaria china alcanza el crédito de sus gobiernos locales"
 summary: "Las dificultades de Huafa provocaron la cancelación de 108 emisiones por 63.900 millones de yuanes y obligan a los inversores a revisar la garantía estatal implícita. El contagio amenaza el financiamiento local justo cuando China transforma sus vehículos de deuda."
-publishedAt: "2026-12-09T05:59:53-03:00"
+publishedAt: "2026-12-09T06:45:25-03:00"
 cutoffAt: "2026-12-09T05:58:41-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - china
   - deuda-local

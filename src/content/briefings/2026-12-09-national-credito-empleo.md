@@ -1,11 +1,11 @@
 ---
 title: "El crédito acelera por el dólar mientras la contratación sigue débil"
 summary: "Los préstamos bancarios crecieron 7,7% nominal anual, impulsados por carteras comerciales y de comercio exterior ligadas al dólar. Consumo, empleo y avisos laborales muestran una recuperación mucho más acotada."
-publishedAt: "2026-12-09T06:15:00-03:00"
+publishedAt: "2026-12-09T06:45:25-03:00"
 cutoffAt: "2026-12-09T06:14:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - credito
