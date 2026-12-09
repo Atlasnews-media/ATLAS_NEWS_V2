@@ -1,0 +1,21 @@
+VOZ 1: La señal local de esta mañana parece positiva a primera vista: los préstamos bancarios crecieron 7,7% nominal anual en noviembre, después de aumentar 6,4% en octubre. Pero el número agregado no cuenta toda la historia.
+VOZ 2: ¿Por qué no? Si el crédito acelera, uno podría pensar que hogares y empresas están volviendo a gastar e invertir.
+VOZ 1: Porque el crecimiento estuvo liderado por las carteras de comercio exterior, que subieron 15,2%, y por los créditos comerciales, con 8,7%. En cambio, consumo aumentó 2,9% y vivienda 6,8%. Además, el Banco Central destacó que las colocaciones en moneda extranjera tuvieron un papel importante.
+VOZ 2: Aterricemos eso. ¿Qué cambia cuando una parte del crédito está denominada en dólares?
+VOZ 1: Si el peso se deprecia, el mismo saldo en dólares vale más cuando se expresa en pesos. Eso puede elevar el crecimiento nominal de la cartera aunque no exista una expansión equivalente en nuevos créditos o proyectos. Por eso hay que separar efecto cambiario, actividad de comercio exterior y recuperación de la demanda interna.
+VOZ 2: Entonces no es una cifra falsa, pero sí puede exagerar la sensación de mejora doméstica.
+VOZ 1: Exactamente. El dato es observado y válido, pero su interpretación depende de la composición. También hubo una baja en la tasa comercial promedio, desde 9,5% hasta 9,1%, principalmente porque la tasa de sobregiros cayó desde 13,6% hasta 12,0%. En consumo, el cambio fue mínimo: de 25,0% a 24,9%. Vivienda siguió en 4,1%.
+VOZ 2: ¿Y qué dice el empleo? Si las empresas ven más oportunidades, deberían buscar trabajadores.
+VOZ 1: Ahí aparece la principal tensión. Los avisos laborales por internet cayeron 6,9% interanual en noviembre y completaron trece meses seguidos de retroceso. La caída fue menos intensa que antes, pero todavía no hay una recuperación clara de la demanda por trabajo.
+VOZ 2: Eso coincide con el desempleo de 10%, ¿cierto?
+VOZ 1: Sí. En el trimestre agosto-octubre, la tasa de desocupación llegó a 10,0%, 1,6 puntos más que un año antes. La fuerza de trabajo creció 1,3%, mientras las personas ocupadas disminuyeron 0,4%. En otras palabras, más personas buscaron empleo y el número de ocupados cayó.
+VOZ 2: Entonces tenemos más crédito nominal, pero no más empleo. ¿Cómo se combinan esas dos señales?
+VOZ 1: Muestran una transmisión incompleta. Los bancos siguen financiando, especialmente operaciones comerciales y externas, pero eso todavía no se convierte de manera amplia en contratación, consumo o inversión doméstica. Para las empresas del mercado interno, la baja del costo comercial ayuda, aunque ventas débiles y empleo deteriorado siguen limitando la decisión de expandirse.
+VOZ 2: ¿Esto cambia automáticamente la discusión sobre la tasa del Banco Central?
+VOZ 1: No. La inflación de noviembre fue alta y la pieza Nacional anterior mostró presión en energía, transporte y vivienda. Pero el empleo y la demanda siguen débiles. El Banco Central debe ponderar ambas capas; un solo dato de crédito no resuelve esa tensión.
+VOZ 2: ¿Y dónde conecta esto con la General sobre la deuda de gobiernos locales en China?
+VOZ 1: El vínculo es indirecto. Menor inversión china o mayor aversión al riesgo pueden afectar cobre, dólar y condiciones financieras. Eso importa porque el tipo de cambio ya influye en cómo leemos las carteras en moneda extranjera de Chile. No corresponde atribuir el crédito local al caso Huafa; corresponde vigilar el canal externo.
+VOZ 2: ¿Cuál sería la prueba de una recuperación más sólida?
+VOZ 1: Que el crédito comercial siga creciendo al descontar el efecto cambiario, que aumenten operaciones nuevas para inversión y capital de trabajo, y que los avisos laborales dejen de caer. Si además aparece empleo asalariado formal, recién tendríamos una transmisión más convincente desde financiamiento hacia actividad.
+VOZ 2: Y si el crédito mantiene el número alto, pero el empleo no mejora, la lectura seguirá siendo cauta.
+VOZ 1: Así es. El dato clave no es sólo cuánto crece el saldo, sino quién se financia, en qué moneda y para qué. Esta mañana, la señal es de mayor crédito nominal con una recuperación laboral todavía pendiente.

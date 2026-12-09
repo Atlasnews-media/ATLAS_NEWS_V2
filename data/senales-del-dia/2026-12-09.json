@@ -1,0 +1,123 @@
+{
+  "status": "READY",
+  "date": "2026-12-09",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Bruselas somete AWS y Azure a las obligaciones de la DMA",
+        "deck": "La Comisión Europea designó a Amazon y Microsoft como guardianes de acceso en nube; ambas compañías tienen seis meses para adecuar sus servicios.",
+        "development": "La Comisión Europea designó el 8 de diciembre a Amazon Web Services y Microsoft Azure como los primeros servicios de computación en nube sujetos a la categoría de guardianes de acceso de la Ley de Mercados Digitales. La decisión culmina investigaciones abiertas en noviembre de 2025 y confirma la evaluación preliminar comunicada en junio: Bruselas considera que ambos proveedores actúan como puertas de entrada relevantes para empresas que despliegan servicios digitales y que su escala, amplitud de oferta y características técnicas elevan los costos de cambiar de ecosistema. Las compañías disponen ahora de seis meses para cumplir las obligaciones aplicables; la designación no equivale a una sanción ni establece que ya exista un incumplimiento.\n\nEl efecto dependerá de la implementación concreta. La DMA puede exigir condiciones más abiertas para usuarios empresariales, pero el comunicado no convierte automáticamente servicios rivales en sustitutos ni elimina los costos técnicos de una migración. Amazon anunció que impugnará la decisión, mientras Microsoft cuestionó que Google Cloud no recibiera el mismo tratamiento, según Reuters. Esas posiciones forman parte de la controversia regulatoria y no alteran por sí mismas la vigencia de las designaciones. Los próximos hitos verificables son las medidas de cumplimiento que presenten AWS y Azure, el resultado de eventuales recursos y la investigación paralela de la Comisión sobre si las obligaciones actuales de la DMA son adecuadas para el mercado de nube.",
+        "anchor": "ue-dma-aws-azure-gatekeepers-2026",
+        "sources": [
+          {
+            "name": "Comisión Europea — designación de AWS y Azure bajo la DMA",
+            "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+          },
+          {
+            "name": "Reuters — respuesta de Amazon y Microsoft a la designación",
+            "url": "https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La ONU actualiza tres pilares de su gobernanza oceánica",
+        "deck": "La Asamblea General abordó resoluciones sobre derecho del mar, pesca sostenible y biodiversidad fuera de jurisdicciones nacionales.",
+        "development": "La Asamblea General de Naciones Unidas trató el 8 de diciembre tres resoluciones que actualizan su marco anual sobre océanos: “Los océanos y el derecho del mar” (A/81/L.25), pesca sostenible (A/81/L.19) y el acuerdo sobre biodiversidad marina en áreas fuera de jurisdicción nacional, conocido como BBNJ (A/81/L.27). Los textos cubren ámbitos diferentes y complementarios. El primero se apoya en la Convención de las Naciones Unidas sobre el Derecho del Mar; el segundo aborda la conservación y administración de poblaciones transzonales y altamente migratorias; y el tercero se concentra en el nuevo régimen para proteger y utilizar de manera sostenible biodiversidad de alta mar. No corresponde leer el paquete como un tratado nuevo ni como una transferencia general de competencias nacionales a la ONU.\n\nEl debate también mostró diferencias sobre el alcance político de los textos. Reino Unido celebró los avances sobre ecosistemas marinos vulnerables, pesca de pequeña escala y gestión basada en ciencia, pero lamentó que la resolución general no incluyera un respaldo más explícito a la entrada en funcionamiento del acuerdo BBNJ. Esa observación es la posición de un Estado, no una interpretación vinculante del conjunto. La relevancia práctica se medirá en la aplicación nacional, la cooperación pesquera y la primera conferencia de las partes del BBNJ prevista para enero de 2027. También será necesario distinguir compromisos jurídicos ya vigentes de exhortaciones políticas incluidas en resoluciones de la Asamblea General.",
+        "anchor": "onu-resoluciones-oceanos-bbnj-2026",
+        "sources": [
+          {
+            "name": "ONU — resoluciones de la Asamblea General sobre océanos",
+            "url": "https://www.un.org/depts/los/general_assembly/general_assembly_resolutions.htm"
+          },
+          {
+            "name": "Gobierno del Reino Unido — declaración ante la Asamblea General",
+            "url": "https://www.gov.uk/government/speeches/we-remain-committed-to-upholding-unclos-to-supporting-the-implementation-of-the-bbnj-agreement-and-to-working-with-partners-to-protect-marine-life-and"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Azul Azul encarga una auditoría forense preventiva",
+        "deck": "El nuevo directorio pidió cotizaciones a cinco firmas para revisar los estados financieros; aún no hay adjudicación ni plazo público de resultados.",
+        "development": "Azul Azul informó el 4 de diciembre a la Comisión para el Mercado Financiero que su directorio instruyó contratar una auditoría forense preventiva de los estados financieros de la sociedad. La administración solicitó cotizaciones a EY, PwC, Deloitte, Grant Thornton y CCL AC. El hecho esencial vincula la decisión con el recambio de la mesa: los actuales directores asumieron en una sesión extraordinaria del 16 de noviembre y la empresa indicó que todavía no conocen en profundidad su información financiera. La comunicación abre un proceso de contratación; no identifica una firma adjudicataria, un calendario de trabajo ni una fecha para publicar resultados.\n\nLa calificación preventiva también impide presentar el encargo como evidencia de una irregularidad determinada. Una auditoría forense puede ampliar la revisión de transacciones, controles y documentación respecto de una auditoría financiera ordinaria, pero su alcance efectivo dependerá del mandato que acuerden la sociedad y el proveedor seleccionado. El anuncio ocurre después del cambio de directorio y en un contexto de atención sobre la estructura de control de la concesionaria, aunque esos antecedentes no prueban por sí solos hallazgos contables. Los hitos relevantes para accionistas y mercado serán la adjudicación, el período cubierto, el alcance formal, cualquier comunicación posterior a la CMF y las medidas que el directorio adopte a partir del informe.",
+        "anchor": "azul-azul-auditoria-forense-2026",
+        "sources": [
+          {
+            "name": "CMF — hecho esencial de Azul Azul del 4 de diciembre",
+            "url": "https://www.cmfchile.cl/portal/principal/623/w4-channel.html?theme_id=194267"
+          },
+          {
+            "name": "Emol — detalles del encargo y firmas invitadas",
+            "url": "https://www.emol.com/noticias/Economia/2026/12/04/1219148/azul-azul-auditoria-interna-directorio.html"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Decreto deja sin efecto alza de $33 en transporte capitalino",
+        "deck": "La norma publicada el 7 de diciembre revierte el ajuste de la tarifa adulta en Santiago, Puente Alto y San Bernardo y define su mecanismo de financiamiento.",
+        "development": "El Ministerio de Transportes publicó el 7 de diciembre el Decreto 157, que deja sin efecto el alza de $33 aplicada a la tarifa adulta del sistema de transporte público en la provincia de Santiago y en las comunas de Puente Alto y San Bernardo. La medida alcanza los servicios integrados de buses Red, Metro y Tren Nos dentro del ámbito definido por la norma. El decreto revierte ese ajuste específico; no debe confundirse con gratuidad del sistema ni extenderse automáticamente a tarifas o territorios que el texto no menciona. La información oficial mantiene publicados los valores vigentes por horario y tipo de servicio para que los usuarios puedan comprobar el cobro aplicable.\n\nEl Ejecutivo enmarcó la decisión en un paquete de medidas frente al aumento de costos de combustibles. El financiamiento se imputará primero al presupuesto del Ministerio de Transportes y, si esos recursos no bastan, contempla aportes del Tesoro Público conforme al mecanismo señalado en la norma. Esa estructura implica un costo fiscal que deberá observarse en la ejecución presupuestaria, pero la publicación no entrega por sí sola una estimación definitiva del gasto anual. Los puntos a verificar son la aplicación uniforme en validadores, las transferencias requeridas al sistema, cualquier modificación posterior de las tarifas y los informes oficiales que cuantifiquen el subsidio efectivo.",
+        "anchor": "decreto-157-tarifa-transporte-santiago-2026",
+        "sources": [
+          {
+            "name": "Diario Oficial — Decreto 157 del Ministerio de Transportes",
+            "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/07/44618/01/2913578.pdf"
+          },
+          {
+            "name": "Gobierno de Chile — medidas de apoyo por combustibles",
+            "url": "https://www.gob.cl/noticias/plan-chile-sale-adelante-medidas-apoyo-concreto-familias-alza-combustible/"
+          },
+          {
+            "name": "DTPM — tarifas vigentes del sistema",
+            "url": "https://www.dtpm.cl/index.php/tarjeta-bip/tarifas-vigentes-stpm"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Banco Central programa $3,2 billones en PDBC para hoy",
+        "deck": "La licitación combina papeles a 13, 25 y 91 días y coincide con un vencimiento de $3,1 billones; tasas y demanda se conocerán tras la operación.",
+        "development": "El Banco Central de Chile programó para este 9 de diciembre licitaciones de Pagarés Descontables por un total de $3,2 billones. La oferta se divide en $2,4 billones de PDBC a 13 días, con vencimiento el 23 de diciembre; $600.000 millones a 25 días, con vencimiento el 4 de enero; y $200.000 millones a 91 días, con vencimiento el 11 de marzo de 2027. El calendario oficial muestra además un vencimiento de PDBC por $3,1 billones durante la misma jornada. La comparación entre ambos montos describe el programa bruto anunciado y el vencimiento registrado; no anticipa la adjudicación efectiva ni el saldo neto final de liquidez.\n\nLos PDBC son instrumentos de corto plazo que el instituto emisor utiliza en su gestión monetaria y de liquidez. La concentración en el tramo más breve fija una referencia operativa para mesas de dinero, fondos y bancos, pero el programa no determina de antemano la tasa de corte, la demanda recibida ni la distribución entre participantes. Tampoco debe interpretarse aisladamente como un cambio de la Tasa de Política Monetaria. Para evaluar el efecto de mercado habrá que observar los resultados de la licitación, las tasas adjudicadas, las posturas presentadas y la evolución de las operaciones interbancarias frente al nivel objetivo de política.",
+        "anchor": "bcch-pdbc-licitacion-9-diciembre-2026",
+        "sources": [
+          {
+            "name": "Banco Central de Chile — programa y vencimientos de PDBC",
+            "url": "https://www.bcentral.cl/areas/mercados-financieros/operaciones-de-mercado-abierto"
+          },
+          {
+            "name": "Banco Central de Chile — programa semanal de operaciones",
+            "url": "https://www.bcentral.cl/documents/33528/112466/Programa%2Boperaciones%2C%2Bsemana%2B07%2Bal%2B11%2Bde%2Bdiciembre%2Bde%2B2026.pdf/82af0fa5-0b99-c2e4-eb1d-a59e4bdf7ad3?t=1796401007937"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "SEC propone reglas de capital y custodia para criptoactivos",
+        "deck": "El plan permitiría a corredores registrados custodiar ciertos criptoactivos y fijaría descuentos de capital diferenciados, sujeto a consulta pública.",
+        "development": "La Comisión de Bolsa y Valores de Estados Unidos propuso el 8 de diciembre modificar las reglas de responsabilidad financiera de los broker-dealers para operaciones con criptoactivos. El proyecto abre una vía para que intermediarios registrados custodien activos digitales que no sean valores, junto con valores tradicionales y tokenizados, bajo requisitos de posesión, control y reservas. También plantea aplicar el descuento de capital existente de 20% para ciertas materias primas al contado que cumplan condiciones de liquidez y un descuento de 2% para stablecoins de pago que satisfagan los requisitos de la ley federal aplicable. Son parámetros propuestos, no normas vigentes, y pueden cambiar después del período de comentarios.\n\nLa iniciativa busca integrar estas actividades dentro del marco prudencial de los corredores, pero mantiene una distinción importante para clientes: los criptoactivos que no son valores no quedarían cubiertos por la protección de la Securities Investor Protection Act. Por ello, la posibilidad de custodia regulada no equivale a garantía federal contra pérdidas ni valida todos los activos ofrecidos. Para mercados y firmas intermediarias, los efectos dependerán de la definición final de activos elegibles, los sistemas de segregación, el costo de capital y la coordinación con otras autoridades. Los próximos hitos son la publicación en el Registro Federal, los comentarios de la industria y la eventual votación de una regla definitiva por la SEC.",
+        "anchor": "sec-capital-custodia-criptoactivos-2026",
+        "sources": [
+          {
+            "name": "SEC — propuesta sobre responsabilidad financiera y criptoactivos",
+            "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+          },
+          {
+            "name": "SEC — expediente regulatorio S7-2026-41",
+            "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41"
+          },
+          {
+            "name": "Reuters — alcance de la propuesta para broker-dealers",
+            "url": "https://www.reuters.com/legal/government/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-2026-12-08/"
+          }
+        ]
+      }
+    ]
+  }
+}
