@@ -1,0 +1,25 @@
+VOZ 1: Los mercados arrancan con cautela, pero no con una huida generalizada. La presión está concentrada en tecnología y en el crédito de gobiernos locales chinos, mientras petróleo, cobre y oro muestran comportamientos distintos.
+VOZ 2: ¿Qué tan concentrada está la caída tecnológica?
+VOZ 1: El índice MSCI de Asia-Pacífico fuera de Japón retrocedió 0,8%. Japón cayó 1,1%, Corea del Sur 1,3% y Taiwán 0,9%. Pero dentro de esos mercados, Tokyo Electron perdió más de 8%, y Samsung Electronics y SK Hynix bajaron cerca de 3%. La corrección fue mucho más fuerte en semiconductores que en el índice general.
+VOZ 2: ¿Y Estados Unidos confirma la misma señal?
+VOZ 1: Sí. En la sesión asiática, el futuro del S&P 500 caía 0,6% y el del Nasdaq 1,1%. En cambio, los futuros europeos estaban levemente positivos. Esa diferencia sugiere una repricing sectorial vinculada a inteligencia artificial, no una liquidación indiscriminada de todas las bolsas.
+VOZ 2: ¿Qué cambió alrededor de Nvidia?
+VOZ 1: El mercado esperaba su informe trimestral retrasado y la comparecencia de Jensen Huang ante el Congreso prevista para el jueves. También apareció una acusación del Departamento de Justicia de Estados Unidos sobre el supuesto desvío de tecnología sensible hacia China a través de Megaspeed. Se mezclan tres dudas: resultados, regulación y restricciones de exportación.
+VOZ 2: Pero la Fed también decide hoy. ¿Cuánto de la cautela viene de las tasas?
+VOZ 1: Mucho. El Treasury a dos años subió 4 puntos base hasta 4,83%, y el de diez años avanzó 3 puntos hasta 5,02% en la sesión previa. El dólar se mantuvo cerca de un máximo de 21 meses. Los mercados descontaban ampliamente un alza de al menos 25 puntos base de la Fed, pero el verdadero riesgo está en la trayectoria que proyecte para 2027.
+VOZ 2: O sea, una subida de 25 puntos ya no sería la sorpresa principal.
+VOZ 1: Exacto. Importa si la Fed sugiere una o dos alzas adicionales, o una tasa terminal más alta. Eso afecta especialmente a activos de larga duración, porque sus ganancias futuras valen menos cuando la tasa de descuento sube. Tecnología queda en el centro de ese ajuste.
+VOZ 2: Nueva Zelanda ya tomó una decisión. ¿Qué señal entregó?
+VOZ 1: Su banco central elevó la tasa en 25 puntos base hasta 3,0% y dijo que probablemente harán falta nuevas alzas. Es una referencia de un ciclo global todavía restrictivo por energía e inflación, aunque cada economía avance a su propio ritmo.
+VOZ 2: Si hay más tasas y menos apetito por riesgo, ¿por qué el cobre no cae con fuerza?
+VOZ 1: Porque los commodities tienen fuerzas propias. El cobre en Londres subía 0,21% hasta unos 12.191 dólares por tonelada, mientras Shanghái bajaba 0,41%. Además, la prima Yangshan llegó a 435 dólares por tonelada, una señal de demanda por importaciones en China. Hay cautela macro, pero también tensión de oferta y demanda física.
+VOZ 2: ¿Y el petróleo?
+VOZ 1: El Brent seguía alrededor de 90,5 dólares por barril y el WTI cerca de 82, sostenidos por nuevas disrupciones de oferta relacionadas con la guerra con Irán. El oro se mantenía cerca de 3.753 dólares por onza. Esa estabilidad impide describir la mañana como un riesgo global uniforme.
+VOZ 2: La General habla de Huafa y la deuda de gobiernos locales chinos. ¿Qué agrega Mercados?
+VOZ 1: Agrega la formación de precios. Los spreads promedio de los bonos de esos vehículos llegaron a 73 puntos base, el nivel más alto en 21 meses. Además, se cancelaron 108 emisiones por 63.900 millones de yuanes. Los inversores ya no tratan todo el crédito estatal local como si tuviera el mismo respaldo.
+VOZ 2: ¿Eso puede llegar al cobre?
+VOZ 1: Sí, pero como condición, no como hecho consumado. Si el crédito más caro reduce infraestructura e inversión local, la demanda por metales puede debilitarse. Si Beijing contiene el contagio y el mercado primario reabre, el cobre puede volver a responder principalmente a demanda física y escasez.
+VOZ 2: ¿Dónde entra Chile en esta lectura?
+VOZ 1: El vínculo más directo es dólar y cobre. Nacional mostró que parte del crecimiento del crédito chileno provino de carteras en moneda extranjera. Un dólar global fuerte puede presionar al peso y elevar esos saldos cuando se expresan en moneda local. Por eso es importante separar crecimiento real de valorización cambiaria.
+VOZ 2: Entonces, ¿qué debemos mirar durante el resto del día?
+VOZ 1: Tres cosas: el informe de Nvidia, la proyección de tasas de la Fed y la reacción del Treasury a dos años. En China, hay que mirar si vuelven las emisiones de gobiernos locales y a qué spread. Si tecnología se estabiliza, el dólar deja de subir y el crédito chino reabre, la cautela seguiría siendo acotada. Si los tres riesgos se intensifican, la venta podría ampliarse.
