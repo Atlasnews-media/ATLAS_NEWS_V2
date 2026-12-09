@@ -191,6 +191,18 @@
       "invalidate_if": "Una recuperación completa y rápida, sin impacto en entregas ni conexión entre los incidentes, limitaría el alcance sistémico; paradas prolongadas, filtración tecnológica, repetición en proveedores o incumplimientos de clientes lo reforzarían.",
       "watch": "Reinicio de las ocho plantas restantes, causa y atribución del ataque, vínculo con las intrusiones de LG CNS, filtración de datos o propiedad intelectual, entregas a automotrices, interrupciones en proveedores y cambios de seguridad industrial.",
       "last_publication": "/ediciones/2026-12-07-daily-ciberataque-lg-produccion-global/"
+    },
+    {
+      "id": "china-local-government-debt",
+      "topic": "Deuda de gobiernos locales y vehículos de financiamiento en China",
+      "thesis": "La crisis inmobiliaria china está trasladando el riesgo desde desarrolladores hacia conglomerados y vehículos de gobiernos locales, debilitando la garantía estatal implícita y obligando a separar apoyo político de capacidad efectiva de pago.",
+      "status": "new",
+      "last_evidence": "El 9 de diciembre las dificultades de Zhuhai Huafa Group habían provocado la cancelación de 108 emisiones por 63.900 millones de yuanes en seis semanas; el conglomerado acumulaba cerca de US$61.000 millones de deuda y 115.600 millones de yuanes en bonos pese a más de 40.000 millones de yuanes de apoyo municipal.",
+      "effect": "Abre un hilo de estabilidad financiera china: el programa de canje mejora plazos, pero la caída de ingresos inmobiliarios deja a plataformas locales con flujo insuficiente y puede restringir crédito, inversión e infraestructura.",
+      "base_scenario": "Beijing contiene impagos sistémicos mediante apoyo focalizado, extensiones bancarias y canjes de deuda, mientras permite una mayor diferenciación entre emisores; la inversión local se desacelera y la transformación de vehículos avanza de forma desigual hasta 2027.",
+      "invalidate_if": "Una normalización sostenida de emisiones, recuperación de ingresos inmobiliarios y pago puntual sin apoyo extraordinario debilitarían la tesis; más cancelaciones, pérdidas para acreedores, rescates amplios o tensión en proveedores y bancos la reforzarían.",
+      "watch": "Vencimientos de Huafa, emisiones canceladas y reabiertas, costos de financiamiento de vehículos locales, extensiones bancarias, productos fiduciarios, apoyo de Zhuhai y Beijing, ejecución del canje por 10 billones de yuanes, ventas de terrenos e inversión en infraestructura.",
+      "last_publication": "/ediciones/2026-12-09-daily-china-deuda-local-garantias/"
     }
   ]
 }
