@@ -1,11 +1,11 @@
 ---
 title: "La Fed eleva su senda de tasas para 2027 mientras otros bancos centrales endurecen su política"
 summary: "Estados Unidos, Canadá y Nueva Zelanda subieron tasas el 9 de diciembre, mientras Brasil mantuvo una política restrictiva. La persistencia de la inflación limita el margen para abaratar el crédito en 2027."
-publishedAt: "2026-12-10T06:09:53-03:00"
+publishedAt: "2026-12-10T07:05:52-03:00"
 cutoffAt: "2026-12-10T06:09:33-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - politica-monetaria
   - inflacion-global

@@ -1,11 +1,11 @@
 ---
 title: "Exención de contribuciones: el desafío pasa de la ley a la cobertura efectiva"
 summary: "El Gobierno reforzó el 9 de diciembre el llamado a solicitar la exención para mayores de 65 años. Las 99.463 solicitudes registradas al día 4 representan menos de la mitad del universo potencial."
-publishedAt: "2026-12-10T06:25:00-03:00"
+publishedAt: "2026-12-10T07:05:52-03:00"
 cutoffAt: "2026-12-10T06:25:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - contribuciones

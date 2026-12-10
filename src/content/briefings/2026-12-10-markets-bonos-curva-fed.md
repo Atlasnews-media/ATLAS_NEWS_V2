@@ -1,11 +1,11 @@
 ---
 title: "Los bonos repuntan tras la subida de la Fed mientras Wall Street recupera sus pérdidas"
 summary: "La reacción del 9 de diciembre mostró una diferencia entre la decisión monetaria y su descuento en los activos: cayeron los rendimientos de los Treasury, el dólar perdió impulso y el petróleo retrocedió."
-publishedAt: "2026-12-10T06:25:00-03:00"
+publishedAt: "2026-12-10T07:05:52-03:00"
 cutoffAt: "2026-12-10T06:25:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-fija
   - curva-de-tasas
