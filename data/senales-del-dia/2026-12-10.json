@@ -1,0 +1,131 @@
+{
+  "status": "READY",
+  "date": "2026-12-10",
+  "contract": "atlas-senales-del-dia-v1",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "AMD compra Robotec.ai para ampliar la simulación robótica",
+        "deck": "La adquisición anunciada el 7 de diciembre incorpora herramientas de entrenamiento y pruebas virtuales para sistemas autónomos al catálogo de AMD.",
+        "development": "AMD anunció el 7 de diciembre la adquisición de Robotec.ai, una empresa polaca especializada en simulación de robots y sistemas autónomos. El estudio jurídico que asesoró a los vendedores confirmó el día siguiente que la operación abarca la totalidad de las acciones y que la entidad compradora es Xilinx, integrante del grupo AMD. Robotec.ai desarrolla plataformas que permiten representar entornos físicos en software y ensayar el comportamiento de equipos autónomos antes de trasladarlos a instalaciones reales. Las aplicaciones descritas abarcan desde logística y almacenamiento hasta minería y agricultura.\n\nLa operación amplía la presencia de AMD en una etapa distinta de la mera provisión de procesadores: la preparación y evaluación del software que deberá funcionar sobre ellos. Un entorno virtual facilita comparar configuraciones de hardware y detectar problemas de integración sin repetir todos los experimentos con máquinas físicas. No sustituye las pruebas de seguridad sobre equipos reales ni garantiza que las herramientas reduzcan costos en todos los proyectos. El anuncio no permite cuantificar el efecto sobre los resultados financieros de AMD. Los hitos relevantes serán la integración de las plataformas adquiridas y la compatibilidad que mantengan con distintos entornos de desarrollo.",
+        "anchor": "amd-robotec-simulacion-robotica-2026",
+        "sources": [
+          {
+            "name": "AMD — anuncio de adquisición",
+            "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+          },
+          {
+            "name": "Pinsent Masons — confirmación de los asesores de los vendedores",
+            "url": "https://www.pinsentmasons.com/about-us/announcements/pinsent-masons-advises-on-sale-of-robotec"
+          },
+          {
+            "name": "Edge AI and Vision Alliance — cobertura tecnológica",
+            "url": "https://www.edge-ai-vision.com/2026/12/amd-acquires-robotec-ai-to-advance-physical-ai-and-robotics-simulation/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La UE propone un nuevo mecanismo de defensa comercial",
+        "deck": "DiversifyEU incorpora herramientas para diversificar proveedores estratégicos y un mecanismo de respuesta rápida ante represalias económicas.",
+        "development": "La Comisión Europea presentó el 9 de diciembre el paquete DiversifyEU, una propuesta para limitar dependencias de alto riesgo en cadenas de suministro estratégicas. El nuevo conjunto de iniciativas combina incentivos para diversificar abastecimiento, instrumentos de defensa comercial y un mecanismo denominado ReadyEU. Este último permitiría reaccionar con mayor rapidez frente a determinadas represalias contra medidas europeas de diversificación o defensa comercial. La propuesta también contempla un mecanismo de solidaridad entre Estados miembros expuestos a presiones económicas. La presentación constituye un avance respecto de las orientaciones generales previamente comunicadas, no una imposición automática de restricciones a proveedores concretos.\n\nLa relevancia comercial reside en que las compañías europeas podrían tener que incorporar la concentración geográfica de sus proveedores como una variable adicional en sus decisiones de abastecimiento. Para un exportador de terceros países, la diversificación puede abrir oportunidades, pero también dependerá de los requisitos específicos que se definan por cadena productiva. La Comisión no identificó un país como destinatario exclusivo del paquete, aunque Reuters y Associated Press destacaron su relación con las tensiones comerciales con China. Los próximos pasos son la tramitación de las propuestas, la delimitación de los instrumentos y la identificación de sectores a los que se aplicarían.",
+        "anchor": "ue-diversifyeu-readyeu-propuesta-2026",
+        "sources": [
+          {
+            "name": "Comisión Europea — comunicado DiversifyEU",
+            "url": "https://cyprus.representation.ec.europa.eu/news/commission-proposes-comprehensive-package-make-eu-supply-chains-more-resilient-and-strengthen-its-2026-12-09_en?prefLang=el"
+          },
+          {
+            "name": "Reuters — alcance de las propuestas",
+            "url": "https://www.reuters.com/world/china/what-are-eu-plans-cut-high-risk-reliance-countries-like-china-2026-12-09/"
+          },
+          {
+            "name": "Associated Press — presentación del paquete",
+            "url": "https://apnews.com/article/21e5e5a7a61b5b94ccefcebe312c1884"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "LATAM aumenta capacidad y transporta 7,7 millones de pasajeros",
+        "deck": "El informe operativo de noviembre registra más tráfico, especialmente internacional, aunque el aumento de capacidad supera el de la demanda medida en kilómetros.",
+        "development": "LATAM Airlines Group divulgó el 9 de diciembre sus estadísticas operativas preliminares de noviembre. La capacidad consolidada, medida por asientos disponibles multiplicados por kilómetros, creció 11,6% respecto del mismo mes del año anterior. La expansión internacional fue de 15,2%, mientras las operaciones domésticas de las filiales de Chile, Colombia, Ecuador y Perú aumentaron su capacidad 8,6% y las brasileñas lo hicieron en 7,1%. El tráfico consolidado, medido por pasajeros de pago y kilómetros recorridos, avanzó 10,1%. El grupo transportó 7,7 millones de pasajeros, un incremento interanual de 5%, y reportó una ocupación consolidada de 84,2%.\n\nLa diferencia entre el crecimiento de capacidad y el tráfico merece seguimiento porque permite distinguir una expansión de la red de una mejora en el aprovechamiento de los asientos disponibles. El informe mensual no contiene los ingresos unitarios ni los costos necesarios para determinar si ese crecimiento elevó la rentabilidad. Tampoco corresponde deducir la evolución del negocio exclusivamente a partir del número de pasajeros: la distancia de los trayectos y la composición de las rutas inciden en los indicadores. La próxima información financiera permitirá contrastar la expansión operativa con los márgenes, los ingresos por pasajero y los costos de incorporar capacidad adicional.",
+        "anchor": "latam-trafico-capacidad-noviembre-2026",
+        "sources": [
+          {
+            "name": "SEC — informe operativo de LATAM del 9 de diciembre",
+            "url": "https://www.sec.gov/Archives/edgar/data/1047716/000104771626000114/latamairlinesgroupoperatin.htm"
+          },
+          {
+            "name": "SEC — informe operativo de octubre, referencia comparable",
+            "url": "https://www.sec.gov/Archives/edgar/data/1047716/000104771626000110/latamairlinesgroupoperatin.htm"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "FNE autoriza la integración de Loginsa y Logisfashion Chile",
+        "deck": "La autoridad aprobó sin condiciones la adquisición de control en logística de contratos tras descartar riesgos sustanciales para la competencia.",
+        "development": "La Fiscalía Nacional Económica comunicó el 9 de diciembre la aprobación sin condiciones de la adquisición de control de Logisfashion Chile por parte de Logística Industrial, conocida como Loginsa. Ambas sociedades participan en la provisión de servicios de logística de contratos, actividad que permite a otras empresas externalizar tareas vinculadas con almacenamiento, preparación de pedidos y distribución. La autoridad concluyó que la operación examinada no resulta apta para reducir sustancialmente la competencia. Su revisión también consideró las relaciones de otras compañías vinculadas al adquirente con la demanda de servicios logísticos y con los insumos utilizados en esa actividad.\n\nEl análisis de la FNE descartó que la sociedad resultante tuviera capacidad para ejecutar estrategias de bloqueo de clientes o de insumos en las relaciones verticales examinadas. La decisión es específica de esta adquisición y no constituye una evaluación general de todos los mercados logísticos del país. Desde la perspectiva económica, la integración puede modificar la oferta disponible para empresas que contratan servicios externos, pero la aprobación no establece anticipadamente que sus tarifas, calidad o cobertura territorial vayan a mejorar. La publicación de las versiones públicas del informe y de la resolución permitirá conocer con mayor detalle la definición de mercado y los antecedentes considerados por la autoridad.",
+        "anchor": "fne-loginsa-logisfashion-chile-2026",
+        "sources": [
+          {
+            "name": "FNE — comunicado de aprobación del 9 de diciembre",
+            "url": "https://www.fne.gob.cl/fne-aprueba-la-adquisicion-de-control-de-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/"
+          },
+          {
+            "name": "Diario Financiero — cobertura de la operación",
+            "url": "https://www.df.cl/operador-logistico-ligado-a-virutex-recibe-luz-verde-para-tomar-el-control"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "La bolsa chilena recupera terreno con apoyo de la banca",
+        "deck": "El selectivo local avanzó en la primera rueda después del feriado, con movimientos diferenciados entre los sectores bancario, comercial e industrial.",
+        "development": "El mercado accionario chileno retomó las operaciones el miércoles 9 de diciembre con una recuperación del índice IPSA. El balance de cierre de LarrainVial y la cobertura de la sesión de El Rojo News coinciden en que la variación del selectivo fue positiva y que el avance interrumpió una sucesión de ruedas negativas. Dentro del mercado local, las referencias de corredores muestran un desempeño favorable de varios emisores bancarios, mientras otros títulos industriales y de consumo registraron resultados dispares. La información de la mañana de Diario Financiero también daba cuenta de que la mayoría de los componentes subía, aunque algunos valores de alta ponderación contenían el avance inicial.\n\nEl comportamiento interno del índice importa porque una recuperación concentrada en emisores de gran peso no equivale a una mejora homogénea de las expectativas sobre todas las empresas chilenas. En particular, los títulos bancarios incorporan valoraciones sobre el crédito, el costo de financiamiento y la calidad de cartera, factores diferentes de los que determinan el desempeño de una compañía exportadora. La sesión por sí sola no permite identificar cambios permanentes en los flujos ni establecer qué grupo de inversionistas originó las compras. Conviene observar si la recuperación se extiende en las siguientes ruedas y si otras actividades se incorporan al movimiento.",
+        "anchor": "chile-ipsa-recuperacion-sector-bancario-9-diciembre-2026",
+        "sources": [
+          {
+            "name": "LarrainVial — tablero de mercado local, cierre del 9 de diciembre",
+            "url": "https://mercados.larrainvial.com/www/v2/index.html?mercado=chile"
+          },
+          {
+            "name": "Diario Financiero — apertura y amplitud del mercado local",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-levxy"
+          },
+          {
+            "name": "El Rojo News — balance del cierre bursátil",
+            "url": "https://elrojonews.cl/ipsa-cierra-con-alza-del-118-y-dolar-queda-en-1-023-la-bolsa-local-repunta-tras-el-feriado-y-la-fed-sube-su-tasa/"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "PhonePe presenta su primer semestre rentable antes de cotizar",
+        "deck": "La fintech india actualizó su documentación bursátil con un beneficio semestral y una mayor contribución del negocio de intermediación de préstamos.",
+        "development": "La plataforma india de pagos PhonePe presentó una actualización de su documentación preliminar para salir a bolsa, registrada por el regulador de valores de India el 8 de diciembre. La información divulgada el día siguiente mostró un resultado neto consolidado positivo de aproximadamente 2.010 millones de rupias durante los seis meses terminados en septiembre de 2026. Business Standard informó además que sus ingresos operacionales crecieron 24,9% interanual y que aumentó la participación de los servicios vinculados a préstamos. La compañía obtiene comisiones por conectar solicitantes con entidades financieras asociadas, una actividad diferente de la operación directa de una cartera crediticia propia.\n\nEl dato aporta una referencia nueva a la evaluación de posibles inversionistas en la oferta pública inicial. El aumento de escala en pagos digitales no asegura por sí solo beneficios sostenibles, por lo que resulta relevante examinar qué actividades generan ingresos y cómo evolucionan los gastos. El contraste con otras fintech ya listadas también exige considerar diferencias en la composición de los negocios, no solamente comparar ventas totales. La presentación del documento no fija un precio definitivo ni garantiza que la colocación se complete. Los siguientes hitos serán las condiciones de la oferta, la información financiera posterior y la respuesta de los inversionistas cuando se conozcan los términos finales.",
+        "anchor": "phonepe-resultados-pre-ipo-diciembre-2026",
+        "sources": [
+          {
+            "name": "SEBI — adenda al documento preliminar del 8 de diciembre",
+            "url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/phonepe-limited-addendum-cum-corrigendum-to-the-udrhp-i_106151.html"
+          },
+          {
+            "name": "Reuters — resultado semestral y proceso bursátil",
+            "url": "https://www.reuters.com/world/india/walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-public-debut-2026-12-09/"
+          },
+          {
+            "name": "Business Standard — evolución de ingresos y composición del negocio",
+            "url": "https://www.business-standard.com/amp/companies/news/ipo-bound-phonepe-nears-paytm-in-revenue-earns-less-than-half-its-profit-126120901271_1.html"
+          }
+        ]
+      }
+    ]
+  }
+}
