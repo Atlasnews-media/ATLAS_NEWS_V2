@@ -15,14 +15,14 @@
     {
       "id": "us-employment-fed-rates",
       "topic": "Empleo de Estados Unidos y Reserva Federal",
-      "thesis": "La resiliencia del empleo y tres meses consecutivos de inflación subyacente de 0,3% devuelven a la Fed una trayectoria restrictiva: diciembre ya concentra una probable alza y la discusión incluye 50 puntos base si persiste la amplitud de precios.",
+      "thesis": "La resiliencia de la actividad y la persistencia de la inflación subyacente mantienen a la Fed en una senda restrictiva: el alza de diciembre se concretó y la mediana de tasas para 2027 aumenta, aunque el recorrido efectivo depende de la desinflación y el empleo.",
       "status": "confirmed",
-      "last_evidence": "El IPC de octubre subió 0,4% mensual y el componente sin alimentos ni energía avanzó 0,3% por tercer mes consecutivo; el resultado cumplió el umbral que Christopher Waller había señalado para considerar 50 puntos base en diciembre, mientras Mary Daly dijo el 13 de noviembre que probablemente será necesario subir tasas.",
-      "effect": "Confirma que la fortaleza laboral no fue una señal aislada: la persistencia de inflación en servicios y otros componentes transforma una segunda alza desde posibilidad abierta en escenario probable, aunque el tamaño de 50 puntos base continúa en debate y no está decidido.",
-      "base_scenario": "La Fed eleva la tasa al menos 25 puntos base en diciembre y conserva nuevas alzas para 2027; una acción de 50 puntos depende de que la inflación y las expectativas mantengan suficiente amplitud antes de la reunión.",
-      "invalidate_if": "Una desaceleración clara del IPC y PCE subyacentes, menor amplitud de precios y deterioro laboral reducirían el ritmo esperado; nuevas lecturas de 0,3% o más, traspaso desde márgenes y expectativas al alza reforzarían una acción de 50 puntos.",
-      "watch": "PPI de octubre, PCE, inflación de servicios y vivienda, expectativas, salarios, revisiones de nóminas, comunicación de la Fed, reunión del 8-9 de diciembre y curva de Treasury.",
-      "last_publication": "/ediciones/2026-11-14-daily-potencias-negocian-sin-acuerdos/"
+      "last_evidence": "El 9 de diciembre la Fed elevó por unanimidad 25 puntos base el rango a 4,00%-4,25%; la mediana de tasa de fin de 2027 subió de 4,1% a 4,6%, la de PCE subyacente de 2,5% a 2,7% y la de crecimiento real de 2,4% a 2,5%.",
+      "effect": "Confirma la materialización del alza anticipada y desplaza el riesgo hacia una restricción prolongada durante 2027; las proyecciones no constituyen decisiones futuras.",
+      "base_scenario": "La Fed mantiene una política restrictiva durante 2027 y contempla alzas adicionales si la inflación subyacente permanece por encima de la meta y la actividad sigue firme; el ritmo puede moderarse ante deterioro laboral o desinflación sostenida.",
+      "invalidate_if": "Una caída sostenida de la inflación subyacente y las expectativas, junto con deterioro material del empleo, debilitaría la senda restrictiva; persistencia o reaceleración de precios y demanda la reforzarían.",
+      "watch": "PCE subyacente, IPC, inflación de servicios y vivienda, expectativas, salarios, nóminas, comunicación de la Fed y próximas decisiones de 2027.",
+      "last_publication": "/ediciones/2026-12-10-daily-bancos-centrales-endurecen-2027/"
     },
     {
       "id": "ai-monetization-selectivity",
