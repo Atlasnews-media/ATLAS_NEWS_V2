@@ -3,6 +3,7 @@ import { readdir, readFile } from "node:fs/promises";
 import {
   briefingIdentityKey,
   editionIdentityKey,
+  isDeferredMorningPublication,
   normalizeEditionSlot,
 } from "./edition-slot-contract.mjs";
 
@@ -294,7 +295,19 @@ async function validateFile(
   }
 
   const editorialDate = santiagoDate(publishedAt);
-  if (filenameDate && editorialDate && filenameDate !== editorialDate) {
+  const status = frontmatterValue(text, "status");
+  if (
+    filenameDate &&
+    editorialDate &&
+    filenameDate !== editorialDate &&
+    !isDeferredMorningPublication({
+      filename,
+      publicationDate: editorialDate,
+      cutoffDate: santiagoDate(cutoffAt),
+      status,
+      editionSlot: rawEditionSlot,
+    })
+  ) {
     errors.push(
       `la fecha del nombre (${filenameDate}) no coincide con publishedAt en Santiago (${editorialDate})`,
     );
@@ -313,7 +326,6 @@ async function validateFile(
     }
   }
 
-  const status = frontmatterValue(text, "status");
   if (!status || !["draft", "published"].includes(status))
     errors.push("status no es válido");
   if (

@@ -4,6 +4,7 @@ import {
   briefingIdentityKey,
   dailyIssueNumberFromRecords,
   editionIdentityKey,
+  isDeferredMorningPublication,
   normalizeEditionSlot,
   packageForSlot,
 } from "./edition-slot-contract.mjs";
@@ -79,6 +80,37 @@ assert.notEqual(
   briefingIdentityKey("2026-10-07", "national", undefined),
   briefingIdentityKey("2026-10-07", "national", "midday"),
 );
+
+const delayed = {
+  filename: "2026-12-11-daily-fixture.md",
+  publicationDate: "2026-12-12",
+  cutoffDate: "2026-12-11",
+  status: "published",
+  editionSlot: "morning",
+};
+for (const kind of ["daily", "national", "markets"]) {
+  assert.equal(
+    isDeferredMorningPublication({
+      ...delayed,
+      filename: `2026-12-11-${kind}-fixture.md`,
+    }),
+    true,
+  );
+}
+for (const change of [
+  { cutoffDate: "2026-12-10" },
+  { cutoffDate: "2026-12-12" },
+  { publicationDate: "2026-12-10" },
+  { publicationDate: "2026-12-11" },
+  { status: "draft" },
+  { editionSlot: "midday" },
+  { editionSlot: "evening" },
+  { filename: "2026-12-11-weekly-fixture.md" },
+  { filename: "2026-12-11-reading-fixture.md" },
+  { cutoffDate: undefined },
+]) {
+  assert.equal(isDeferredMorningPublication({ ...delayed, ...change }), false);
+}
 
 const dailies = [previousDaily, morningDaily, middayDaily, eveningDaily];
 assert.equal(dailyIssueNumberFromRecords(morningDaily, dailies), 2);

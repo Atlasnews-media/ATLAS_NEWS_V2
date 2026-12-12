@@ -17,6 +17,26 @@ export function normalizeEditionSlot(value) {
   return slot;
 }
 
+// A delayed morning package keeps its original editorial date and cutoff.
+export function isDeferredMorningPublication({
+  filename,
+  publicationDate,
+  cutoffDate,
+  status,
+  editionSlot,
+}) {
+  const editorialDate = filename.match(
+    /^(\d{4}-\d{2}-\d{2})-(daily|national|markets)-[a-z0-9-]+\.mdx?$/,
+  )?.[1];
+  return (
+    status === "published" &&
+    (!editionSlot || editionSlot === MORNING_EDITION_SLOT) &&
+    Boolean(editorialDate && publicationDate && cutoffDate) &&
+    cutoffDate === editorialDate &&
+    publicationDate > editorialDate
+  );
+}
+
 export function editionIdentityKey(date, type, value) {
   if (type !== "daily") return `${date}:${type}`;
   return `${date}:daily:${normalizeEditionSlot(value)}`;
