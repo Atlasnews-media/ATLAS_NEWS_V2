@@ -1,0 +1,115 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-11",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Europa acuerda el marco legal del euro digital",
+        "deck": "Consejo y Parlamento pactaron una infraestructura pública de pagos, con funcionamiento sin conexión y medidas para preservar el uso de efectivo.",
+        "development": "El Consejo de la Unión Europea y el Parlamento Europeo alcanzaron el 10 de diciembre un acuerdo político sobre las reglas de una futura moneda digital emitida por el banco central. El diseño contempla pagos electrónicos incluso sin conexión a internet y servicios básicos gratuitos para consumidores. Las billeteras podrían recargarse desde cuentas bancarias convencionales. Paralelamente, el paquete legislativo refuerza la aceptación de billetes y monedas y la disponibilidad territorial del efectivo.\n\nLa dimensión tecnológica del acuerdo reside en construir una infraestructura pública que funcione junto con las redes comerciales de pagos, no en reemplazar de inmediato las cuentas bancarias o las tarjetas. Para los proveedores, la interoperabilidad y la adaptación de terminales serán aspectos concretos de implementación. Los comercios dispondrían de dieciocho meses desde la introducción pública para incorporar el nuevo medio en sus puntos de venta físicos. Todavía deben aprobarse formalmente los textos legales y el Banco Central Europeo determinará cuándo emitir la moneda. La prueba piloto prevista para 2027 será una referencia para evaluar la capacidad operativa antes de una eventual expansión.",
+        "anchor": "europa-acuerdo-euro-digital",
+        "sources": [
+          {
+            "name": "Consejo de la Unión Europea",
+            "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/technology/eu-institutions-reach-agreement-legal-framework-digital-euro-2026-12-10/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Gadi Eisenkot asume como primer ministro de Israel",
+        "deck": "El Parlamento respaldó al nuevo gobierno el 10 de diciembre y el exjefe militar juró el cargo, poniendo fin al mandato de Benjamin Netanyahu.",
+        "development": "Gadi Eisenkot asumió la jefatura del gobierno israelí el jueves 10 de diciembre, tras obtener el respaldo parlamentario a su gabinete. La investidura reemplaza a Benjamin Netanyahu en el cargo y constituye la conclusión del proceso de formación gubernamental encargado por el presidente Isaac Herzog en noviembre. El nuevo primer ministro, antiguo jefe de las fuerzas armadas, planteó ante los legisladores la necesidad de recomponer la cohesión interna y fortalecer la posición internacional del país.\n\nEl hecho verificable es el traspaso del poder ejecutivo, no una modificación automática de la política exterior o de seguridad. Las decisiones del gabinete deberán observarse en sus actos oficiales, particularmente en la gestión de las relaciones regionales y los compromisos internacionales. La composición del nuevo gobierno incorpora figuras con experiencia en seguridad y defensa, un antecedente institucional que por sí mismo no permite anticipar sus decisiones. Para los interlocutores extranjeros será relevante distinguir las declaraciones de investidura de medidas efectivamente adoptadas. La continuidad o modificación de los compromisos existentes requerirá evidencia adicional.",
+        "anchor": "israel-investidura-eisenkot",
+        "sources": [
+          {
+            "name": "Presidencia de Israel — encargo de formación del gobierno",
+            "url": "https://www.gov.il/en/pages/president-herzog-tasks-gadi-eisenkot-with-forming-a-government-8-nov-2026"
+          },
+          {
+            "name": "The Times of Israel — investidura",
+            "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-officially-sworn-in-as-israels-15th-prime-minister-as-members-of-38th-government-take-oaths-of-office/"
+          },
+          {
+            "name": "El País",
+            "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html"
+          },
+          {
+            "name": "Associated Press",
+            "url": "https://apnews.com/article/3660bfb5a382129737304048e7d66a1b"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Itaú Chile divide su gerencia de banca minorista",
+        "deck": "Desde enero, los negocios de personas y empresas tendrán jefaturas separadas tras la salida del ejecutivo que lideró el área durante una década.",
+        "development": "Banco Itaú Chile reorganizará su estructura comercial a partir del 1 de enero de 2027, según informó Diario Financiero el 10 de diciembre con una respuesta de la propia entidad. Julián Acuña dejará sus funciones al terminar diciembre, después de una década en la conducción del negocio minorista. La estructura que lo sucederá divide las responsabilidades entre personas y empresas. Javier Méndez, hasta ahora a cargo de Itaú Digital, asumirá la primera gerencia, mientras Mauricio Araya mantendrá la conducción de la segunda.\n\nLa separación permite observar cómo una institución bancaria integrante del IPSA asigna responsabilidades entre segmentos que requieren modelos de atención y productos diferentes. El banco indicó al medio que busca especializar su gestión comercial y acelerar el desarrollo digital. Eso describe la finalidad declarada de la reorganización, pero no acredita aún ahorros, cambios en dotaciones o una mejora de la rentabilidad. Para evaluar sus efectos serán pertinentes los futuros indicadores de actividad por segmento, eficiencia operacional y calidad de cartera. El relevo anunciado es un cambio organizacional concreto; sus consecuencias financieras tendrán que verificarse por separado.",
+        "anchor": "itau-chile-reorganizacion-banca-minorista",
+        "sources": [
+          {
+            "name": "Diario Financiero — incluye respuesta de Itaú Chile",
+            "url": "https://www.df.cl/mercados/banca-fintech/historico-ejecutivo-de-itau-dejara-la-compania-y-banco-reordena-negocio"
+          },
+          {
+            "name": "Pauta Financiera — composición del IPSA",
+            "url": "https://pautafinanciera.cl/noticias/ipsa-que-es-empresas-2026"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "CMF aplaza dos interfaces del Registro de Deuda Consolidada",
+        "deck": "La exigibilidad de las APIs 2 y 3 pasa a diciembre de 2027; las obligaciones relativas al consentimiento y la operación del registro siguen vigentes.",
+        "development": "La Comisión para el Mercado Financiero informó el 10 de diciembre un cambio en la entrada en vigor de dos interfaces del Registro de Deuda Consolidada (REDEC). La exigencia de implementar las APIs 2 y 3 establecidas en el anexo técnico de la Norma de Carácter General 576 se traslada al 1 de diciembre de 2027. Estas herramientas están destinadas a intercambios de información con el supervisor. Mientras tanto, los requerimientos y respaldos continuarán por el canal institucional CMF Supervisa.\n\nEl aplazamiento es acotado y no suspende el funcionamiento del registro ni las restantes exigencias sobre consentimiento previstas en su reglamento operativo. Las entidades deberán seguir atendiendo las reglas aplicables para obtener, conservar y gestionar esas autorizaciones. La autoridad también fijó excepcionalmente el 15 de enero de 2027 como fecha para comunicar la opción de acogerse al régimen de excepción durante ese año, cuando corresponda. Desde la perspectiva regulatoria, conviene separar la adaptación informática de las responsabilidades legales que siguen vigentes. La CMF revisará el alcance y la interoperabilidad de las interfaces antes de exigirlas.",
+        "anchor": "cmf-redec-aplazamiento-interfaces",
+        "sources": [
+          {
+            "name": "CMF — comunicado normativo del 10 de diciembre",
+            "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115494:CMF-ajusta-calendario-de-las-APIs-de-requerimiento-y-envio-de-consentimientos-del-REDEC"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Banca.me levanta US$14 millones en deuda y capital",
+        "deck": "La fintech chilena obtuvo US$13 millones de financiamiento no bancario y US$1 millón de sus accionistas, para ampliar su operación crediticia.",
+        "development": "La plataforma chilena Banca.me obtuvo trece millones de dólares en deuda y un millón adicional mediante aportes de capital, según sus fundadores en una entrevista publicada por Diario Financiero el 10 de diciembre. La parte crediticia fue financiada por fondos locales cuyos nombres no fueron divulgados. La empresa señaló que destinará diez millones de dólares de la deuda al financiamiento transitorio de créditos hipotecarios y el resto al negocio de préstamos asociados a pagos de consumo.\n\nLa operación permite examinar un mecanismo de intermediación distinto del crédito bancario tradicional. El financiamiento de corto plazo cubre el período entre el otorgamiento de las hipotecas y su transferencia a compradores institucionales, según explicó la compañía. Su capacidad de escalar depende tanto de originar préstamos como de contar con compradores para esas carteras y mantener recursos durante el intervalo. La cifra captada no equivale a colocaciones hipotecarias ya realizadas ni informa las condiciones de rentabilidad ofrecidas a los fondos participantes. Los aspectos que permanecen por verificar incluyen el costo de la deuda, su vencimiento y el comportamiento crediticio de la cartera.",
+        "anchor": "bancame-financiamiento-hipotecario",
+        "sources": [
+          {
+            "name": "Diario Financiero — entrevista a los fundadores",
+            "url": "https://www.df.cl/df-lab/innovacion-y-startups/fintech-banca-me-levanta-deuda-y-capital-para-profundizar-su-entrada-al"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Japón coloca deuda a cinco años con rendimiento de 2,067%",
+        "deck": "La subasta del 10 de diciembre registró ofertas competitivas por 6,46 billones de yenes; el cupón nominal de la nueva emisión es 2,1%.",
+        "development": "El Ministerio de Finanzas de Japón comunicó el resultado de su licitación de bonos soberanos a cinco años realizada el 10 de diciembre. La emisión número 190, con vencimiento en septiembre de 2031, registró un rendimiento promedio de adjudicación de 2,067% y un rendimiento de corte de 2,081%. Las propuestas competitivas ascendieron a 6,4648 billones de yenes y fueron aceptados 1,8963 billones por esa modalidad, además de las asignaciones no competitivas.\n\nEl resultado aporta una referencia efectiva del costo de financiamiento soberano japonés en un plazo intermedio. La relación entre ofertas competitivas y montos aceptados fue de aproximadamente 3,41 veces, cálculo que describe la cobertura de esa modalidad pero no incluye las asignaciones restantes. Para comparar futuras licitaciones será importante mantener constantes las definiciones de demanda, plazos y montos. La tasa de adjudicación tampoco es equivalente a la tasa oficial del Banco de Japón ni a una cotización posterior en el mercado secundario. La próxima reunión monetaria y las nuevas operaciones de deuda ayudarán a distinguir variaciones en la demanda de títulos de cambios más persistentes en el costo del dinero.",
+        "anchor": "japon-subasta-bonos-cinco-anos",
+        "sources": [
+          {
+            "name": "Ministerio de Finanzas de Japón — resultado oficial",
+            "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261210.htm"
+          },
+          {
+            "name": "Economic Times — contexto previo a la subasta",
+            "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japanese-bond-yields-rise-ahead-of-five-year-debt-auction-boj-rate-outlook-in-focus/articleshow/136611257.cms"
+          }
+        ]
+      }
+    ]
+  }
+}

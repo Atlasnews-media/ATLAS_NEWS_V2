@@ -1,0 +1,21 @@
+VOZ 1: La señal de los mercados esta mañana es que la venta de acciones tecnológicas se extendió mucho más allá de unas pocas compañías. Y, al mismo tiempo, los bonos estadounidenses empezaron a atraer compradores.
+VOZ 2: ¿Cómo sabemos que esto no es solamente una corrección de las grandes empresas de inteligencia artificial?
+VOZ 1: Por la amplitud de la caída. El jueves el S&P quinientos perdió un dos coma nueve por ciento, y cerca del noventa y cinco por ciento de sus integrantes retrocedió. También cayeron el Dow y el Nasdaq. La presión alcanzó a empresas con negocios muy distintos.
+VOZ 2: Y esta mañana estamos mirando otros mercados, pero Estados Unidos todavía no ha completado una nueva sesión.
+VOZ 1: Exactamente. Asia prolongó el ajuste y las bolsas europeas negociaban con pérdidas. En Estados Unidos debemos distinguir los futuros de la sesión regular. No podemos presentar esas operaciones previas a la apertura como el cierre del viernes.
+VOZ 2: Volvamos a la inteligencia artificial. ¿Hay evidencias de que todo el negocio esté perdiendo demanda?
+VOZ 1: No sería correcto concluir eso. Broadcom avanzó el jueves después de mejorar sus perspectivas de ingresos por chips para inteligencia artificial. Al mismo tiempo, Nscale comunicó una pausa en un proyecto de centro de datos mientras busca financiamiento.
+VOZ 2: Dos señales diferentes. Una habla de los ingresos esperados de un proveedor y la otra de las dificultades para conseguir recursos para infraestructura.
+VOZ 1: Y esa distinción es importante. Una industria puede tener demanda creciente, pero eso no garantiza que todas sus inversiones sean rentables o que cada empresa consiga financiamiento en condiciones favorables.
+VOZ 2: Hay algo que puede parecer extraño. Si todavía se esperan nuevas subidas de tasas en Estados Unidos, ¿por qué están bajando los rendimientos de los bonos del Tesoro?
+VOZ 1: Porque el rendimiento de un bono no depende únicamente de la próxima decisión de la Reserva Federal. Cuando los inversionistas reducen exposición a acciones y demandan bonos, sus precios pueden subir y sus rendimientos bajar. Eso puede ocurrir incluso si las expectativas sobre las tasas oficiales siguen siendo restrictivas.
+VOZ 2: Entonces una caída del rendimiento no equivale necesariamente a una expectativa de recortes de la Reserva Federal.
+VOZ 1: Exacto. Además, el dato de inflación del jueves muestra que los precios generales bajaron una décima en noviembre, pero seguían siendo un tres coma siete por ciento superiores a los de un año antes. Parte del alivio mensual provino de la energía.
+VOZ 2: ¿Y qué ocurre con el dólar y las materias primas?
+VOZ 1: El dólar había alcanzado el jueves su nivel más alto en veintiún meses frente a una cesta de monedas, pero cedió parte del avance este viernes. El petróleo retrocedía en Asia y el cobre había perdido terreno en la rueda londinense anterior. También vimos presión sobre el oro durante el jueves.
+VOZ 2: Es tentador atribuir todo eso al temor a una desaceleración económica.
+VOZ 1: Puede ser un factor, pero no el único. Las tasas, los cambios de posiciones financieras y el tipo de cambio también influyen sobre los precios. Para identificar un cambio en la demanda física necesitaríamos evidencias adicionales.
+VOZ 2: Para Chile importa particularmente esa diferencia, porque el cobre es sensible a la actividad industrial mundial y las condiciones financieras afectan la inversión.
+VOZ 1: Así es. Una eventual extensión de la tregua comercial entre China y Estados Unidos podría aliviar incertidumbre, pero todavía no es un acuerdo firmado y no elimina los problemas de financiamiento que están preocupando al mercado.
+VOZ 2: ¿Qué señales permitirían saber si el ajuste continúa?
+VOZ 1: La amplitud de la próxima sesión bursátil estadounidense, el comportamiento de los bonos y el dólar, y las novedades concretas sobre financiamiento, pedidos y caja en las empresas de inteligencia artificial. El objetivo es distinguir una venta generalizada de un deterioro persistente de los fundamentos.
