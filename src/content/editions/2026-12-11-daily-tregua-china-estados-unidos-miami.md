@@ -1,11 +1,11 @@
 ---
 title: "Estados Unidos ofrece extender la tregua comercial mientras China busca equilibrar su economía"
 summary: "Trump anticipó una extensión de la tregua arancelaria y Beijing confirmó el viaje de Xi al G20 de Miami. China promete estimular consumo e importaciones en 2027, pero aún no hay un acuerdo bilateral cerrado."
-publishedAt: "2026-12-11T07:53:52-03:00"
+publishedAt: "2026-12-12T09:12:02-03:00"
 cutoffAt: "2026-12-11T07:53:42-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - comercio-global
   - china

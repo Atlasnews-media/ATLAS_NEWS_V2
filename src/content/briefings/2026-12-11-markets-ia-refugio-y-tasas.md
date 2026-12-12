@@ -1,11 +1,11 @@
 ---
 title: "La venta de acciones tecnológicas se propaga y devuelve demanda a los bonos del Tesoro"
 summary: "Tras el descenso generalizado de Wall Street del jueves, Asia y Europa prolongan el ajuste. La caída de los rendimientos del Tesoro convive con expectativas de nuevas alzas de la Fed y dudas sobre el financiamiento de la inteligencia artificial."
-publishedAt: "2026-12-11T07:59:10-03:00"
+publishedAt: "2026-12-12T09:12:02-03:00"
 cutoffAt: "2026-12-11T07:59:10-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-variable
   - inteligencia-artificial

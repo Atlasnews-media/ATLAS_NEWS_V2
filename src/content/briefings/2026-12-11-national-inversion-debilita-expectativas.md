@@ -1,11 +1,11 @@
 ---
 title: "La inversión arrastra las expectativas de Chile hacia una contracción en 2026"
 summary: "La encuesta de diciembre del Banco Central revisa el PIB esperado de 2026 desde crecimiento nulo a una caída de 0,4%. El deterioro de la inversión y la divergencia sobre las tasas de 2027 condicionan la recuperación."
-publishedAt: "2026-12-11T07:57:34-03:00"
+publishedAt: "2026-12-12T09:12:02-03:00"
 cutoffAt: "2026-12-11T07:57:34-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - inversion
