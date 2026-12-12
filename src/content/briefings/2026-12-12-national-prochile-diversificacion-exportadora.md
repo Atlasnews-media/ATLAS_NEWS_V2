@@ -1,11 +1,11 @@
 ---
 title: "ProChile busca ampliar la base exportadora con una agenda de nuevos mercados y servicios para 2027"
 summary: "La institución presentó 22 iniciativas prioritarias y 40 ferias internacionales para el próximo año. El desafío es convertir la promoción comercial en nuevos exportadores, contratos recurrentes y una oferta menos concentrada."
-publishedAt: "2026-12-12T12:15:05-03:00"
+publishedAt: "2026-12-12T12:19:29-03:00"
 cutoffAt: "2026-12-12T12:15:05-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - exportaciones

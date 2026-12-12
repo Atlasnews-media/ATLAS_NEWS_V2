@@ -1,11 +1,11 @@
 ---
 title: "Rusia y Ucrania respaldan pausas festivas, pero la reducción del riesgo económico aún depende de su cumplimiento"
 summary: "La mediación estadounidense logró respaldo para dos ceses temporales de hostilidades y un intercambio de prisioneros. La pausa abre una vía humanitaria, sin resolver todavía los riesgos económicos de una guerra prolongada."
-publishedAt: "2026-12-12T12:13:00-03:00"
+publishedAt: "2026-12-12T12:19:29-03:00"
 cutoffAt: "2026-12-12T12:13:00-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - ucrania
   - rusia

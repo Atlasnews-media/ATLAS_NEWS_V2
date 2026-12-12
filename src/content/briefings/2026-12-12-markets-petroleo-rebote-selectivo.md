@@ -1,11 +1,11 @@
 ---
 title: "El petróleo cae 6% y las acciones tecnológicas rebotan, pero Wall Street cierra una semana de pérdidas"
 summary: "El cierre del viernes mostró alivio en el costo de la energía y recuperación de semiconductores, junto a demanda de bonos. El movimiento no revierte las pérdidas semanales ni las expectativas de nuevas alzas de tasas."
-publishedAt: "2026-12-12T12:16:15-03:00"
+publishedAt: "2026-12-12T12:19:29-03:00"
 cutoffAt: "2026-12-12T12:16:15-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - petroleo
   - renta-variable
