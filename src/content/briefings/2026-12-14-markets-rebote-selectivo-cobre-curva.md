@@ -1,11 +1,11 @@
 ---
 title: "El rebote tecnológico no arrastra al cobre mientras la curva de tasas se aplana"
 summary: "Las acciones asiáticas avanzan y los futuros estadounidenses intentan sostener el rebote del viernes, pero el cobre retrocede y el dólar conserva fortaleza. La deuda de corto plazo refleja el riesgo de nuevos ajustes de la Fed."
-publishedAt: "2026-12-14T10:45:00-03:00"
+publishedAt: "2026-12-14T19:14:51-03:00"
 cutoffAt: "2026-12-14T10:45:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - renta-variable

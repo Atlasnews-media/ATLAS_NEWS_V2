@@ -1,11 +1,11 @@
 ---
 title: "El G20 abre en Miami con acuerdos bilaterales como prueba para el comercio global"
 summary: "La cumbre del 14 y 15 de diciembre comienza con una firma comercial prevista con Vietnam, avances aún pendientes con India y una reunión entre Estados Unidos y China antes del vencimiento de su tregua arancelaria."
-publishedAt: "2026-12-14T07:47:31-03:00"
+publishedAt: "2026-12-14T19:14:51-03:00"
 cutoffAt: "2026-12-14T07:47:18-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - g20
   - comercio-global

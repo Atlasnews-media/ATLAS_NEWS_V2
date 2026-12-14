@@ -1,11 +1,11 @@
 ---
 title: "La inversión de 2027 tiene una primera prueba en los permisos y el financiamiento"
 summary: "El catastro de proyectos anticipa 44 inicios de obras en el primer trimestre de 2027. La recuperación dependerá de autorizaciones y cierres financieros; Obras Públicas busca ampliar el acceso al ahorro previsional."
-publishedAt: "2026-12-14T10:45:00-03:00"
+publishedAt: "2026-12-14T19:14:51-03:00"
 cutoffAt: "2026-12-14T07:47:18-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - inversion
