@@ -26,7 +26,7 @@ sources:
   - name: "Associated Press — respuesta de Sudáfrica a su exclusión"
     url: "https://apnews.com/article/1e85ef3f087556f665283860eb938e9e"
   - name: "Ministerio de Relaciones Exteriores de Corea del Sur — preparación de la declaración"
-    url: "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2020153&insttCode=A260104&type=N"
+    url: "https://www.korea.net/Government/%42riefing-Room/Press-Releases/view?articleId=2020153&insttCode=A260104&type=N"
 featured: false
 demo: false
 highlights:
