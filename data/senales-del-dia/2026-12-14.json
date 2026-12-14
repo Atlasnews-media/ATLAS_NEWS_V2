@@ -1,0 +1,115 @@
+{
+  "status": "READY",
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-14",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Microsoft anticipa un parche por ataques activos a servidores",
+        "deck": "La compañía publicó una corrección extraordinaria para IIS el 10 de diciembre y pidió priorizar los sistemas expuestos a internet.",
+        "development": "Microsoft distribuyó el 10 de diciembre una actualización de seguridad extraordinaria para versiones compatibles de Windows y Windows Server. La corrección aborda una vulnerabilidad crítica de Internet Information Services (IIS), plataforma utilizada para alojar sitios y aplicaciones empresariales. La compañía confirmó que ya se estaba aprovechando la falla y que la actualización es distinta del parche de .NET Framework publicado dos días antes.\n\nLa novedad es la necesidad de intervenir fuera del calendario ordinario de mantenimiento. Una organización que haya instalado las actualizaciones del martes no puede asumir por ese solo hecho que sus servidores estén protegidos frente a la vulnerabilidad posterior. Microsoft recomienda comenzar por los equipos accesibles desde internet y por aquellos que sostienen servicios sensibles o esenciales para el negocio.\n\nDesde la perspectiva empresarial, el episodio pone a prueba la capacidad de inventariar infraestructura, aplicar correcciones de emergencia y verificar la continuidad de los servicios. El costo no se limita a la adquisición de herramientas de seguridad: incluye disponibilidad de personal, pruebas de compatibilidad y coordinación con proveedores. La existencia de explotación activa no demuestra que todos los servidores vulnerables hayan sufrido intrusiones; esa evaluación requiere evidencia específica de cada entorno.",
+        "anchor": "microsoft-parche-iis-diciembre",
+        "sources": [
+          {
+            "name": "Microsoft Security Response Center — guía de actualización del 10 de diciembre",
+            "url": "https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"
+          },
+          {
+            "name": "Reuters — actualización de emergencia",
+            "url": "https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Japón aprueba una rebaja temporal del impuesto a los alimentos",
+        "deck": "El Parlamento redujo del 8% al 1% el gravamen aplicable a alimentos y bebidas no alcohólicas durante dos años desde abril de 2027.",
+        "development": "El Parlamento japonés aprobó el 14 de diciembre una reducción temporal del impuesto al consumo aplicable a alimentos y bebidas no alcohólicas. La medida comenzará en abril de 2027 y mantendrá una tasa del 1%, frente al 8% actual, durante dos años. La cámara alta aprobó la iniciativa por 126 votos contra 117 después de que una comisión especial la rechazara el viernes.\n\nLa aprobación transforma una propuesta de alivio al costo de vida en una medida legislativa concreta. Su efecto sobre el gasto familiar dependerá del traslado de la menor carga tributaria a los precios finales y de la composición de las compras. No implica por sí sola una reducción equivalente de todos los precios de la economía, pues su alcance es sectorial y su duración está limitada.\n\nReuters informó que el costo fiscal anual se estima en torno a cuatro billones de yenes. El gobierno ha señalado que precisará el financiamiento al preparar el presupuesto del próximo ejercicio. Para evaluar la sostenibilidad del programa será necesario distinguir ingresos extraordinarios, ahorros permanentes y necesidades efectivas de emisión. La aprobación del impuesto reducido no equivale a una confirmación de que todas esas fuentes de financiamiento estén aseguradas.",
+        "anchor": "japon-rebaja-impuesto-alimentos",
+        "sources": [
+          {
+            "name": "Reuters — aprobación parlamentaria y costo fiscal",
+            "url": "https://www.reuters.com/markets/us/japan-upper-house-passes-bill-temporary-sales-tax-cut-food-items-2026-12-14/"
+          },
+          {
+            "name": "The Japan Times — votación y vigencia",
+            "url": "https://www.japantimes.co.jp/news/2026/12/14/japan/politics/tax-cut-bill-passed-in-upper-house/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "LATAM fija una meta anual de caja de US$2.000 millones",
+        "deck": "En su Investor Day del 14 de diciembre, el grupo presentó objetivos de rentabilidad, generación de caja y disciplina financiera de mediano plazo.",
+        "development": "LATAM Airlines Group presentó el 14 de diciembre sus objetivos de mediano plazo en el marco de su Investor Day en Nueva York. La compañía espera generar anualmente al menos US$2.000 millones de flujo de caja libre ajustado no apalancado, mantener el apalancamiento neto bajo dos veces y operar con una liquidez equivalente a entre 21% y 25%, según el comunicado entregado al mercado estadounidense.\n\nLa presentación permite observar cómo el grupo pretende convertir su expansión comercial en creación de valor. Para el cierre de 2026 anticipa aproximadamente US$17.600 millones de ingresos, US$4.050 millones de EBITDA ajustado y US$1.500 millones de utilidad neta. Estas cifras corresponden a estimaciones corporativas, no a resultados anuales auditados. La estrategia combina ampliación de capacidad, productos de mayor valor y control del costo unitario excluido el combustible.\n\nPara los accionistas y acreedores, el objetivo de caja es una referencia que debe contrastarse con los desembolsos de renovación de flota, las necesidades de capital de trabajo y la evolución de la demanda. Un margen operativo favorable no garantiza automáticamente la generación de efectivo. La información de los próximos ejercicios permitirá evaluar si el crecimiento puede financiarse sin deteriorar la política de endeudamiento anunciada.",
+        "anchor": "latam-investor-day-caja",
+        "sources": [
+          {
+            "name": "LATAM Airlines Group — comunicado presentado ante la SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/1047716/000104771626000117/pressrelease-investorday20.htm"
+          },
+          {
+            "name": "Diario Financiero — proyecciones presentadas en Investor Day",
+            "url": "https://www.df.cl/empresas/industria/latam-llega-a-su-investor-day-en-nueva-york-proyectando-utilidades-por"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "CMF denuncia a 14 oferentes de crédito digital",
+        "deck": "El regulador informó el 11 de diciembre antecedentes de posibles prácticas ilícitas en doce aplicaciones y dos oferentes de préstamos.",
+        "development": "La Comisión para el Mercado Financiero informó el 11 de diciembre que presentó denuncias ante el Ministerio Público por antecedentes relacionados con catorce oferentes de crédito a través de canales digitales. La investigación del organismo identificó doce aplicaciones no supervisadas con indicios de cobros usurarios y procedimientos de cobranza extorsivos. También alertó sobre dos oferentes que solicitaban anticipos de dinero sin entregar posteriormente los préstamos.\n\nEl episodio distingue dos riesgos diferentes para los consumidores financieros. En el primero puede existir un desembolso efectivo seguido de condiciones abusivas o amenazas; en el segundo, la exigencia de pagos previos puede producir una pérdida sin que llegue a concretarse el financiamiento. La presencia de una aplicación en una plataforma de distribución no constituye una certificación de legitimidad ni de supervisión financiera.\n\nLa actuación de la CMF aporta evidencia concreta sobre las dificultades de protección del consumidor cuando la oferta de financiamiento se desplaza hacia canales de contratación remota. La denuncia es una actuación del supervisor y no una sentencia judicial contra los responsables. El seguimiento debe centrarse en las investigaciones correspondientes y en la disponibilidad de mecanismos de verificación de oferentes, especialmente para usuarios que buscan crédito fuera de las entidades reguladas.",
+        "anchor": "cmf-denuncia-creditos-digitales",
+        "sources": [
+          {
+            "name": "CMF — comunicado oficial del 11 de diciembre",
+            "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115534%3ACMF-alerta-y-denuncia-por-presuntos-delitos-de-estafa-usura-y-extorsion-a-14-entidades-que-ofrecen-creditos-en-internet-y-aplicaciones"
+          },
+          {
+            "name": "CMF — registro público de alertas ciudadanas",
+            "url": "https://www.cmfchile.cl/cmf/principal/Atencion-Ciudadana/Alertas-ciudadanas/"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "SQM y los bancos impulsan al IPSA en la apertura",
+        "deck": "El índice chileno avanzaba cerca de 0,7% durante la mañana del lunes, con contribuciones destacadas de SQM-B y los principales bancos.",
+        "development": "La bolsa chilena inició la sesión del 14 de diciembre con un avance apoyado por emisores de minería y servicios financieros. Diario Financiero registró durante la mañana un incremento aproximado de 0,7% del IPSA, hasta 10.777,38 puntos, con ganancias de 1,5% en SQM-B, 1,2% en Banco de Chile y 1,1% en Santander. Investing.com también informó un movimiento positivo del índice local en una observación intradía cercana.\n\nLa composición de las ganancias resulta relevante porque el índice agregado no necesariamente representa el comportamiento de todas las acciones que lo integran. El avance simultáneo de grandes emisores puede explicar una parte considerable del retorno diario, incluso si otras compañías muestran escasa variación. En particular, el movimiento de una empresa minera y el de los bancos no responden necesariamente al mismo conjunto de factores fundamentales.\n\nLa lectura de esta apertura requiere distinguir el retorno del índice, la amplitud sectorial y el volumen negociado. Los datos disponibles no corresponden al cierre de la jornada y tampoco prueban entradas netas de capital extranjero. Una evaluación más completa necesita observar si las alzas se mantienen durante la sesión y si se extienden a otros emisores, antes de atribuirles un cambio persistente en la demanda por acciones chilenas.",
+        "anchor": "ipsa-apertura-sqm-bancos",
+        "sources": [
+          {
+            "name": "Diario Financiero — apertura bursátil chilena",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-vfumw"
+          },
+          {
+            "name": "Investing.com — mercados latinoamericanos del 14 de diciembre",
+            "url": "https://mx.investing.com/news/stock-market-news/mxn-ars-cop-clp-que-mueve-los-mercados-de-america-latina-hoy-14-de-diciembre-3882617"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "La Fed de Nueva York reanuda compras para sostener reservas",
+        "deck": "La mesa de operaciones prevé adquirir US$10.000 millones en títulos cortos adicionales a las reinversiones entre diciembre y enero.",
+        "development": "La Reserva Federal de Nueva York anunció el 11 de diciembre que retomará compras destinadas a administrar el volumen de reservas bancarias. Su programa para el período comprendido entre el 14 de diciembre y el 14 de enero contempla aproximadamente US$10.000 millones en adquisiciones adicionales y US$12.400 millones en reinversiones de vencimientos. Las operaciones se concentran en instrumentos del Tesoro de corto plazo.\n\nLos dos componentes cumplen funciones distintas. Reinvertir vencimientos ayuda a conservar el tamaño de una cartera existente, mientras que las adquisiciones adicionales incrementan las tenencias y aportan reservas al sistema. La autoridad explica que los montos de estas compras pueden variar según la evolución de la liquidez bancaria y del mercado monetario, sin una trayectoria mensual predeterminada.\n\nEl anuncio tiene relevancia para intermediarios que dependen del funcionamiento del mercado de financiamiento a corto plazo. Una gestión adecuada de reservas busca reducir el riesgo de tensiones operativas en ese segmento. Sin embargo, no corresponde interpretar automáticamente las compras como una decisión de estímulo macroeconómico o como una modificación de la tasa oficial. Las referencias útiles serán el resultado de las operaciones, los saldos de reservas y el comportamiento de los mercados de financiamiento durante las próximas semanas.",
+        "anchor": "fed-nueva-york-compras-reservas",
+        "sources": [
+          {
+            "name": "Federal Reserve Bank of New York — calendario y montos de operaciones",
+            "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+          },
+          {
+            "name": "Reuters — reanudación de compras para administrar reservas",
+            "url": "https://www.reuters.com/business/ny-fed-restart-reserve-management-purchases-2026-12-11/"
+          }
+        ]
+      }
+    ]
+  }
+}
