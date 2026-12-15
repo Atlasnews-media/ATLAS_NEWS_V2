@@ -1,0 +1,23 @@
+VOZ 1: La señal de los mercados esta mañana es que la corrección tecnológica del lunes no terminó en Wall Street. Se extendió a Asia y coincidió con nuevas bajas del cobre y demanda por dólares y bonos del Tesoro estadounidense.
+VOZ 2: ¿Es una señal de que el negocio de la inteligencia artificial está dejando de crecer?
+VOZ 1: No necesariamente. Los resultados de Oracle, publicados después del cierre del lunes, muestran justamente por qué hay que separar crecimiento de ventas y recuperación de caja. Sus ingresos trimestrales aumentaron treinta y ocho por ciento respecto del año anterior. Los de infraestructura de nube crecieron ciento cuarenta y seis por ciento.
+VOZ 2: Son cifras fuertes. ¿Dónde está entonces la preocupación?
+VOZ 1: El flujo de caja libre del trimestre fue negativo en veinticuatro mil cuatrocientos millones de dólares. La empresa adelantó inversiones para entregar capacidad de centros de datos. Eso ayuda a generar ingresos, pero exige desembolsar mucho efectivo antes de recuperarlo.
+VOZ 2: ¿Puedes explicar qué significa flujo de caja libre?
+VOZ 1: Es una medida del efectivo que queda después de financiar la operación y las inversiones de capital. Una compañía puede vender mucho más y aun así tener menos caja disponible si está construyendo instalaciones y comprando equipos a gran velocidad.
+VOZ 2: ¿Y Oracle ha dicho cómo espera financiar ese proceso?
+VOZ 1: Informó que completó una captación de veinte mil millones de dólares combinando acciones y deuda. También mantiene su previsión de volver a generar flujo libre positivo en la segunda mitad del ejercicio fiscal dos mil veintiocho. Esa última cifra es una expectativa, no un resultado.
+VOZ 2: Entonces el mercado está evaluando tanto la demanda por tecnología como el tiempo necesario para recuperar las inversiones.
+VOZ 1: Exacto. Y la diferencia entre la reacción de Oracle después del cierre y las pérdidas de otras acciones tecnológicas en Asia demuestra que no todas las empresas enfrentan el mismo escenario. Los futuros estadounidenses llegaron a subir durante la sesión asiática, pero aún no tenemos una apertura efectiva de Wall Street.
+VOZ 2: ¿Qué nos dicen los bonos y el dólar en este contexto?
+VOZ 1: El lunes se redujo la diferencia entre los rendimientos de los bonos estadounidenses a dos y diez años a cerca de diez puntos base. Es una señal de que los rendimientos de ambos plazos quedaron bastante próximos. Hoy los bonos y el dólar volvieron a recibir demanda.
+VOZ 2: ¿Eso significa que los inversionistas esperan necesariamente una baja de tasas?
+VOZ 1: No. También puede reflejar la necesidad de proteger capital ante caídas bursátiles. Los riesgos de inflación siguen presentes y todavía falta conocer el dato de precios al productor de Estados Unidos. No hay que confundir una reacción defensiva con una decisión de política monetaria.
+VOZ 2: Y para quienes seguimos la economía chilena, ¿qué pasó con el cobre?
+VOZ 1: El metal tocó mínimos de aproximadamente un año en la negociación del martes. Coinciden dos elementos: las dudas sobre el ritmo de inversión tecnológica y la debilidad de la inversión china. La manufactura avanzada sigue creciendo con fuerza en China, pero ese dinamismo no se extiende a toda su economía.
+VOZ 2: ¿Y si la construcción mejora o las inversiones en tecnología mantienen su ritmo?
+VOZ 1: Serían elementos capaces de cambiar la lectura. Por eso conviene observar la demanda física, no solamente las ventas de contratos financieros. El petróleo también merece atención: está cerca de mínimos de cuatro meses por expectativas de exceso de oferta, una dinámica que no es idéntica a la del cobre.
+VOZ 2: Entonces no estamos viendo un único movimiento que explique todos los activos.
+VOZ 1: Así es. Hay que distinguir los precios de las materias primas, la financiación empresarial y la protección frente a riesgo bursátil. Hoy interesa saber si la recuperación de los futuros llega a la negociación efectiva en Estados Unidos y cómo responde la curva de bonos a los próximos datos.
+VOZ 2: La clave será comprobar si el crecimiento de la tecnología se traduce en caja y si las expectativas de demanda de los metales se sostienen con evidencia real.
+VOZ 1: Exactamente. Esos resultados son los que permitirán decidir si esta corrección refleja una revisión transitoria de expectativas o un cambio más persistente en la valoración del riesgo.
