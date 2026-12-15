@@ -100,13 +100,13 @@
       "id": "china-eu-industrial-trade",
       "topic": "Comercio industrial entre China y la Unión Europea",
       "thesis": "La debilidad de la demanda interna china y el auge mundial de la IA están ampliando su superávit exportador, lo que convierte los controles tecnológicos y la diversificación europea en una respuesta estructural a la concentración industrial, no sólo en episodios arancelarios.",
-      "status": "changed",
-      "last_evidence": "El 8 de diciembre el superávit chino alcanzó US$1,16 billones en once meses; las exportaciones de noviembre crecieron 30,2%, los semiconductores subieron 112,1% en valor pero sólo 3,1% en volumen y las ventas domésticas de automóviles cayeron 23,1%, mientras la UE preparaba un instrumento de diversificación y Estados Unidos evaluaba nuevas barreras.",
-      "effect": "Amplía el hilo desde los controles al cómputo hacia el desequilibrio industrial: la IA sostiene exportaciones chinas y eleva precios tecnológicos, pero la debilidad del consumo interno empuja capacidad al exterior y acelera defensas comerciales en Estados Unidos y Europa.",
+      "status": "confirmed",
+      "last_evidence": "El 15 de diciembre, la oficina estadística china informó que en noviembre la industria creció 4,6% interanual, la manufactura de alta tecnología 18,3% y las ventas minoristas de bienes de consumo 0,5%; la inversión fija cayó 8,9% y la inmobiliaria 22,1% en once meses. El G20 mostró resistencia a barreras comerciales y Estados Unidos e India anunciaron la conclusión sustantiva de su negociación interina, aún pendiente de firma y entrada en vigor.",
+      "effect": "Confirma la divergencia entre capacidad industrial y absorción doméstica: la inversión se deteriora incluso fuera del sector inmobiliario y el crecimiento tecnológico no se traduce todavía en una recuperación general de consumo. La exposición a restricciones comerciales y a un eventual enfriamiento de la demanda tecnológica sigue siendo material.",
       "base_scenario": "Estados Unidos y China extienden o renegocian la tregua para evitar una ruptura abrupta, pero mantienen restricciones tecnológicas; la UE financia diversificación y acelera defensas, mientras China sigue dependiendo del exterior hasta que consumo y propiedad absorban una mayor parte de su producción.",
       "invalidate_if": "Una recuperación sostenida del consumo chino que reduzca el superávit, junto con acceso tecnológico estable y diversificación europea sin nuevas barreras, debilitaría la tesis; más aranceles, controles, represalias con minerales críticos o desvío de exportaciones la reforzarían.",
       "watch": "Cumbre Xi-Trump, vencimiento de la tregua el 10 de enero, exportaciones e importaciones chinas, consumo y ventas de vehículos, controles de chips y equipos, respuesta sobre tierras raras, adopción de DiversifyEU y nuevas investigaciones comerciales.",
-      "last_publication": "/ediciones/2026-12-08-daily-china-superavit-ia-comercio/"
+      "last_publication": "/ediciones/2026-12-15-daily-china-demanda-inversion-comercio/"
     },
     {
       "id": "developing-country-crisis-finance",
