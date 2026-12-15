@@ -1,0 +1,119 @@
+{
+  "status": "READY",
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-15",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Europa financia un desafío de IA para reparar fallas de software",
+        "deck": "La Comisión Europea lanzó el 11 de diciembre una competencia con un presupuesto previsto de €15 millones para soluciones de remediación de vulnerabilidades.",
+        "development": "La Comisión Europea anunció el 11 de diciembre una competencia para acelerar el desarrollo de herramientas de inteligencia artificial destinadas a corregir vulnerabilidades informáticas. El programa Digital Europe contempla 15 millones de euros para respaldar la iniciativa, que convoca a empresas y organizaciones de investigación. La evaluación buscará soluciones con posibilidades de convertirse en herramientas operativas y de llegar al mercado, no solamente demostraciones de laboratorio.\n\nLa organización estará a cargo de un consorcio europeo que incluye a Mistral AI, el instituto austríaco AIT y la universidad sueca KTH. La Comisión, con apoyo de organismos europeos de ciberseguridad e investigación, plantea ejercicios técnicos que reproduzcan dificultades reales. Detectar una falla y aplicar una reparación segura son tareas diferentes: una modificación automática puede corregir un problema y, al mismo tiempo, introducir incompatibilidades o nuevas vulnerabilidades.\n\nEl anuncio no equivale a una certificación de las herramientas ni demuestra que ya puedan sustituir la revisión humana. El desafío comercial será acreditar que las correcciones funcionan en entornos complejos, con controles de calidad, capacidad de reversión y seguimiento de resultados. La iniciativa ofrece un mecanismo de experimentación antes de una eventual adopción industrial.",
+        "anchor": "ue-desafio-ia-remediacion",
+        "sources": [
+          {
+            "name": "Comisión Europea — anuncio del desafío",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
+          },
+          {
+            "name": "PPC Land — condiciones y presupuesto de la iniciativa",
+            "url": "https://ppc.land/eu-bets-eur15m-that-ai-can-fix-software-flaws-as-fast-as-it-finds-them/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "África occidental fija fecha para facilitar los cruces fronterizos",
+        "deck": "La CEDEAO reafirmó en Abuya que la identificación biométrica regional deberá aceptarse como documento de viaje desde el 1 de enero de 2027.",
+        "development": "Los mandatarios de la Comunidad Económica de Estados de África Occidental (CEDEAO) reafirmaron el 13 de diciembre, en su cumbre de Abuya, el compromiso de aceptar la tarjeta nacional de identidad biométrica del bloque como documento válido de viaje a partir del 1 de enero de 2027. La medida comprende pasos fronterizos terrestres, marítimos y aéreos entre sus miembros. El comunicado final, divulgado el lunes, encarga a las autoridades migratorias, organismos de aviación y aerolíneas adoptar las acciones necesarias para su aplicación.\n\nLa decisión da una fecha concreta a un instrumento regional acordado anteriormente. Su alcance inmediato es documental: facilita la acreditación de identidad y ciudadanía comunitaria, pero no elimina automáticamente otros requisitos legales de entrada o controles sanitarios. La misma cumbre pidió estudiar una eventual armonización de los requisitos relativos a la vacunación contra la fiebre amarilla; esa revisión todavía no constituye una modificación vigente.\n\nPara el comercio regional y los trabajadores que se desplazan entre países, una aceptación uniforme de documentos podría reducir trámites y costos de desplazamiento. La prueba será la disponibilidad efectiva de las tarjetas, la coordinación entre autoridades y su reconocimiento por los operadores de transporte en cada frontera.",
+        "anchor": "cedeao-identidad-biometrica-fronteras",
+        "sources": [
+          {
+            "name": "CEDEAO — comunicado final de Abuya, párrafos 20-22",
+            "url": "https://www.ecowas.int/wp-content/uploads/2026/12/EN_Final-Communique_-ABUJA_VS.01.14.12.26%4000H50.pdf"
+          },
+          {
+            "name": "MyJoyOnline — aplicación regional de la tarjeta",
+            "url": "https://www.myjoyonline.com/ecowas-biometric-id-card-to-become-valid-travel-document-across-west-africa-from-january-2027/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Bci Group anuncia una OPA de canje para accionistas del banco",
+        "deck": "La oferta anunciada el lunes se extenderá del 16 de diciembre al 14 de enero de 2027, con una acción del holding por cada título de Banco Bci.",
+        "development": "Bci Group informó el 14 de diciembre que lanzará una oferta pública de adquisición de acciones de Banco Bci, como parte de su reorganización societaria. La operación está programada entre el 16 de diciembre de 2026 y el 14 de enero de 2027. La contraprestación será exclusivamente en títulos de la nueva matriz: cada acción del banco que se entregue en la oferta dará derecho a una acción de Bci Group.\n\nSegún las condiciones divulgadas, la operación requiere aceptaciones válidas por al menos 91.955.791 acciones, aproximadamente 42,06% del capital del banco. Si se alcanza ese mínimo, la participación acumulada del holding llegaría al menos al 85%. La iniciativa busca avanzar hacia una estructura que reúna las actividades bancarias del grupo en Chile, Perú y Estados Unidos, con una separación societaria posterior de los bancos.\n\nPara los accionistas, el punto relevante es que se modifica el vehículo a través del cual mantienen exposición al grupo financiero. El canje no representa un pago en efectivo ni garantiza una valorización determinada. La ejecución sigue condicionada al resultado de la oferta y a las etapas pendientes de la reorganización.",
+        "anchor": "bci-group-opa-canje",
+        "sources": [
+          {
+            "name": "Bci Group — hecho esencial del directorio",
+            "url": "https://www.bcigroup.cl/informacion-corporativa/hechos-esenciales/hecho-esencial-14-de-diciembre-2026-acuerdo-directorio-lanzamiento-opa"
+          },
+          {
+            "name": "Chócale — condiciones de la OPA",
+            "url": "https://chocale.cl/2026/12/bci-group-lanzara-opa-para-que-accionistas-del-banco-canjeen-sus-acciones-por-las-del-nuevo-holding/"
+          },
+          {
+            "name": "Diario Financiero — anuncio de canje",
+            "url": "https://www.df.cl/bci-group-lanzara-opa-para-que-accionistas-del-banco-canjeen-sus-acciones"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "MK4 avanza en el Senado con ajustes a la protección de minoritarios",
+        "deck": "La Comisión de Hacienda despachó la reforma al mercado de capitales el 14 de diciembre; el Ejecutivo comprometió nuevas indicaciones sobre quórums.",
+        "development": "La Comisión de Hacienda del Senado abordó el lunes 14 de diciembre la votación particular de la reforma al mercado de capitales y al financiamiento de la vivienda, identificada con el boletín 18.643-05. Según Diario Financiero, la comisión despachó el proyecto después de que el Ejecutivo se comprometiera a introducir ajustes destinados a resguardar a los accionistas minoritarios frente a la flexibilización de quórums societarios.\n\nLa fórmula anunciada contempla diferenciar sociedades nuevas y existentes. Para las primeras se propone un quórum de cuatro séptimos en determinadas decisiones; para las segundas, mantener los dos tercios salvo que ese mismo porcentaje apruebe reducir la exigencia. También se planteó proteger las reglas estatutarias que establezcan una mayoría superior a la legal, exigiendo esa mayoría para modificarlas. Las indicaciones comprometidas todavía deben formalizarse y someterse a la tramitación correspondiente.\n\nEl debate incide en el equilibrio entre agilidad corporativa y protección de accionistas sin control. Una modificación de los porcentajes exigidos puede cambiar la capacidad de aprobar decisiones relevantes, sin que ello determine automáticamente su conveniencia para cada sociedad. Será necesario revisar el texto definitivo, sus disposiciones transitorias y el resultado de la discusión legislativa.",
+        "anchor": "mk4-quorums-minoritarios",
+        "sources": [
+          {
+            "name": "Senado — sesión de Hacienda del 14 de diciembre",
+            "url": "https://tv.senado.cl/tvsenado/comisiones/permanentes/hacienda/comision-de-hacienda/2026-12-14/160002.html"
+          },
+          {
+            "name": "Diario Financiero — despacho y compromisos del Ejecutivo",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/mk4-comision-de-hacienda-del-senado-despacha-reforma-bajo-compromiso-del"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "La subasta de cierre lleva al IPSA sobre los 10.900 puntos",
+        "deck": "El MSCI IPSA terminó el lunes en 10.910,83 puntos, con un avance de 1,96% concentrado en el tramo final de la rueda.",
+        "development": "El índice MSCI IPSA cerró el 14 de diciembre en 10.910,83 puntos, con una variación diaria positiva de 1,96%. La cifra, recogida en los datos históricos de mercado, incorpora un movimiento que no estaba presente en la lectura de apertura de la jornada. Según BioBioChile, el índice se encontraba prácticamente sin variación antes de la subasta de cierre, instancia en que se concentró el salto final de precios.\n\nLa subasta reúne órdenes de compra y venta para establecer los precios finales de negociación. En determinadas sesiones puede concentrar operaciones de carteras que necesitan ajustar sus posiciones a un precio de referencia. La prensa financiera relacionó el episodio con la proximidad de un rebalanceo de índices FTSE, pero esa explicación sigue siendo una hipótesis de mercado: el movimiento observado no identifica por sí mismo a los compradores ni acredita el origen de los capitales.\n\nLa diferencia entre el rendimiento durante la rueda y el resultado final obliga a separar el dato de cierre de una mejora generalizada de las expectativas económicas. La persistencia de las nuevas valorizaciones en las sesiones siguientes y la distribución de las operaciones entre emisores serán elementos relevantes para interpretar el episodio.",
+        "anchor": "ipsa-subasta-cierre-diciembre-14",
+        "sources": [
+          {
+            "name": "Investing.com — serie histórica MSCI IPSA Gross",
+            "url": "https://www.investing.com/indices/ipsa-historical-data"
+          },
+          {
+            "name": "BioBioChile — movimiento de la subasta",
+            "url": "https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/14/bolsa-de-santiago-logro-su-nivel-mas-alto-desde-octubre-y-supero-los-10-900-puntos.shtml"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Hong Kong consulta la integración de su mercado para pymes",
+        "deck": "HKEX propuso el 11 de diciembre incorporar GEM al mercado principal y crear un mecanismo restringido para ciertos valores suspendidos.",
+        "development": "La Bolsa de Hong Kong publicó el 11 de diciembre una consulta para integrar su segmento GEM al mercado principal. La propuesta contempla mantener una vía especializada de acceso para pequeñas y medianas empresas mediante un nuevo capítulo de las reglas de cotización, en lugar de conservar un reglamento separado. Los emisores actuales conservarían sus códigos bursátiles y pasarían a identificarse con una marca especial.\n\nEl documento plantea además un mecanismo de negociación restringida para ciertos valores suspendidos. Bajo las condiciones propuestas, los inversionistas profesionales podrían comprar y vender esos títulos, mientras los demás participantes solamente podrían vender posiciones existentes. La bolsa también solicita opiniones sobre la posibilidad de desarrollar un mercado extrabursátil para determinadas compañías que hayan perdido su cotización después de una suspensión.\n\nLa reforma busca facilitar el acceso al capital sin tratar a todos los emisores como si tuvieran el mismo perfil de riesgo. Para los inversionistas internacionales, importan tanto la disponibilidad de instrumentos como las condiciones de información y salida de posiciones. Se trata de propuestas abiertas a comentarios hasta el 12 de febrero de 2027; no son cambios vigentes ni aseguran mayor liquidez para las empresas involucradas.",
+        "anchor": "hkex-consulta-gem-mercado-principal",
+        "sources": [
+          {
+            "name": "HKEX — comunicado oficial de consulta",
+            "url": "https://www.hkex.com.hk/News/Regulatory-Announcements/2026/261211news?sc_lang=en"
+          },
+          {
+            "name": "South China Morning Post — integración propuesta",
+            "url": "https://www.scmp.com/business/banking-finance/article/3377746/hkex-launches-consultation-merging-gem-main-board"
+          }
+        ]
+      }
+    ]
+  }
+}
