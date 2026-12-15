@@ -1,11 +1,11 @@
 ---
 title: "El reajuste público abre un conflicto por el empleo mientras persisten las barreras a la inversión"
 summary: "La Cámara despachó el reajuste salarial con dos propuestas de apoyo a cesantes objetadas por Hacienda. El nuevo estudio de costos eléctricos y la discusión monetaria exponen los límites de una recuperación sustentada sólo en el consumo."
-publishedAt: "2026-12-15T06:23:13-03:00"
+publishedAt: "2026-12-15T09:34:59-03:00"
 cutoffAt: "2026-12-15T06:23:13-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - empleo

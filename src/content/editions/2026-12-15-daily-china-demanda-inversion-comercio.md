@@ -1,11 +1,11 @@
 ---
 title: "China cierra el año con una demanda interna frágil mientras el comercio mundial se fragmenta"
 summary: "La actividad china de noviembre confirma una brecha entre manufactura tecnológica, consumo e inversión. El avance comercial entre Estados Unidos e India y las discrepancias del G20 muestran por qué depender de las exportaciones entraña nuevos riesgos."
-publishedAt: "2026-12-15T06:08:38-03:00"
+publishedAt: "2026-12-15T09:34:59-03:00"
 cutoffAt: "2026-12-15T06:08:20-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - china
   - comercio-internacional

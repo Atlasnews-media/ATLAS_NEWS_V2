@@ -1,11 +1,11 @@
 ---
 title: "La corrección tecnológica alcanza al cobre mientras los bonos y el dólar recuperan demanda"
 summary: "La venta de acciones tecnológicas se extendió de Wall Street a Asia. Oracle muestra que el crecimiento de la nube convive con fuertes necesidades de capital; el cobre, el dólar y la curva estadounidense reflejan una revisión más amplia del riesgo."
-publishedAt: "2026-12-15T06:24:58-03:00"
+publishedAt: "2026-12-15T09:34:59-03:00"
 cutoffAt: "2026-12-15T06:24:58-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-variable
   - inteligencia-artificial
