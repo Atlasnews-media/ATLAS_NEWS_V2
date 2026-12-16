@@ -1,11 +1,11 @@
 ---
 title: "Europa pierde impulso mientras la industria asiática resiste el ajuste global"
 summary: "Los PMI preliminares de diciembre muestran una eurozona más débil y una industria japonesa que acelera. La inflación británica, las tensiones comerciales y las restricciones tecnológicas complican la transición hacia 2027."
-publishedAt: "2026-12-16T08:33:03-03:00"
+publishedAt: "2026-12-16T16:23:53-03:00"
 cutoffAt: "2026-12-16T08:32:51-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - economia-global
   - eurozona

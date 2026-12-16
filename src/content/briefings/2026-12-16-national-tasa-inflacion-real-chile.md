@@ -1,11 +1,11 @@
 ---
 title: "Chile eleva la tasa ante una inflación más persistente y una demanda debilitada"
 summary: "El alza de 25 puntos base cambia la trayectoria nominal prevista, mientras el Banco Central distingue el repunte de los precios volátiles de la inflación subyacente y advierte sobre la debilidad del gasto."
-publishedAt: "2026-12-16T09:02:00-03:00"
+publishedAt: "2026-12-16T16:23:53-03:00"
 cutoffAt: "2026-12-16T09:02:00-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - politica-monetaria

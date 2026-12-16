@@ -1,11 +1,11 @@
 ---
 title: "El dólar y los bonos ganan terreno mientras la recuperación bursátil pierde amplitud"
 summary: "La caída de Wall Street del martes contrasta con el rebote parcial asiático y los futuros estadounidenses positivos. El cobre y el petróleo reflejan dudas sobre la demanda, mientras las tasas y el dólar tensionan la financiación tecnológica."
-publishedAt: "2026-12-16T09:02:00-03:00"
+publishedAt: "2026-12-16T16:23:53-03:00"
 cutoffAt: "2026-12-16T09:02:00-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-variable
   - renta-fija
