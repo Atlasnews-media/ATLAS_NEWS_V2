@@ -27,14 +27,14 @@
     {
       "id": "ai-monetization-selectivity",
       "topic": "Inteligencia artificial y selectividad bursátil",
-      "thesis": "La inversión en inteligencia artificial ya sostiene producción, comercio y crecimiento global, pero su concentración en pocas empresas y relaciones financieras circulares aumenta la selectividad y el riesgo de contagio antes de que la productividad final quede plenamente demostrada.",
-      "status": "confirmed",
-      "last_evidence": "El 4 de diciembre la OCDE atribuyó parte de la mejora del crecimiento mundial a la inversión y el comercio asociados a IA. También advirtió que el ciclo está concentrado en pocas empresas, con financiamientos circulares y diferenciales de crédito más amplios frente a otros emisores de alta calidad.",
-      "effect": "Confirma la transmisión macroeconómica del ciclo de IA más allá de exportaciones asiáticas, pero refuerza su fragilidad financiera. Una corrección bursátil combinada con energía cara y mayores primas de riesgo podría restar 0,7 puntos al crecimiento mundial de 2027.",
+      "thesis": "La inversión en inteligencia artificial sostiene producción y comercio, especialmente en Asia, pero su concentración empresarial, financiamiento circular y exposición a restricciones comerciales y regulatorias aumentan la fragilidad del crecimiento antes de que la productividad final quede plenamente demostrada.",
+      "status": "changed",
+      "last_evidence": "El 16 de diciembre las encuestas preliminares mostraron una desaceleración de la eurozona a 51,3 y una aceleración manufacturera japonesa a 54,8; el análisis internacional identifica la inversión en IA como soporte de la actividad asiática. El 15 de diciembre Reuters informó, citando fuentes, que Nvidia comunicó a clientes chinos la suspensión de envíos de varios chips permitidos por las reglas estadounidenses.",
+      "effect": "La divergencia confirma que el impulso industrial es desigual y agrega un canal de riesgo regulatorio a la concentración financiera de la IA: aun sin una nueva prohibición general, decisiones empresariales de suministro pueden afectar la ejecución de proyectos tecnológicos.",
       "base_scenario": "La inversión en IA continúa sosteniendo crecimiento, exportaciones y capacidad industrial durante 2027, con acceso selectivo a capital; la productividad se amplía gradualmente, mientras proyectos dependientes de deuda o contratos circulares enfrentan mayor escrutinio.",
       "invalidate_if": "Una caída sostenida de inversión, pedidos e ingresos o una ruptura del financiamiento circular debilitarían el soporte al crecimiento; productividad verificable, ampliación sectorial y caja suficiente confirmarían un ciclo más durable.",
-      "watch": "Gasto de capital en centros de datos, pedidos de chips y servidores, energía, productividad, ingresos y caja, crédito privado, CDS y spreads, relaciones circulares entre proveedores y clientes, regulación y comercio asiático.",
-      "last_publication": "/ediciones/2026-12-05-daily-crecimiento-global-amortiguadores/"
+      "watch": "Gasto de capital en centros de datos, pedidos de chips y servidores, energía, productividad, ingresos y caja, crédito privado, CDS y spreads, relaciones circulares entre proveedores y clientes, regulación y comercio asiático. Confirmación y duración de suspensiones de envíos autorizados.",
+      "last_publication": "/ediciones/2026-12-16-daily-europa-asia-actividad-diverge/"
     },
     {
       "id": "chile-inflation-activity-rates",

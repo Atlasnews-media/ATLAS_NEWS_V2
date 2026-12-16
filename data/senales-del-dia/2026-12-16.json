@@ -1,0 +1,119 @@
+{
+  "status": "READY",
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-16",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "La UE extiende la homologación de conducción asistida de Tesla",
+        "deck": "La autoridad neerlandesa confirmó el 15 de diciembre la autorización comunitaria del sistema TAD, que exige supervisión permanente del conductor.",
+        "development": "El 15 de diciembre, la autoridad neerlandesa de homologación de vehículos, RDW, informó que la autorización europea para Tesla Assisted Driving (TAD) adquirió alcance comunitario tras la decisión de la Comisión Europea. Hasta entonces, la aprobación concedida en abril tenía validez provisional en Países Bajos y había sido aceptada por otros diez Estados miembros. La evaluación técnica se extendió durante más de dieciocho meses e incluyó pruebas en vías públicas y circuitos cerrados. No se trata de una autorización para circular sin responsabilidad humana: el conductor debe permanecer atento y preparado para intervenir.\n\nLa decisión reduce una barrera regulatoria para distribuir una misma función de asistencia en distintos mercados europeos. Sin embargo, la publicación del acto, la actualización administrativa de la homologación y el despliegue del software todavía forman parte de la implementación. Según RDW, la disponibilidad se limita a vehículos compatibles con la cuarta generación de hardware o posteriores. Para el sector automotor, la relevancia está en la posibilidad de comercializar prestaciones mediante actualizaciones digitales bajo un marco común, sujeto a vigilancia posterior, notificación de incidentes y obligaciones de seguridad. La autorización no acredita por sí sola una mejora comercial ni elimina la necesidad de medir el comportamiento del sistema en condiciones reales.",
+        "anchor": "ue-homologacion-tesla-tad",
+        "sources": [
+          {
+            "name": "RDW — alcance y condiciones de la homologación",
+            "url": "https://www.rdw.nl/en/news/2026/rdw-explanation-of-european-type-approval-for-tesla-assisted-driving"
+          },
+          {
+            "name": "Associated Press — aprobación y calendario comercial",
+            "url": "https://apnews.com/article/02a3e4627355828bf50df93b79e9b5ed"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Rusia y Ucrania completan dos jornadas de intercambio de prisioneros",
+        "deck": "Reuters informó el 16 de diciembre que ambos países habían intercambiado aproximadamente 2.000 personas en total durante dos días de operaciones.",
+        "development": "Rusia y Ucrania concretaron el 15 y el 16 de diciembre dos etapas de un intercambio de personas privadas de libertad, con mediación estadounidense. La presidencia ucraniana confirmó el martes el regreso de 500 personas en la primera etapa y anticipó una segunda operación. Reuters informó el miércoles que, según las cifras de las partes, el total intercambiado durante ambas jornadas alcanzó unas 2.000 personas, sumando las entregas de los dos países. El intercambio se desarrolló en Bielorrusia y contó con presencia de representantes estadounidenses durante la segunda jornada.\n\nLa novedad respecto del compromiso anunciado la semana anterior es su ejecución parcial verificable. La cifra efectivamente comunicada sigue por debajo de las aproximadamente 3.400 personas mencionadas inicialmente por Washington. Existen conversaciones sobre otras liberaciones antes del fin de año, pero estas no deben contabilizarse como realizadas. El resultado es relevante en términos humanitarios y demuestra que es posible implementar acuerdos delimitados incluso sin resolver las controversias centrales del conflicto. No permite concluir que hayan comenzado las pausas festivas anunciadas anteriormente ni que exista un acuerdo de paz. La evidencia siguiente será el cumplimiento de nuevas entregas y de los compromisos de suspensión temporal de hostilidades.",
+        "anchor": "ucrania-rusia-intercambio-diciembre",
+        "sources": [
+          {
+            "name": "Presidencia de Ucrania — confirmación de la primera etapa",
+            "url": "https://www.president.gov.ua/en/news/zavtra-ochikuyemo-na-drugij-etap-obminu-zvernennya-prezident-107837"
+          },
+          {
+            "name": "Reuters — balance de las dos jornadas",
+            "url": "https://www.reuters.com/world/europe/us-envoys-arrive-belarus-second-day-major-prisoner-swap-2026-12-16/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "IAM inicia pago de dividendo por $22.546 millones",
+        "deck": "El dividendo provisorio de Inversiones Aguas Metropolitanas es exigible desde el 16 de diciembre, por $22,5460 por acción.",
+        "development": "Inversiones Aguas Metropolitanas (IAM), accionista mayoritario de Aguas Andinas, tiene previsto iniciar este miércoles el pago de su dividendo provisorio número 46, con cargo al ejercicio 2026. El desembolso total asciende a $22.546 millones, según el aviso de DCV Registros, y corresponde a $22,5460 por título. La distribución fue acordada el 25 de noviembre; el hecho de esta jornada es la fecha de exigibilidad, no una nueva decisión del directorio. El registro de accionistas que determina el derecho al pago cerró el 10 de diciembre.\n\nLa operación incorpora una particularidad tributaria: los titulares que instruyeron oportunamente acogerse al Impuesto Único Sustitutivo de los Impuestos Finales autorizan la aplicación de un 10% del dividendo al pago de ese tributo. El plazo para entregar instrucciones terminó el 11 de diciembre. Para los demás accionistas opera el tratamiento tributario general correspondiente. El mecanismo no cambia el dividendo bruto acordado, pero sí puede modificar la caja recibida y su tratamiento tributario posterior. La política de reparto de IAM está vinculada tanto a sus utilidades distribuibles como a los recursos que recibe desde su filial. Por ello, este pago no constituye una garantía de futuras distribuciones ni permite extrapolar por sí mismo los resultados de la sanitaria.",
+        "anchor": "iam-dividendo-provisorio-diciembre",
+        "sources": [
+          {
+            "name": "IAM — política e historial de dividendos",
+            "url": "https://www.iam.cl/es/accionistas/dividendos"
+          },
+          {
+            "name": "DCV Registros — monto, exigibilidad y procedimiento tributario",
+            "url": "https://www.dcv.cl/boletin/pago-de-dividendo-aguas-metropolitanas-s-a-con-opcion-de-acogerse-al-iusif/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Comisión de Trabajo despacha cambios a la jornada laboral",
+        "deck": "El proyecto amplía el período de cálculo de la jornada a 16 semanas y hasta 52 para turismo; aún debe pasar por la Comisión de Economía.",
+        "development": "La Comisión de Trabajo de la Cámara aprobó en particular el 15 de diciembre la iniciativa que modifica los mecanismos de distribución de la jornada laboral y establece un régimen especial para turismo y actividades relacionadas. El proyecto, identificado como boletín 18478-13, propone ampliar de cuatro a dieciséis semanas el intervalo utilizado para calcular el promedio de horas de trabajo. En turismo, la ventana podría alcanzar cincuenta y dos semanas. Durante la discusión se incorporaron disposiciones destinadas a actividades agroindustriales estacionales. El texto debe continuar su revisión en la Comisión de Economía, por lo que no corresponde tratar estas modificaciones como legislación vigente.\n\nEl efecto potencial del proyecto reside en distribuir las horas de trabajo de forma diferente a lo largo de un período, no necesariamente en cambiar el promedio legal aplicable. Para empresas con demanda estacional, ello podría alterar la organización de turnos, las necesidades de contratación temporal y los costos de planificación. Para los trabajadores, importa cómo se regulen los límites de jornada, descansos y condiciones de aplicación. El Gobierno ha presentado la iniciativa como una medida de adaptabilidad; su incidencia efectiva sobre empleo y calidad de vida dependerá del texto que finalmente apruebe el Congreso y de su implementación. El próximo hito es la revisión reglamentaria en Economía.",
+        "anchor": "chile-jornada-adaptabilidad-comision",
+        "sources": [
+          {
+            "name": "Cámara de Diputadas y Diputados — tramitación del boletín 18478-13",
+            "url": "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmBOLETIN=18478-13&prmID=19161"
+          },
+          {
+            "name": "La Tercera — despacho en particular del 15 de diciembre",
+            "url": "https://www.latercera.com/pulso/noticia/comision-de-trabajo-de-la-camara-aprueba-en-particular-proyecto-que-flexibiliza-la-distribucion-de-la-jornada-laboral-de-40-horas/"
+          },
+          {
+            "name": "24 Horas — alcance y avance del proyecto",
+            "url": "https://www.24horas.cl/actualidad/politica/de-4-a-52-semanas-avanzan-cambios-al-proyecto-para-flexibilizar-ley-40-horas"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "La deuda en títulos de emisores chilenos llega a 117,6% del PIB",
+        "deck": "El Banco Central informó que el stock alcanzó $422.235 miles de millones al tercer trimestre; aumentaron las tenencias de extranjeros y fondos.",
+        "development": "Las estadísticas del mercado de valores publicadas por el Banco Central el 15 de diciembre sitúan el saldo de instrumentos de deuda emitidos por residentes en $422.235 miles de millones al término del tercer trimestre de 2026, equivalente al 117,6% del producto interno bruto. El segmento emitido dentro del país representó el 67,1% del saldo y aumentó en $3.123 miles de millones frente al trimestre precedente, principalmente por títulos gubernamentales y depósitos a plazo. Las obligaciones emitidas en el exterior ascendieron a $138.992 miles de millones; su aumento incorpora tanto emisiones de bonos de Gobierno como el efecto de la valorización cambiaria.\n\nEl cambio en la composición de tenedores es igualmente significativo: aumentaron las posiciones de inversores extranjeros y de fondos mutuos y de inversión, mientras disminuyeron las de bancos y fondos de pensiones, en especial en pagarés descontables del Banco Central. La información permite distinguir una modificación en la estructura de financiamiento de un movimiento diario de precios. Los saldos se expresan en valor nominal más intereses devengados, de modo que su variación no equivale íntegramente a nuevas colocaciones ni a compras netas. La próxima publicación permitirá observar si persiste el cambio en la composición de acreedores y si el mercado doméstico amplía su capacidad para absorber emisiones.",
+        "anchor": "chile-deuda-titulos-tercer-trimestre",
+        "sources": [
+          {
+            "name": "Banco Central de Chile — estadísticas del mercado de valores, tercer trimestre de 2026",
+            "url": "https://www.bcentral.cl/areas/estadisticas/estadisticas-del-mercado-de-valores-de-renta-fija-e-intermediacion-financiera"
+          },
+          {
+            "name": "Banco Central de Chile — calendario de publicaciones",
+            "url": "https://www.bcentral.cl/noticias-y-publicaciones/prensa/calendario-eventos-economicos"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "El FMI habilita US$900 millones y pide a Argentina volver al mercado",
+        "deck": "La tercera revisión del programa de financiamiento permite un nuevo desembolso y mantiene como prioridad recuperar el acceso a bonos internacionales.",
+        "development": "El directorio ejecutivo del Fondo Monetario Internacional aprobó el 15 de diciembre la tercera revisión del programa de facilidades extendidas de Argentina, habilitando un desembolso inmediato cercano a US$900 millones. Con esa decisión, los recursos desembolsados bajo el acuerdo de cuatro años aprobado en abril de 2025 alcanzan aproximadamente US$16.700 millones. El organismo concedió una dispensa por el incumplimiento del objetivo de balance fiscal primario de fines de junio y señaló que la meta de reservas internacionales netas para ese período había sido superada. El resultado combina un avance financiero verificable con una excepción en la evaluación de cumplimiento.\n\nPara los mercados de deuda soberana, la cuestión central es si la financiación oficial permite reconstruir condiciones de acceso duradero a emisiones privadas. El Fondo instó a recuperar ese acceso cuando las circunstancias lo permitan y a gestionar las obligaciones denominadas en pesos. La aprobación de una revisión no garantiza que el soberano consiga colocar bonos a tasas sostenibles ni que el riesgo de refinanciamiento haya desaparecido. Conviene distinguir los desembolsos del programa, que responden a sus propias condiciones, de la disposición de inversores privados a financiar vencimientos futuros. La evolución de reservas, las metas fiscales y las condiciones de nuevas emisiones serán las referencias para evaluar esa transición.",
+        "anchor": "argentina-fmi-tercera-revision",
+        "sources": [
+          {
+            "name": "Comunicado del FMI — reproducido íntegramente por Mirage News",
+            "url": "https://www.miragenews.com/imf-completes-third-review-of-argentina-1795229/"
+          },
+          {
+            "name": "Reuters — desembolso y retorno al mercado de deuda",
+            "url": "https://www.reuters.com/world/americas/imf-clears-900-million-argentina-2026-12-16/"
+          }
+        ]
+      }
+    ]
+  }
+}
