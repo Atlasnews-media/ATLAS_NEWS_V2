@@ -1,11 +1,11 @@
 ---
 title: "El rebote tecnológico convive con tasas exigentes y un repunte de las materias primas"
 summary: "Los semiconductores lideran la recuperación de Wall Street durante la sesión del jueves, mientras los bonos europeos reajustan expectativas monetarias. La dispersión entre activos obliga a distinguir el alivio táctico de una mejora estructural."
-publishedAt: "2026-12-17T13:38:40-03:00"
+publishedAt: "2026-12-17T14:13:07-03:00"
 cutoffAt: "2026-12-17T13:38:40-03:00"
 section: markets
 editionSlot: morning
-status: draft
+status: published
 tags:
   - renta-variable
   - semiconductores

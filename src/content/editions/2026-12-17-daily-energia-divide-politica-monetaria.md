@@ -1,11 +1,11 @@
 ---
 title: "El shock energético divide a los bancos centrales y prolonga el riesgo inflacionario"
 summary: "El BCE anuncia su tercera subida de tasas del año, mientras Reino Unido y Noruega mantienen las suyas. Nuevos incidentes marítimos en Medio Oriente amenazan la oferta energética y China confirma que negociará una extensión de la tregua comercial."
-publishedAt: "2026-12-17T13:22:59-03:00"
+publishedAt: "2026-12-17T14:13:07-03:00"
 cutoffAt: "2026-12-17T13:22:49-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - politica-monetaria
   - inflacion-global

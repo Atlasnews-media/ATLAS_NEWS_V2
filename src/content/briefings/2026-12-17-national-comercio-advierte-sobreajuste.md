@@ -1,11 +1,11 @@
 ---
 title: "El comercio advierte que el endurecimiento monetario puede profundizar la debilidad de la demanda"
 summary: "La Cámara de Comercio de Santiago cuestionó el balance de costos del alza de tasas tras el IPoM. El debate se concentra en capital de trabajo, consumo y recuperación de la inversión, en una economía con capacidad ociosa."
-publishedAt: "2026-12-17T13:37:10-03:00"
+publishedAt: "2026-12-17T14:13:07-03:00"
 cutoffAt: "2026-12-17T13:37:10-03:00"
 section: national
 editionSlot: morning
-status: draft
+status: published
 tags:
   - chile
   - comercio
