@@ -1,0 +1,131 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "status": "READY",
+  "date": "2026-12-17",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Justicia de EE.UU. confirma intrusión en su sistema de alertas",
+        "deck": "El departamento informó el 16 de diciembre que retiró de operación un sistema antiguo afectado por la campaña de ataques contra servidores.",
+        "development": "El Departamento de Justicia de Estados Unidos confirmó el miércoles 16 de diciembre que un incidente informático afectó un sistema de alertas que se encontraba en proceso de retiro. En una respuesta remitida a Reuters, un portavoz indicó que la plataforma fue desconectada y que la investigación continuaba, sin interrupciones importantes de servicios reportadas hasta ese momento. Forbes había informado previamente sobre la intrusión. Investigadores de seguridad relacionaron el episodio con una campaña más amplia contra organismos públicos y señalaron una posible exposición de información de contacto y comunicaciones; el alcance definitivo de los datos comprometidos no ha sido establecido públicamente.\n\nEl hecho agrega una consecuencia institucional concreta a la vulnerabilidad de servidores que Microsoft corrigió el 10 de diciembre. El problema ya no consiste únicamente en distribuir una actualización: también exige determinar si hubo acceso previo a los sistemas y si existen dependencias operativas que deban revisarse. La desconexión de una plataforma antigua no acredita por sí sola que otras aplicaciones estén comprometidas. El seguimiento debe centrarse en los resultados de la investigación oficial, la notificación a las personas eventualmente afectadas y la continuidad de los mecanismos de emergencia.",
+        "anchor": "eeuu-justicia-intrusion-alertas",
+        "sources": [
+          {
+            "name": "Reuters — confirmación del Departamento de Justicia",
+            "url": "https://www.reuters.com/world/us-justice-department-targeted-ai-powered-cyberattacks-forbes-reports-2026-12-16/"
+          },
+          {
+            "name": "Forbes — investigación original",
+            "url": "https://tollbit.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La ONU sigue sin acordar el relevo de António Guterres",
+        "deck": "La undécima consulta informal del Consejo de Seguridad, celebrada el 16 de diciembre, no produjo un consenso para la sucesión.",
+        "development": "El Consejo de Seguridad de Naciones Unidas volvió a quedar sin acuerdo sobre la designación de la próxima persona que encabezará la organización. Reuters informó que la consulta informal del miércoles 16 de diciembre, la undécima del proceso, no resolvió las diferencias entre las potencias con derecho a veto. El mandato de António Guterres termina el 31 de diciembre. Los resultados de la consulta no son públicos y las posiciones nacionales individuales no pueden establecerse a partir de la votación secreta.\n\nEl procedimiento institucional distingue la recomendación del Consejo de Seguridad de la designación que corresponde a la Asamblea General. La falta de un nombre consensuado limita la capacidad de completar ambas etapas antes de que concluya el mandato vigente. La incertidumbre no significa que la ONU haya dejado de funcionar ni que sus agencias suspendan sus actividades. Lo que permanece abierto es la conducción de la Secretaría y la fórmula que permitiría garantizar continuidad administrativa si el desacuerdo se prolonga. La próxima referencia verificable será una recomendación formal del Consejo o una comunicación institucional sobre la transición.",
+        "anchor": "onu-sucesion-secretaria-diciembre",
+        "sources": [
+          {
+            "name": "Naciones Unidas — procedimiento de selección",
+            "url": "https://www.un.org/es/sg-selection-and-appointment"
+          },
+          {
+            "name": "Reuters — resultado de la consulta informal",
+            "url": "https://www.reuters.com/world/uk/un-security-council-meets-last-ditch-effort-break-deadlock-over-un-chief-2026-12-16/"
+          },
+          {
+            "name": "The Conversation — implicancias institucionales",
+            "url": "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Mallplaza abre participación temprana para Aires de Concón",
+        "deck": "La empresa anunció el 16 de diciembre dos jornadas vecinales previas al estudio ambiental de un proyecto estimado en US$200 millones.",
+        "development": "Mallplaza anunció el miércoles 16 de diciembre el inicio de una etapa voluntaria de diálogo ciudadano para Aires de Concón. Las primeras reuniones con vecinos están previstas para el 18 y el 19 de diciembre. El desarrollo, todavía en evaluación de anteproyecto, contempla espacios comerciales, servicios y áreas abiertas. La empresa estima una inversión cercana a US$200 millones y una demanda máxima aproximada de mil puestos de trabajo durante la construcción. Estas cifras corresponden a estimaciones de la compañía, no a inversión ejecutada ni a empleos ya contratados.\n\nEl nuevo hito establece fechas concretas para una instancia que la empresa había anunciado al presentar el proyecto al municipio en noviembre. La participación se realiza antes de presentar el estudio de impacto ambiental y no reemplaza la evaluación formal que corresponda. Desde la perspectiva corporativa, el avance permite observar la transición entre diseño y preparación de permisos, una fase distinta de la decisión definitiva de construir. Los próximos antecedentes relevantes serán el ingreso del estudio, las observaciones de las autoridades y comunidades, y cualquier actualización del calendario o presupuesto de ejecución.",
+        "anchor": "mallplaza-concon-participacion-temprana",
+        "sources": [
+          {
+            "name": "Mallplaza — anuncio del 16 de diciembre",
+            "url": "https://corporativo.mallplaza.com/noticia/mallplaza-inicia-proceso-de-participacion-ciudadana-temprana-para-su-proyecto-aires-de-concon/"
+          },
+          {
+            "name": "Diario Financiero — antecedentes del proyecto",
+            "url": "https://www.df.cl/regiones/valparaiso/mallplaza-revela-plan-residencial-de-412-departamentos-en-concon-junto-a"
+          },
+          {
+            "name": "G5 Noticias — convocatoria",
+            "url": "https://g5noticias.cl/2026/12/16/mallplaza-inicia-proceso-de-participacion-ciudadana-temprana-para-su-proyecto-aires-de-concon/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Tomás Rau confirma su salida del Ministerio del Trabajo",
+        "deck": "El 17 de diciembre informó que el Presidente aceptó su renuncia; señaló diferencias en prioridades económicas y presupuestarias.",
+        "development": "Tomás Rau confirmó este jueves 17 de diciembre, en una declaración desde La Moneda, que el Presidente José Antonio Kast había aceptado su renuncia al Ministerio del Trabajo y Previsión Social. El economista señaló que había presentado su dimisión semanas antes y atribuyó parte de las dificultades de su gestión a diferencias respecto de decisiones económicas y prioridades de gasto. Es la explicación entregada por la autoridad saliente, no una demostración independiente de los efectos de esas decisiones sobre el empleo. La prensa nacional informó que un cambio de gabinete está previsto para el viernes.\n\nLa salida ocurre mientras la cartera debe seguir desarrollando iniciativas laborales y previsionales. El 15 de diciembre, el propio ministerio había destacado instrumentos de apoyo a la contratación y la implementación de Sala Cuna Universal. La continuidad administrativa y la eventual modificación de prioridades son cuestiones distintas: una renuncia ministerial no altera por sí misma las leyes aprobadas ni suspende automáticamente programas en ejecución. Para evaluar las consecuencias de esta transición será necesario observar las decisiones formales sobre el reemplazo, el presupuesto disponible y las instrucciones que emita la nueva conducción de la cartera.",
+        "anchor": "chile-trabajo-renuncia-rau",
+        "sources": [
+          {
+            "name": "El País Chile — declaración de renuncia",
+            "url": "https://elpais.com/chile/2026-12-17/la-crisis-de-desempleo-en-chile-precipita-la-salida-de-tomas-rau-ministro-del-trabajo-del-gobierno-de-kast.html"
+          },
+          {
+            "name": "SoyChile — declaraciones y cambio de gabinete",
+            "url": "https://www.soychile.cl/santiago/politica/2026/12/17/976492/trabajo-rau-cambio-gabinete.html"
+          },
+          {
+            "name": "Ministerio del Trabajo — agenda de empleo del 15 de diciembre",
+            "url": "https://www.mintrab.gob.cl/ministro-rau-en-encuentro-talento-con-futuro-la-sala-cuna-es-una-politica-social-pero-sobre-todo-una-politica-de-empleo/"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Molymet coloca UF 5 millones en bonos ligados a sostenibilidad",
+        "deck": "La emisión local a diez años, informada el 15 de diciembre, registró una tasa promedio de colocación de 3,95% anual.",
+        "development": "Molibdenos y Metales comunicó a la Comisión para el Mercado Financiero el 15 de diciembre que había colocado en Chile bonos de su serie F por UF 5 millones, con vencimiento en diciembre de 2036. La tasa de cupón es de 3,65% anual y la tasa efectiva promedio de colocación alcanzó 3,95%. La emisión incorpora un ajuste adicional de diez puntos base si no se acredita el cumplimiento de los objetivos de sostenibilidad definidos en sus condiciones. Diario Financiero informó que esta operación marca el retorno del emisor al mercado local de bonos después de dieciocho años.\n\nLa compañía indicó que destinará los recursos al refinanciamiento de obligaciones de corto plazo, en lugar de aumentar su endeudamiento financiero neto mediante esta transacción. El caso permite distinguir el cupón contractual del rendimiento efectivo exigido al momento de adquirir los instrumentos. También ilustra cómo una cláusula de sostenibilidad puede alterar el costo futuro de una obligación sin modificar necesariamente su monto inicial. Para interpretar el resultado en el conjunto del mercado corporativo será necesario compararlo con emisiones de duración, clasificación y condiciones equivalentes; una sola colocación no establece una tendencia general de costos de financiamiento.",
+        "anchor": "molymet-bonos-uf-sostenibilidad",
+        "sources": [
+          {
+            "name": "Molymet ante la CMF — hecho esencial de colocación",
+            "url": "https://www.cmfchile.cl/sitio/aplic/serdoc/ver_sgd.php?s567=94d27943c4a8c4ca5249e57978ce3808VFdwQmVVNXFSWGxOUkdNelRtcEpORTFCUFQwPQ%3D%3D&secuencia=-1&t=1797522661"
+          },
+          {
+            "name": "Diario Financiero — colocación en el mercado local",
+            "url": "https://www.df.cl/mercados/renta-fija/en-medio-de-la-opa-molymet-vuelve-al-mercado-de-bonos-y-coloca-mas-de-us"
+          },
+          {
+            "name": "Diario Estrategia — condiciones de la serie F",
+            "url": "https://www.diarioestrategia.cl/texto-diario/mostrar/6134364/molymet-efectua-colocacion-bonos-mercado-local"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Indonesia sube su tasa a 6,25% para sostener la rupia",
+        "deck": "El banco central anunció el 16 de diciembre un aumento de 25 puntos base y medidas para fortalecer el mercado cambiario.",
+        "development": "Bank Indonesia elevó el 16 de diciembre su tasa de referencia en un cuarto de punto porcentual, hasta 6,25%. La autoridad vinculó la decisión con la estabilidad de la rupia y la necesidad de preservar su objetivo de inflación para 2027. Según su comunicado, la moneda cotizaba el día anterior en 18.415 rupias por dólar, un nivel inferior en términos de fortaleza cambiaria al registrado al terminar noviembre. Reuters informó que el incremento sorprendió al mercado. La inflación anual de noviembre, de acuerdo con el banco central, se situó en 3,01%.\n\nEl caso ofrece una referencia específica para los mercados emergentes: una tasa más alta puede modificar el rendimiento relativo de los instrumentos denominados en moneda local, pero no asegura por sí sola una apreciación cambiaria. La autoridad combina el ajuste con operaciones de mercado monetario y mecanismos de cobertura para facilitar los flujos financieros. El efecto sobre las carteras internacionales depende de la trayectoria de la moneda, del costo de cobertura y de los riesgos de crédito y liquidez. Los indicadores relevantes para evaluar la medida serán el comportamiento efectivo de la rupia, los movimientos de capital de cartera y las comunicaciones posteriores del banco central.",
+        "anchor": "indonesia-rupia-tasa-diciembre",
+        "sources": [
+          {
+            "name": "Bank Indonesia — comunicado monetario del 16 de diciembre",
+            "url": "https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx"
+          },
+          {
+            "name": "Reuters — reacción y contexto cambiario",
+            "url": "https://www.reuters.com/world/asia-pacific/indonesia-central-bank-hikes-rates-again-support-rupiah-2026-12-16/"
+          }
+        ]
+      }
+    ]
+  }
+}
