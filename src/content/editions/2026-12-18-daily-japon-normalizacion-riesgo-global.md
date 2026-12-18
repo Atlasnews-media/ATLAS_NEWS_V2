@@ -25,7 +25,7 @@ sources:
   - name: "Reuters — nueva interrupción en el puente de Crimea"
     url: "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/"
   - name: "Casa Blanca — declaración conjunta de Estados Unidos y Colombia"
-    url: "https://www.whitehouse.gov/\u0062riefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
+    url: "https://www.whitehouse.gov/%62riefings-statements/2026/12/joint-statement-on-framework-for-united-states-colombia-agreement-on-reciprocal-trade/"
   - name: "Reuters — alcance comercial del acuerdo en negociación"
     url: "https://www.investing.com/news/commodities-news/us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports-5091303"
 featured: false
