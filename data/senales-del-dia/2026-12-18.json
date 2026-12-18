@@ -1,0 +1,135 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-18",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Ardian responde a un incidente grave de ciberseguridad",
+        "deck": "La gestora francesa confirmó el 17 de diciembre una afectación de sistemas internos y suspendió el acceso a Trustview.",
+        "development": "Ardian confirmó el jueves que estaba gestionando un incidente informático que afectaba parte de su infraestructura interna. La firma francesa, dedicada a inversiones en activos privados, informó que su plataforma Trustview permanecería fuera de servicio mientras atendía el problema. En su sitio corporativo también alertó sobre posibles comunicaciones fraudulentas que intenten aprovechar la situación mediante la suplantación de su identidad.\n\nLa magnitud de la información comprometida permanece sin determinar públicamente. Reuters y AFP recogieron afirmaciones de terceros sobre una posible sustracción de documentos, pero esas declaraciones no acreditan por sí mismas qué registros fueron obtenidos ni cuáles podrían haber quedado expuestos. La confirmación corporativa se limita al incidente y a las medidas de respuesta.\n\nPara los participantes de los mercados privados, el episodio pone de relieve una dependencia operativa que va más allá de las cotizaciones: la disponibilidad de plataformas para intercambiar informes, antecedentes contractuales y comunicaciones con administradores. La recuperación del servicio, la determinación del alcance del incidente y las comunicaciones verificadas a los inversionistas serán los hitos relevantes para evaluar sus efectos.",
+        "anchor": "ardian-incidente-ciberseguridad",
+        "sources": [
+          {
+            "name": "Ardian — alerta corporativa",
+            "url": "https://www.ardian.com/"
+          },
+          {
+            "name": "Reuters — confirmación del incidente",
+            "url": "https://www.reuters.com/technology/french-investment-manager-ardian-hit-by-major-cybersecurity-incident-2026-12-17/"
+          },
+          {
+            "name": "AFP vía MoneyVox — comunicado de la gestora",
+            "url": "https://www.moneyvox.fr/placement/actualites/111771/investissement-non-cote-ardian-confirme-etre-victime-un-incident-majeur-de-cybersecurite"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Senado filipino destituye a la vicepresidenta Sara Duterte",
+        "deck": "El tribunal político resolvió el 17 de diciembre removerla de su cargo; este viernes Duterte dijo que acatará la decisión.",
+        "development": "El Senado de Filipinas, constituido como tribunal de juicio político, resolvió el jueves destituir a la vicepresidenta Sara Duterte por patrimonio no justificado. La decisión fue respaldada por quince de los veinte senadores habilitados para intervenir, según Associated Press y Reuters, e incluye la inhabilitación para ocupar cargos públicos. Duterte ha negado las imputaciones.\n\nEste viernes, en sus primeras declaraciones tras la resolución, Duterte señaló que acatará el fallo y pidió a sus partidarios no movilizarse contra él. La exvicepresidenta mantuvo sus objeciones al proceso y no confirmó si lo impugnará judicialmente. El presidente Ferdinand Marcos Jr. anunció que propondrá una persona para ocupar la vacante.\n\nLa relevancia institucional inmediata está en la ejecución de la resolución y el procedimiento para cubrir la vicepresidencia. El juicio político y las causas penales separadas siguen cauces jurídicos diferentes; el resultado de uno no determina automáticamente el de los demás. Para observar la continuidad del funcionamiento estatal conviene distinguir los actos oficiales que formalicen la sucesión de las declaraciones de las partes y de cualquier eventual recurso judicial.",
+        "anchor": "filipinas-destitucion-vicepresidenta",
+        "sources": [
+          {
+            "name": "Senado de Filipinas — declaración de senador sobre el fallo",
+            "url": "https://senate.gov.ph/media/news-release/bam-aquino-votes-guilty-convicts-vp-sara-duterte-for-failure-to-disclose-all-assets-in-saln"
+          },
+          {
+            "name": "Associated Press — resolución del Senado",
+            "url": "https://apnews.com/article/3e24aae8219f869dcdb1104a45ee12f8"
+          },
+          {
+            "name": "Reuters — declaraciones del 18 de diciembre",
+            "url": "https://www.reuters.com/world/asia-pacific/ousted-philippine-vp-duterte-says-she-accepts-her-conviction-did-not-lobby-votes-2026-12-18/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "DCV confirma el inicio operativo del canje de acciones de Bci",
+        "deck": "El depositario informó la apertura de la OPA el 16 de diciembre y detalló la documentación que deben utilizar las corredoras.",
+        "development": "La reorganización societaria de Bci pasó de la etapa de anuncio a la recepción de aceptaciones. DCV Registros confirmó que la oferta pública de adquisición de acciones comenzó el 16 de diciembre y difundió instrucciones específicas para los intermediarios que tramitarán las decisiones de sus clientes. La ventana de participación se extiende hasta el 14 de enero de 2027, salvo que se prorrogue.\n\nEl boletín distingue dos documentos operativos: uno para la instrucción individual del titular y otro que permite a la corredora canalizar las aceptaciones de manera agrupada. También exige individualizar los títulos por su folio cuando el movimiento de custodia es parcial, debido a la relevancia tributaria de esa identificación. Bci Group mantiene disponible el aviso de inicio para los accionistas.\n\nEl procedimiento no significa que el cambio de propiedad esté consumado. La entrega de las acciones de la nueva matriz, en proporción de uno a uno y sin efectivo, queda condicionada al resultado favorable de la oferta. La información nueva permite seguir la implementación concreta del proceso, especialmente la recepción de instrucciones, la documentación de custodia y el aviso que determine su desenlace.",
+        "anchor": "bci-opa-inicio-operativo-dcv",
+        "sources": [
+          {
+            "name": "DCV Registros — inicio e instrucciones de custodia",
+            "url": "https://www.dcv.cl/boletin/inicio-de-la-opa-de-banco-de-credito-e-inversiones-instrucciones-para-corredoras-de-bolsa/"
+          },
+          {
+            "name": "Bci Group — aviso de inicio de la oferta",
+            "url": "https://www.bcigroup.cl/informacion-corporativa/informacion-accionistas/aviso-de-inicio-oferta-publica-de-adquisicion-de-acciones-opa"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Senado examina cambios al proyecto de regulación de IA",
+        "deck": "La Comisión de Desafíos del Futuro celebró el 17 de diciembre un seminario informativo sobre la indicación sustitutiva del Ejecutivo.",
+        "development": "La discusión legislativa chilena sobre los sistemas de inteligencia artificial incorporó una nueva instancia de examen el jueves. La Comisión de Desafíos del Futuro del Senado reunió a representantes del Ejecutivo, especialistas y organizaciones para abordar los cambios propuestos al proyecto que agrupa los boletines 15.869-19 y 16.821-19. La sesión dio continuidad a la presentación ministerial realizada el lunes.\n\nEl registro legislativo precisa que la actividad tuvo un propósito informativo, porque la iniciativa se encontraba en tabla para su primer informe en la Sala. No corresponde interpretar el seminario como una aprobación de las modificaciones ni como el establecimiento de obligaciones legales vigentes. Entre los participantes hubo representantes de organismos vinculados con el desarrollo tecnológico y con el análisis jurídico.\n\nPara empresas y entidades públicas que utilizan sistemas automatizados, la evolución del texto resulta relevante por sus posibles implicancias para el diseño de controles internos, las responsabilidades asociadas al uso de estas herramientas y la adaptación de los procesos de cumplimiento. La evaluación de costos y exigencias deberá hacerse sobre disposiciones efectivamente aprobadas. Por ahora, el hito verificable es el examen parlamentario de la propuesta, no su entrada en vigor.",
+        "anchor": "senado-examina-indicacion-ia",
+        "sources": [
+          {
+            "name": "Senado — sesión del 17 de diciembre",
+            "url": "https://www.senado.cl/actividad-legislativa/comisiones/941/23311"
+          },
+          {
+            "name": "TV Senado — registro del seminario",
+            "url": "https://tv.senado.cl/tvsenado/comisiones/permanentes/desafios-del-futuro-ciencia-tecnologia-e-innovacion/comision-de-desafios-del-futuro-ciencia-tecnologia-e/2026-12-16/164545.html"
+          },
+          {
+            "name": "El Mostrador — debate sobre cambios regulatorios",
+            "url": "https://www.elmostrador.cl/noticias/multimedia/al-pan-pan/2026/12/17/al-pan-pan-cambios-a-la-regulacion-de-la-ia-y-controversia-constitucional-por-el-ife/"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "El IPSA cierra al alza pese a la caída de 18 acciones",
+        "deck": "El selectivo terminó el jueves en 10.639,11 puntos, con un avance de 0,12% y una mayoría de componentes en terreno negativo.",
+        "development": "La Bolsa de Santiago finalizó la sesión del 17 de diciembre con una variación positiva muy acotada. El IPSA avanzó 12,92 puntos hasta 10.639,11, de acuerdo con los registros de intermediarios locales. Sin embargo, Diario Financiero informó que dieciocho de las treinta y una acciones integrantes retrocedieron durante la rueda, una distribución que matiza la lectura del resultado agregado.\n\nLa divergencia se manifestó también dentro de los sectores. Mientras Santander y SQM-B registraron avances, Vapores descendió 3,37%, CAP perdió 2,56% y Mallplaza retrocedió 2,94%, según el registro de Scotiabank. El resultado positivo del índice no describe, por tanto, una apreciación uniforme de los títulos que lo componen.\n\nLa amplitud de mercado aporta información complementaria al nivel del índice porque este pondera de manera desigual a las compañías. Una sesión dominada por pocos títulos puede tener un efecto distinto sobre carteras diversificadas por sectores o sobre estrategias con ponderaciones diferentes. La próxima rueda permitirá observar si se amplía la participación en los avances o si continúa la concentración. Las cifras corresponden al cierre del jueves, no a cotizaciones del viernes.",
+        "anchor": "ipsa-amplitud-cierre-17-diciembre",
+        "sources": [
+          {
+            "name": "Scotiabank Chile — cierre y variaciones individuales",
+            "url": "https://scotiabankchile.finmarketslive.cl/www/corredora.html"
+          },
+          {
+            "name": "Diario Financiero — amplitud del IPSA al cierre",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/bolsas-hoy-sjcov"
+          },
+          {
+            "name": "LarrainVial — indicadores de mercado",
+            "url": "https://mercados.larrainvial.com/www/v2/index.html"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Peso mexicano recorta ganancias tras la pausa de Banxico",
+        "deck": "La moneda se fortaleció frente al dólar el jueves, aunque moderó su avance luego de que la tasa local se mantuviera en 6,25%.",
+        "development": "El peso mexicano avanzó durante la sesión del 17 de diciembre, antes de moderar su apreciación tras la decisión del banco central. El Economista informó que la divisa operaba entre 19,90 y 19,92 pesos por dólar antes del anuncio, frente a un cierre previo cercano a 20 pesos. La Junta de Gobierno mantuvo su referencia monetaria en 6,25%, con cuatro votos favorables y uno por elevarla.\n\nEl comunicado oficial revisó desde 3,7% hasta 4,0% su estimación de inflación general promedio del cuarto trimestre de 2026, sin modificar la correspondiente a la inflación subyacente. También indicó que, desde la reunión anterior, los rendimientos soberanos mexicanos habían disminuido en los plazos cortos y aumentado en los restantes. Esta evolución no corresponde exclusivamente a la reacción del jueves.\n\nEl comportamiento cambiario muestra la importancia de separar una decisión esperada de las novedades que contiene su comunicación. Para los instrumentos mexicanos, la persistencia de los diferenciales de tasas, la trayectoria de precios y el comportamiento del peso son variables relacionadas, pero ninguna garantiza por sí sola una dirección sostenida del mercado. La cotización intradía citada no constituye un precio de cierre.",
+        "anchor": "peso-mexicano-reaccion-banxico",
+        "sources": [
+          {
+            "name": "Banco de México — comunicado del 17 de diciembre",
+            "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf"
+          },
+          {
+            "name": "El Economista — reacción del peso",
+            "url": "https://www.eleconomista.com.mx/sectorfinanciero/banxico-mantiene-tasa-interes-cierra-6-25-20261217-849560.html"
+          },
+          {
+            "name": "Reuters — decisión monetaria mexicana",
+            "url": "https://www.reuters.com/world/americas/mexico-central-bank-holds-rate-625-suggests-rates-will-remain-steady-2026-12-17/"
+          }
+        ]
+      }
+    ]
+  }
+}
