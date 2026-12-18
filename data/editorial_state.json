@@ -137,12 +137,12 @@
       "topic": "Normalización monetaria y balance del Banco de Japón",
       "thesis": "Japón pasó de combatir la deflación a administrar una inflación subyacente en torno a 2% con nuevas presiones de alimentos, transporte y costos productivos, acercando gradualmente la tasa a neutral sin perder de vista un consumo debilitado.",
       "status": "confirmed",
-      "last_evidence": "El 4 de diciembre fuentes citadas por Reuters señalaron que el Banco de Japón ve mayores riesgos de inflación en 2027 y una probable alza a 1,5% el 17-18 de diciembre. Teikoku Databank registró 4.144 alimentos con aumentos anunciados hasta abril, mientras la confianza del consumidor bajó a 34,5 puntos en noviembre.",
-      "effect": "Confirma y amplía la normalización: el riesgo ya no proviene sólo de una inflación subyacente cercana a 2%, sino de una nueva ola de costos en alimentos, transporte y servicios. La debilidad del consumo limita la velocidad de las alzas y mantiene abierto el nivel final de la tasa.",
-      "base_scenario": "El Banco de Japón eleva la tasa a 1,5% en diciembre y continúa gradualmente hacia 1,75%-2% durante 2027 si los costos se trasladan a precios, sin asumir una espiral salarial y preservando pausas si consumo y actividad se deterioran.",
+      "last_evidence": "El 18 de diciembre el Banco de Japón elevó su tasa de 1,25% a 1,5% por siete votos contra dos, concretando el ajuste anticipado el 4 de diciembre. La tasa alcanza su mayor nivel en 31 años; los dos disidentes prefirieron mantenerla y el gobernador adoptó un tono prudente sobre el endurecimiento posterior.",
+      "effect": "La decisión convierte la expectativa de diciembre en un hecho y confirma el avance gradual de la normalización. El desacuerdo dentro del consejo y la comunicación prudente mantienen abierta la velocidad de futuras alzas; no acreditan todavía un nivel terminal ni una recuperación del consumo.",
+      "base_scenario": "Con la tasa ya en 1,5%, el Banco de Japón evalúa aumentos graduales durante 2027 si los costos se trasladan a precios y salarios, preservando la posibilidad de pausas si el consumo y la actividad se deterioran.",
       "invalidate_if": "Una moderación sostenida de alimentos, transporte, servicios e inflación subyacente, junto con mayor debilidad del consumo, reduciría la necesidad de nuevas alzas; expectativas sobre 2%, mayor traspaso y salarios firmes la reforzarían.",
-      "watch": "Reunión del 17-18 de diciembre, votación y lenguaje sobre tasa neutral, inflación subyacente, precios de alimentos y servicios, yen, consumo, confianza, salarios de 2027, ritmo de ventas de ETF, liquidez y flujos de capital japoneses.",
-      "last_publication": "/ediciones/2026-12-04-daily-japon-inflacion-tasas-consumo/"
+      "watch": "Próximas decisiones, votación y lenguaje sobre tasa neutral, inflación subyacente, precios de alimentos y servicios, yen, consumo, confianza, salarios de 2027, ritmo de ventas de ETF, liquidez y flujos de capital japoneses.",
+      "last_publication": "/ediciones/2026-12-18-daily-japon-normalizacion-riesgo-global/"
     },
     {
       "id": "eu-canada-economic-security",
