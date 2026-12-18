@@ -1,11 +1,11 @@
 ---
 title: "Chile renueva su equipo económico con el empleo como prueba inmediata"
 summary: "El cambio ministerial de este viernes coincide con una desocupación de 10% y una recuperación de la inversión todavía proyectada. El debate sobre cómo apoyar a los cesantes enfrenta restricciones fiscales y legislativas."
-publishedAt: "2026-12-18T09:06:39-03:00"
+publishedAt: "2026-12-18T09:19:41-03:00"
 cutoffAt: "2026-12-18T09:06:39-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - empleo

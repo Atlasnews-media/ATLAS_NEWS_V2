@@ -1,11 +1,11 @@
 ---
 title: "Japón concreta su mayor tasa en 31 años mientras persiste el riesgo para el comercio mundial"
 summary: "El Banco de Japón sube su referencia a 1,5% en una decisión dividida. La normalización monetaria avanza mientras ocho países buscan proteger rutas marítimas, las treguas en Ucrania siguen pendientes y Colombia negocia alivio comercial."
-publishedAt: "2026-12-18T08:46:01-03:00"
+publishedAt: "2026-12-18T09:19:41-03:00"
 cutoffAt: "2026-12-18T08:45:44-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - japon
   - politica-monetaria

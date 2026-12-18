@@ -1,11 +1,11 @@
 ---
 title: "El rebote tecnológico enfrenta su primera prueba mientras el costo del capital sigue elevado"
 summary: "Tras el fuerte avance de Wall Street del jueves, los futuros retroceden este viernes y Micron evidencia la exigencia de las expectativas. Los bonos, el oro y el petróleo muestran que el repunte bursátil no equivale a una relajación financiera generalizada."
-publishedAt: "2026-12-18T09:08:40-03:00"
+publishedAt: "2026-12-18T09:19:41-03:00"
 cutoffAt: "2026-12-18T09:08:40-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-variable
   - semiconductores
