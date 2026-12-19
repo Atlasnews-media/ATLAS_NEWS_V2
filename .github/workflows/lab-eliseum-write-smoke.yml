@@ -1,0 +1,49 @@
+name: LAB — Validar escritura de Eliseum
+
+on:
+  push:
+    branches:
+      - lab/eliseum-write-smoke-2026-12-19
+    paths:
+      - lab/eliseum-write-smoke/**
+      - .github/workflows/lab-eliseum-write-smoke.yml
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Prettier y estructura del borrador
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Comprobar estructura del borrador de laboratorio
+        shell: bash
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from "node:assert/strict";
+          import { readFileSync } from "node:fs";
+          import { parse } from "yaml";
+          const path = "lab/eliseum-write-smoke/prueba-escritura.md";
+          const file = readFileSync(path, "utf8");
+          const m = /^---\n([\s\S]*?)\n---\n([\s\S]+)$/.exec(file);
+          assert.ok(m, "falta el frontmatter o el cuerpo Markdown");
+          const h = parse(m[1]);
+          assert.equal(h.status, "draft");
+          assert.equal(h.demo, true);
+          assert.equal(h.type, "daily");
+          assert.equal(h.editionSlot, "morning");
+          assert.equal(h.highlights?.length, 5);
+          assert.ok(h.sources?.length > 0);
+          assert.ok(m[2].includes("## Hecho central") && m[2].includes("## Qué observar"));
+          console.log("Borrador LAB válido: YAML, cinco claves y secciones.");
+          NODE
+      - name: Verificar Prettier del archivo (sin la exclusión general de lab)
+        run: npx --no-install prettier --check --ignore-path /dev/null lab/eliseum-write-smoke/prueba-escritura.md
