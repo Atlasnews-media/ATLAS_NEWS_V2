@@ -110,6 +110,48 @@ def synthesize(
     return np.concatenate(chunks)
 
 
+def split_cover_phonemes(phonemes: str) -> list[str]:
+    """Keep valid sentences intact; bound direct Kokoro input at word boundaries."""
+    hard_limit = 510
+    preferred_limit = 480
+    if len(phonemes) <= hard_limit:
+        return [phonemes]
+
+    chunks = []
+    remaining = phonemes
+    while len(remaining) > hard_limit:
+        boundaries = [
+            match.start()
+            for match in re.finditer(r"\s+", remaining)
+            if 0 < match.start() <= preferred_limit
+        ]
+        # Prefer a natural clause boundary without producing tiny fragments.
+        clause_boundaries = [
+            pos for pos in boundaries
+            if pos >= preferred_limit // 2 and remaining[pos - 1] in ",;:—.!?"
+        ]
+        if clause_boundaries:
+            cut = clause_boundaries[-1]
+        elif boundaries:
+            cut = boundaries[-1]
+        else:
+            # A single very long word cannot be safely cut into arbitrary phonemes.
+            # Use the remaining legal window if it contains a word boundary.
+            boundary = re.search(r"\s+", remaining[preferred_limit:hard_limit + 1])
+            if boundary is None:
+                raise RuntimeError("Portada Dora: no safe phoneme boundary within 510 tokens.")
+            cut = preferred_limit + boundary.start()
+
+        chunks.append(remaining[:cut].rstrip())
+        remaining = remaining[cut:].lstrip()
+
+    if remaining:
+        chunks.append(remaining)
+    if not chunks or any(not chunk or len(chunk) > hard_limit for chunk in chunks):
+        raise RuntimeError("Portada Dora: invalid phoneme segmentation.")
+    return chunks
+
+
 def synthesize_cover_dora_sentence(
     text: str,
     reference_date: str,
@@ -123,17 +165,18 @@ def synthesize_cover_dora_sentence(
 
     speed = float(os.environ.get("ATLAS_AUDIO_SPEED", "1.0"))
     chunks = []
-    for result in pipeline.generate_from_tokens(
-        tokens=phonemes,
-        voice="ef_dora",
-        speed=speed,
-    ):
-        audio = result.audio
-        if audio is None:
-            continue
-        array = np.asarray(audio, dtype=np.float32).reshape(-1)
-        if array.size:
-            chunks.append(array)
+    for phonemes in split_cover_phonemes(phonemes):
+        for result in pipeline.generate_from_tokens(
+            tokens=phonemes,
+            voice="ef_dora",
+            speed=speed,
+        ):
+            audio = result.audio
+            if audio is None:
+                continue
+            array = np.asarray(audio, dtype=np.float32).reshape(-1)
+            if array.size:
+                chunks.append(array)
 
     if not chunks:
         raise RuntimeError("Kokoro no devolvió audio para Portada Dora vía fonemas.")

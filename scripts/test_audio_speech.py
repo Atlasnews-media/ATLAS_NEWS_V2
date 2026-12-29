@@ -1,3 +1,5 @@
+import ast
+import re
 from pathlib import Path
 
 from audio_speech import (
@@ -229,6 +231,7 @@ required_generator_fragments = (
     "speech_text = normalize_for_speech(text, reference_date)",
     "phonemes, _ = pipeline.g2p(speech_text)",
     "pipeline.generate_from_tokens(",
+    "for phonemes in split_cover_phonemes(phonemes):",
     "tokens=phonemes",
     "voice=\"ef_dora\"",
     "synthesize_cover_dora_sentence(",
@@ -249,4 +252,46 @@ if "const COVER_RENDER_VERSION = 3;" not in planner_source:
         "prepare-audio-v2.mjs debe forzar una regeneración con coverRenderVersion 3."
     )
 
-print("Audio speech V5 + Lexicon V4: golden tests OK")
+# Exercise the actual pure helper without importing the audio runtime or models.
+generator_ast = ast.parse(generator_source)
+split_function = next(
+    node for node in generator_ast.body
+    if isinstance(node, ast.FunctionDef) and node.name == "split_cover_phonemes"
+)
+split_scope = {"re": re}
+exec(compile(ast.Module(body=[split_function], type_ignores=[]), str(scripts_dir / "generate-audio-v2.py"), "exec"), split_scope)
+split_cover_phonemes = split_scope["split_cover_phonemes"]
+
+# Preserve the original path for sentences already accepted by Kokoro.
+for size in (1, 480, 510):
+    short = "a" * size
+    assert split_cover_phonemes(short) == [short]
+
+# Exact observed failure: 526 phonetic characters, with a safe word boundary.
+observed = "a" * 260 + " " + "b" * 265
+assert len(observed) == 526
+cases = (
+    "a" * 480 + " " + "b" * 30,
+    observed,
+    " ".join(["a" * 75] * 30),
+    "a" * 260 + ", " + "b" * 220 + " c" * 50,
+    "a" * 500 + " " + "b" * 30,
+)
+for phonemes in cases:
+    segments = split_cover_phonemes(phonemes)
+    assert len(segments) > 1
+    assert all(0 < len(segment) <= 510 for segment in segments)
+    assert " ".join(segments) == phonemes, "No phoneme may be lost or repeated."
+
+# Prefer a comma over a later, arbitrary word boundary.
+assert split_cover_phonemes(cases[3])[0].endswith(",")
+
+# An impossible single word fails closed, rather than truncating speech.
+try:
+    split_cover_phonemes("a" * 526)
+except RuntimeError:
+    pass
+else:
+    raise AssertionError("Unsafe splitting of an unbroken phonetic word.")
+
+print("Audio speech V5 + Lexicon V4: golden tests OK; direct phoneme limit regressions OK")
