@@ -1,11 +1,11 @@
 ---
 title: "La cautela bursátil de fin de año convive con rendimientos de bonos elevados"
 summary: "Wall Street cerró a la baja el 28 de diciembre, pero la renta fija no mostró un giro equivalente. El mercado llega al cierre del año con escasa liquidez, dudas sobre inversión tecnológica y una referencia de financiamiento todavía exigente."
-publishedAt: "2026-12-28T23:17:03-03:00"
+publishedAt: "2026-12-28T23:40:15-03:00"
 cutoffAt: "2026-12-28T23:17:03-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados-globales
   - renta-fija
