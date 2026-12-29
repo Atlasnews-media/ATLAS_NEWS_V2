@@ -1,11 +1,11 @@
 ---
 title: "La tregua comercial no elimina el riesgo de fragmentación tecnológica"
 summary: "Washington se dispone a endurecer el acceso chino a chips avanzados, mientras Beijing anticipa mayor gasto fiscal. El déficit de bienes estadounidense aumenta y las opiniones del Banco de Japón muestran cautela ante la inflación y el consumo."
-publishedAt: "2026-12-28T23:07:38-03:00"
+publishedAt: "2026-12-28T23:40:11-03:00"
 cutoffAt: "2026-12-28T23:07:38-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - comercio-internacional
   - semiconductores
