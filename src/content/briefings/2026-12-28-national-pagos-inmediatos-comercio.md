@@ -1,11 +1,11 @@
 ---
 title: "El Banco Central propone abrir los pagos a comercios mediante transferencias"
 summary: "La consulta iniciada el 28 de diciembre busca que las transferencias compitan como alternativa de pago en comercios mediante reglas compartidas, códigos interoperables y gestión de riesgos. La propuesta aún no es una norma vigente."
-publishedAt: "2026-12-28T23:15:48-03:00"
+publishedAt: "2026-12-28T23:40:14-03:00"
 cutoffAt: "2026-12-28T23:15:48-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - sistema-de-pagos
   - chile
