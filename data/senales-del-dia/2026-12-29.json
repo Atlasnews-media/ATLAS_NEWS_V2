@@ -1,0 +1,123 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-29",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "La candidatura italiana a una megafábrica de IA entra en duda",
+        "deck": "Reuters informó de la cancelación de una reunión de TIM prevista antes del cierre de la convocatoria europea.",
+        "development": "La posibilidad de que un consorcio italiano participe en la convocatoria europea para construir grandes centros de computación recibió una nueva señal de incertidumbre el 28 de diciembre. Reuters informó, citando a dos personas conocedoras de las conversaciones, que Telecom Italia dejó sin efecto una reunión del directorio que se esperaba celebrar este martes para revisar la propuesta. Las empresas involucradas declinaron comentar y no existe una confirmación pública definitiva de retirada de la candidatura.\n\nLa convocatoria que publicó la Comisión Europea en julio contempla hasta siete instalaciones y una movilización esperada superior a 30.000 millones de euros entre inversión privada y apoyo público. El plazo de presentación del 30 de diciembre, según Reuters, constituye un hito para distinguir la discusión corporativa de una oferta formalmente ingresada.\n\nLa noticia ilustra que disponer de apoyo estatal no basta para concretar infraestructura intensiva en capital. Los promotores deben evaluar utilización futura, contratos, costos de energía y financiamiento. La existencia del programa europeo no garantiza una adjudicación italiana ni permite valorar anticipadamente los retornos privados. Habrá que observar la lista efectiva de propuestas y los compromisos financieros que las acompañen.",
+        "anchor": "tim-gigafactoria-candidatura-italia",
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/tim-drops-board-review-italys-bid-eu-backed-ai-gigafactory-sources-say-2026-12-28/"
+          },
+          {
+            "name": "Comisión Europea",
+            "url": "https://digital-strategy.ec.europa.eu/en/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Italia sanciona un acuerdo anticompetitivo en cables de cobre",
+        "deck": "La autoridad de competencia italiana impuso sanciones por unos 218 millones de euros en un caso de coordinación comercial.",
+        "development": "La autoridad italiana de competencia anunció este martes el cierre de una investigación relativa al suministro de cables de cobre de baja tensión a distribuidores. El organismo determinó que ocho fabricantes, junto con una asociación sectorial, participaron con distintos grados de intervención en una coordinación de estrategias de venta que restringió la competencia. Las sanciones agregadas ascienden aproximadamente a 218 millones de euros.\n\nEl procedimiento surgió de una solicitud de clemencia, a la que posteriormente se incorporaron otras empresas. La autoridad comunicó que concedió inmunidad a Prysmian por su colaboración inicial y reducciones de multas a tres participantes que aportaron evidencia. Se trata de la decisión anunciada por el organismo competente; corresponde distinguirla de la eventual revisión judicial o de cualquier reclamación posterior.\n\nLa relevancia económica incluye a distribuidores, instaladores y compradores de infraestructura eléctrica. Cuando los insumos internacionales tienen precios variables, importa que las condiciones de venta resulten de competencia independiente y no de prácticas concertadas. El monto de las sanciones no permite calcular por sí solo perjuicios individuales ni anticipar una reducción de los precios minoristas. Los siguientes hitos serán las medidas de cumplimiento y la evolución del procedimiento.",
+        "anchor": "italia-sanciones-cables-distribucion",
+        "sources": [
+          {
+            "name": "Autoridad Italiana de Competencia",
+            "url": "https://www.agcm.it/media/comunicati-stampa/2026/12/I873-"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Tottus detalla inversión de US$50 millones para renovar locales",
+        "deck": "La filial de Falabella informó un programa de actualización de 71 supermercados chilenos con horizonte hasta 2028.",
+        "development": "Tottus, la cadena de supermercados de Grupo Falabella, entregó el 28 de diciembre nuevos antecedentes sobre su programa de remodelación en Chile. Según las declaraciones corporativas recogidas por Diario Financiero y La Tercera, el desembolso proyectado suma 50 millones de dólares hasta 2028 y abarca la red nacional de 71 establecimientos. La empresa reportó 24 tiendas remodeladas y una inversión inicial superior a siete millones de dólares.\n\nLa estrategia incluye cambios en el diseño comercial de las salas, oferta de alimentos frescos, productos de marca propia y renovación de sistemas de iluminación y refrigeración. El informe de resultados del tercer trimestre de Falabella ya acreditaba la transformación en curso y un crecimiento de los ingresos de Tottus en Chile de 5,7% anual en moneda local. La novedad es la dimensión de la inversión específica y su calendario.\n\nPara evaluar esta decisión desde la perspectiva de los accionistas de Falabella, conviene separar inversión comprometida de desembolsos ejecutados. La capacidad de recuperar el gasto depende de la respuesta de clientes, la productividad de cada local y los gastos de operación. Las nuevas tiendas no deben contabilizarse como aperturas adicionales cuando se trata de renovaciones de establecimientos existentes.",
+        "anchor": "tottus-falabella-renovacion-red",
+        "sources": [
+          {
+            "name": "Diario Financiero",
+            "url": "https://www.df.cl/empresas/retail/tottus-renovara-toda-su-cadena-de-supermercados-en-chile-con-inversiones"
+          },
+          {
+            "name": "La Tercera",
+            "url": "https://www.latercera.com/pulso/noticia/tottus-detalla-que-invertira-us50-millones-para-la-transformacion-de-sus-71-tiendas/"
+          },
+          {
+            "name": "Grupo Falabella — resultados 3T26",
+            "url": "https://investors.grupofalabella.com/app/uploads/2026/12/Earnings-Release-3Q26-ESP.pdf"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "INE incorpora nuevos indicadores a su calendario 2027",
+        "deck": "El calendario publicado el 28 de diciembre incluye el valor unitario de bienes importados y nuevas series laborales.",
+        "development": "El Instituto Nacional de Estadísticas publicó el 28 de diciembre las agendas de difusión de estadísticas nacionales y regionales para 2027. La programación agrega herramientas que permitirán seguir dimensiones del ciclo económico que hasta ahora no tenían la misma visibilidad en el calendario regular. Entre ellas figura el índice de valor unitario de los bienes importados, además de empleo anual y flujos de trabajadores identificados a través de registros administrativos.\n\nEn el calendario nacional aparece programada para el 5 de marzo la información del índice de bienes importados correspondiente a enero de 2027. También se incluye el empleo anual de 2026 para el 15 de marzo. Son fechas de difusión previstas, no cifras ya disponibles. El organismo señala que las publicaciones podrán venir acompañadas de series, datos y documentación metodológica.\n\nPara quienes siguen la economía chilena, la planificación facilita comparar el calendario de liberación de información con decisiones de empresas y políticas públicas. El nuevo indicador de importación puede complementar otros datos sobre costos externos, aunque habrá que examinar cómo se construye antes de interpretarlo como una medida pura de precios. La disponibilidad de nuevas series no reemplaza la necesidad de considerar períodos de referencia, cobertura y posibles revisiones estadísticas.",
+        "anchor": "ine-agenda-indicadores-importaciones",
+        "sources": [
+          {
+            "name": "INE — anuncio oficial",
+            "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/28/instituto-nacional-de-estad%C3%ADsticas-publica-agenda-estad%C3%ADstica-2027"
+          },
+          {
+            "name": "INE — agenda estadística",
+            "url": "https://www.ine.gob.cl/inicio/agendaestadistica"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Masisa aborda nuevos plazos y garantías para su reestructuración",
+        "deck": "La junta extraordinaria del 28 de diciembre trató una extensión de las facultades del directorio y una garantía vinculada a títulos de deuda.",
+        "development": "Masisa convocó para el lunes 28 de diciembre una junta extraordinaria de accionistas en el contexto de su reestructuración financiera. La documentación de la propia compañía incluyó dos materias especialmente relevantes para quienes siguen su estructura de capital: prolongar la facultad del directorio para fijar el precio y las condiciones de colocación de las nuevas acciones, y autorizar una garantía sobre participaciones de sociedades filiales. El registro de hechos esenciales de BolsaChile recogió posteriormente acuerdos de prórroga y prenda.\n\nLa propuesta de extensión contemplaba 180 días adicionales para las facultades delegadas relacionadas con las acciones emitidas bajo el aumento de capital aprobado en julio. La garantía se vinculó a obligaciones de un patrimonio separado de EF Securitizadora en el proceso de restructuración. La aprobación de una facultad no constituye una colocación efectivamente ejecutada, y una garantía no equivale a la extinción de las obligaciones respaldadas.\n\nEl punto para el mercado local es la distinción entre financiamiento proyectado y obligaciones materializadas: los términos definitivos, la suscripción efectiva y los cambios en la deuda determinarán el efecto económico sobre acreedores y accionistas. Al cierre no se incluye una valorización de las acciones ni se anticipa el resultado final del proceso.",
+        "anchor": "masisa-plazos-garantia-reestructuracion",
+        "sources": [
+          {
+            "name": "Masisa — documentación JEA diciembre",
+            "url": "https://www.masisa.com/junta-extraordinaria-de-accionistas/2026"
+          },
+          {
+            "name": "BolsaChile — hechos esenciales",
+            "url": "https://bolsachile.com/cl/hechos-esenciales"
+          },
+          {
+            "name": "Masisa — propuesta de prórroga",
+            "url": "https://www.masisa.com/hubfs/PROPUESTA%20PR%C3%93RROGA%20DE%20LA%20DELEGACI%C3%93N%20AL%20DIRECTORIO%20FACULTAD%20QUE%20INDICA.pdf?hsLang=es-cl"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Brasil combina expansión del crédito con mayor morosidad",
+        "deck": "El informe monetario del 28 de diciembre y los datos de noviembre muestran mayor costo de nuevas operaciones y deterioro de cartera.",
+        "development": "La publicación de las estadísticas monetarias y de crédito del Banco Central de Brasil el 28 de diciembre mostró que la cartera total del sistema financiero siguió aumentando en noviembre. El saldo creció 0,8% en el mes. Sin embargo, la información difundida por Reuters a partir del boletín oficial revela un aumento de los atrasos en los préstamos de recursos libres: la morosidad alcanzó 6,8%, contra 5,6% en noviembre de 2025.\n\nEl informe distingue las operaciones en que las instituciones negocian libremente las condiciones con sus clientes de aquellas sujetas a programas y criterios de asignación específicos. La tasa media anual del crédito libre se situó en 50,4%, y en el segmento de hogares llegó a 63,9%. Estas medias no corresponden a tasas ofrecidas universalmente a cada prestatario.\n\nPara los mercados financieros, el aumento de las carteras no basta para evaluar el desempeño futuro de los bancos. Resulta relevante observar el costo de financiar los créditos, la capacidad de pago de hogares y empresas y las provisiones requeridas ante posibles pérdidas. Esta evidencia corresponde al sector privado y al sistema bancario, diferente de las proyecciones de endeudamiento soberano. No demuestra por sí sola un movimiento de la bolsa brasileña.",
+        "anchor": "brasil-credito-morosidad-noviembre",
+        "sources": [
+          {
+            "name": "Banco Central de Brasil — estadísticas monetarias y de crédito",
+            "url": "https://www.bcb.gov.br/estatisticas/estatisticasmonetariascredito"
+          },
+          {
+            "name": "Reuters / Investing",
+            "url": "https://br.investing.com/news/economy-news/estoque-de-credito-no-brasil-sobe-08-em-novembro-diz-bc-2161534"
+          },
+          {
+            "name": "UOL / Estadão",
+            "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/28/juro-medio-no-credito-livre-sobe-a-504-em-novembro-diz-bc-cheque-especial-vai-a-1388.amp.htm"
+          }
+        ]
+      }
+    ]
+  }
+}
