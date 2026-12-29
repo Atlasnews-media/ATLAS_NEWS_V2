@@ -1,11 +1,11 @@
 ---
 title: "Las bolsas divergen mientras petróleo y dólar conservan una prima de incertidumbre"
 summary: "Wall Street cerró con retrocesos moderados el lunes, pero Asia recuperó terreno en la sesión del martes. El petróleo cambió de dirección y las nuevas señales de actividad en Estados Unidos ponen la atención en la próxima minuta de la Fed."
-publishedAt: "2026-12-29T06:12:29-03:00"
+publishedAt: "2026-12-29T06:31:36-03:00"
 cutoffAt: "2026-12-29T06:12:29-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados-globales
   - renta-variable
