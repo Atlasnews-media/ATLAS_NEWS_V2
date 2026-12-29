@@ -1,11 +1,11 @@
 ---
 title: "Los Bronces prolonga la suspensión y pone el foco en la continuidad productiva"
 summary: "El Segundo Tribunal Ambiental confirmó una extensión de la paralización hasta el 15 de enero. Anglo American prepara ayuda para los afectados; la recuperación del volumen de producción dependerá de la remediación y la verificación de las autoridades."
-publishedAt: "2026-12-29T06:11:17-03:00"
+publishedAt: "2026-12-29T06:31:35-03:00"
 cutoffAt: "2026-12-29T06:11:17-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mineria
   - chile
