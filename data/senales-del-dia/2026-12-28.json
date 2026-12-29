@@ -1,0 +1,119 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-28",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "FinCEN actualiza los plazos tras la interrupción de sus servicios",
+        "deck": "La agencia estadounidense precisa la recuperación de sistemas y las obligaciones de reporte pendientes de las instituciones financieras.",
+        "development": "La actualización de preguntas frecuentes publicada el 28 de diciembre por FinCEN ofrece un nuevo punto de referencia para las instituciones que dependen de sus servicios de intercambio de información. La agencia indicó que el sistema de transferencia segura de datos volvió a funcionar el 14 de diciembre, mientras continúa la recuperación de otras funciones del portal para instituciones financieras. La actualización corresponde a la interrupción iniciada en noviembre, no a un nuevo incidente.\n\nLa fecha operacional relevante es el 30 de diciembre: el alivio temporal contemplado por la autoridad establece ese plazo para las entidades cubiertas por las condiciones correspondientes. Cada institución debe contrastar sus obligaciones concretas con la guía oficial, conservar los registros de sus gestiones y comprobar qué canales están disponibles antes de dar por cumplidos sus reportes.\n\nFinCEN informó que no había identificado evidencia de acceso a sistemas externos financieros o regulatorios. Esa declaración no equivale a una garantía universal de ausencia de impacto. La evolución de la recuperación importa porque combina continuidad tecnológica, cumplimiento normativo y coordinación entre instituciones.",
+        "anchor": "fincen-continuidad-reportes",
+        "sources": [
+          {
+            "name": "FinCEN",
+            "url": "https://www.fincen.gov/sites/default/files/100/FAQs-Regarding-Service-Disruption.pdf"
+          },
+          {
+            "name": "ABA Banking Journal",
+            "url": "https://bankingjournal.aba.com/2026/12/fincen-publishes-update-faqs-about-recent-system-outage/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "ONU e IGAD piden distensión en la frontera de Sudán y Etiopía",
+        "deck": "Los llamados diplomáticos y humanitarios subrayan la necesidad de acceso a comunidades, financiación y cooperación regional.",
+        "development": "La oficina humanitaria de Naciones Unidas llamó el 28 de diciembre a reducir las tensiones en la frontera entre Sudán y Etiopía y a garantizar condiciones para que la ayuda llegue a las personas afectadas. El pronunciamiento pone el énfasis en la protección de la población y en la necesidad de financiación suficiente para sostener la respuesta humanitaria en una región con dificultades acumuladas.\n\nLa Autoridad Intergubernamental para el Desarrollo, IGAD, también manifestó su preocupación y señaló que mantiene gestiones diplomáticas. Su comunicado recuerda la disposición expresada por los gobiernos a abordar la situación. Esa apertura constituye una posibilidad de diálogo, pero no representa por sí sola un acuerdo ni demuestra que las condiciones sobre el terreno se hayan normalizado.\n\nLa dimensión regional importa más allá de la resolución inmediata de las tensiones. La continuidad del tránsito comercial, la movilidad de las comunidades y el acceso de los equipos humanitarios dependen de condiciones previsibles. El indicador decisivo será la implementación verificable de medidas de distensión y acceso, no únicamente la sucesión de declaraciones públicas.",
+        "anchor": "sudan-etiopia-dialogo-humanitario",
+        "sources": [
+          {
+            "name": "OCHA",
+            "url": "https://www.unocha.org/news/sudan-ethiopia-border-un-relief-chief-calls-urgent-efforts-de-escalate-tensions"
+          },
+          {
+            "name": "IGAD",
+            "url": "https://igad.int/igad-calls-for-de-escalation-of-tensions-between-ethiopia-and-sudan/"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Copec confirma nuevo calendario para planta OSB de Arauco",
+        "deck": "La actualización corporativa del 23 de diciembre sitúa los primeros tableros en enero y la comercialización en febrero de 2027.",
+        "development": "Empresas Copec informó el 23 de diciembre que su filial Arauco prevé comenzar en enero la producción de tableros OSB en Yungay, región de Ñuble. El proyecto, que representa una inversión de 110 millones de dólares, presenta un avance cercano al 95%. La información actualiza el calendario inicial que Arauco había presentado en noviembre, cuando contemplaba obtener el primer tablero durante diciembre.\n\nEl plan contempla iniciar la comercialización en febrero y aumentar gradualmente el nivel de operación. La capacidad anual nominal estimada se sitúa entre 120 mil y 130 mil metros cúbicos, volumen relevante frente al consumo habitual del mercado chileno. Sin embargo, capacidad instalada, utilización efectiva y ventas constituyen tres magnitudes distintas que deben seguirse por separado durante el proceso de puesta en marcha.\n\nPara los accionistas de Copec, integrante del IPSA, el elemento a observar es el avance de los hitos industriales y comerciales, más que atribuir ingresos inmediatos al anuncio. La incorporación de producción local podría modificar la oferta del segmento, aunque su impacto dependerá de la demanda, los costos y la velocidad de estabilización de la línea.",
+        "anchor": "copec-arauco-osb-yungay",
+        "sources": [
+          {
+            "name": "Empresas Copec",
+            "url": "https://www.empresascopec.cl/noticia/arauco-iniciara-en-enero-produccion-de-tableros-osb-con-inversion-de-us-110-millones/"
+          },
+          {
+            "name": "Arauco",
+            "url": "https://arauco.com/chile/wp-content/uploads/2026/11/Conference-Call-3Q-2026-V8-WEB.pdf"
+          },
+          {
+            "name": "MSCI",
+            "url": "https://www.msci.com/indexes/index/767564/msci-ipsa-index"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "INE prepara nueva medición oficial de informalidad laboral",
+        "deck": "El instituto actualizará el indicador el 30 de diciembre, con una serie histórica comparable desde el primer trimestre de 2020.",
+        "development": "El Instituto Nacional de Estadísticas anunció este 28 de diciembre que presentará el miércoles 30 una actualización de la medición oficial de la informalidad laboral en la Encuesta Nacional de Empleo. La modificación incorpora criterios estadísticos internacionales más recientes y los adapta a las características del mercado laboral chileno. Entre los elementos relevantes está la clasificación de contratistas dependientes, dentro de una revisión más amplia de las situaciones de ocupación.\n\nLa actualización contempla una serie histórica con datos desde el trimestre enero a marzo de 2020. Esa reconstrucción permitirá comparar períodos bajo criterios consistentes y distinguir la evolución económica de los efectos derivados del cambio metodológico. Una divergencia entre la tasa calculada con el método anterior y la nueva tasa no demostraría por sí sola una creación o destrucción efectiva de empleos.\n\nPara quienes analizan el mercado laboral, la publicación del miércoles será útil tanto por el indicador como por la documentación que explique sus componentes. La lectura responsable exigirá revisar las series comparables y las definiciones antes de extraer conclusiones sobre formalización, políticas de empleo o cobertura de protección social.",
+        "anchor": "ine-nueva-medicion-informalidad",
+        "sources": [
+          {
+            "name": "INE Chile",
+            "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/12/28/ine-presentar%C3%A1-la-nueva-medici%C3%B3n-oficial-de-la-informalidad-laboral-en-la-encuesta-nacional-de-empleo"
+          },
+          {
+            "name": "ADN Radio",
+            "url": "https://www.adnradio.cl/2026/12/28/ine-actualiza-medicion-de-informalidad-laboral-la-tasa-podria-bajar-entre-4-y-5-puntos-desde-el-miercoles/"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Plansee suma acciones de Molymet sin alcanzar el control",
+        "deck": "El resultado de la oferta pública de adquisición muestra una participación adicional de 0,62% y una posición total de 31,81%.",
+        "development": "El aviso del resultado de la oferta pública de adquisición de acciones de Molymet, publicado el 25 de diciembre, informó que Plansee recibió aceptaciones por 830.247 acciones, equivalentes aproximadamente al 0,62% del capital. La cantidad quedó por debajo del mínimo originalmente contemplado por la operación. El oferente decidió reducir esa condición y declaró exitosa la oferta en términos del procedimiento legal aplicable.\n\nEl resultado no debe confundirse con la obtención del control societario. Tras la adquisición, la participación informada alcanza aproximadamente el 31,81%. El precio de 13.000 pesos por acción corresponde a las condiciones de la oferta y no constituye una cotización observada en bolsa ni una estimación independiente del valor de la empresa.\n\nLa diferencia entre el cumplimiento formal de una OPA y la consecución del objetivo estratégico es importante para interpretar el mercado de control corporativo. A partir de aquí corresponde observar la liquidación conforme al aviso y cualquier comunicación posterior acerca de la estructura accionaria o la gobernanza. No es posible anticipar nuevas operaciones únicamente a partir del porcentaje obtenido.",
+        "anchor": "plansee-molymet-resultado-opa",
+        "sources": [
+          {
+            "name": "Aviso de resultado de OPA",
+            "url": "https://media.ellibero.cl/nuevoellibero/wp-content/uploads/2026/12/Aviso-de-resultado-Molymet-OPA-exitosa322791.7.pdf"
+          },
+          {
+            "name": "Diario Financiero",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/sin-exito-plansee-queda-lejos-del-control-y-suma-menos-de-un-1-en-su-opa"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Tesoro de Brasil proyecta mayor deuda hasta 2031",
+        "deck": "El escenario de referencia actualizado el 28 de diciembre estima un máximo de 92,1% del PIB antes de un descenso gradual.",
+        "development": "El Tesoro Nacional de Brasil divulgó el 28 de diciembre una nueva edición de su informe de proyecciones fiscales. El escenario de referencia estima que la deuda bruta alcanzaría el 83,8% del producto interno bruto en 2026 y seguiría aumentando hasta situarse alrededor del 92,1% en 2031. Posteriormente contempla una trayectoria descendente que llevaría el indicador al entorno del 88% en 2036.\n\nEl ejercicio incorpora supuestos actualizados sobre variables macroeconómicas, tasas de interés y resultados fiscales. La trayectoria proyectada también depende de la evolución de las cuentas públicas y de la implementación de medidas fiscales. Por ello debe interpretarse como un escenario condicionado, no como una observación de deuda futura ni como un pronóstico garantizado por las autoridades.\n\nPara el mercado de renta fija regional, la publicación ofrece una base para evaluar la sensibilidad de la sostenibilidad fiscal a los costos de financiación y al crecimiento. La revisión de escenarios permite distinguir riesgos de largo plazo de movimientos diarios de los activos. No implica por sí misma una variación observada en los rendimientos de bonos ni en el tipo de cambio brasileño.",
+        "anchor": "brasil-proyecciones-deuda-tesoro",
+        "sources": [
+          {
+            "name": "Tesouro Nacional de Brasil",
+            "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-divulga-9a-edicao-do-relatorio-de-projecoes-fiscais"
+          },
+          {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/americas/brazils-treasury-sees-debt-to-gdp-ratio-rising-through-2031-2026-12-28/"
+          }
+        ]
+      }
+    ]
+  }
+}
