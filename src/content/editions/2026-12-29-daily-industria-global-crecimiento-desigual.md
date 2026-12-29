@@ -1,11 +1,11 @@
 ---
 title: "El auge tecnológico convive con un crecimiento industrial desigual"
 summary: "Las ganancias industriales chinas se concentran en electrónica y Corea del Sur anticipa fuerte dinamismo exportador. India y Filipinas muestran moderación, mientras las tensiones geopolíticas y el comercio europeo añaden incertidumbre."
-publishedAt: "2026-12-29T06:01:58-03:00"
+publishedAt: "2026-12-29T06:31:34-03:00"
 cutoffAt: "2026-12-29T06:01:58-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - economia-global
   - industria
