@@ -1,11 +1,11 @@
 ---
 title: "El crédito comercial acelera, pero el consumo sigue rezagado"
 summary: "La CMF informó que las colocaciones bancarias crecieron 3,25% real anual en noviembre. El impulso empresarial no se extiende al crédito de consumo y la mora de vivienda exige una lectura más cautelosa."
-publishedAt: "2026-12-30T06:15:58-03:00"
+publishedAt: "2026-12-30T06:35:58-03:00"
 cutoffAt: "2026-12-30T06:15:58-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - banca
