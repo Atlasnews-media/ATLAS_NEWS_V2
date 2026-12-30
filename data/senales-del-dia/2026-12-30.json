@@ -1,0 +1,115 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-30",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Samsung SDI acuerda tomar el control total de StarPlus Energy",
+        "deck": "La fabricante surcoreana comprará la participación de Stellantis en su sociedad de baterías estadounidense.",
+        "development": "Samsung SDI y Stellantis anunciaron el 30 de diciembre que han alcanzado un acuerdo para que el fabricante surcoreano adquiera el 49% de StarPlus Energy que aún pertenece a la automotriz. De completarse la operación, Samsung SDI pasaría a controlar íntegramente la instalación industrial de Kokomo, Indiana. Ambas compañías indicaron que seguirán explorando oportunidades de colaboración. La transacción está sujeta a condiciones de cierre, incluida la aprobación del Departamento de Energía de Estados Unidos.\n\nLa novedad no consiste únicamente en una transferencia de propiedad. Samsung SDI ha comunicado que parte de las líneas de fabricación originalmente destinadas a vehículos eléctricos se adaptaron al almacenamiento estacionario de energía. La capacidad de utilizar una misma infraestructura para distintos clientes puede disminuir el riesgo de depender exclusivamente de la evolución de las ventas de vehículos.\n\nLa operación ilustra cómo la industria de baterías ajusta su estrategia frente a demandas diferenciadas entre movilidad y almacenamiento. Habrá que observar la materialización del cambio de control, la capacidad efectivamente utilizada y los contratos futuros, sin dar por garantizados los beneficios económicos que dependerán de esos resultados.",
+        "anchor": "samsung-sdi-starplus-control",
+        "sources": [
+          {
+            "name": "Samsung SDI",
+            "url": "https://samsungsdi.com/sdi-now/sdi-news/5182.html"
+          },
+          {
+            "name": "Stellantis",
+            "url": "https://www.stellantis.com/en/news/press-releases/2026/december/stellantis-reaches-strategic-agreement-to-sell-starplus-energy-stake-to-samsung-sdi"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Brasil alcanza un mínimo histórico de desempleo",
+        "deck": "La encuesta oficial situó la desocupación del trimestre terminado en noviembre en 5%, con una mejora del ingreso laboral real.",
+        "development": "El instituto estadístico brasileño difundió el martes 29 de diciembre una nueva medición de su encuesta continua de hogares. La desocupación se ubicó en 5% en los tres meses hasta noviembre, el menor registro de la serie que comienza en 2012. El número de personas con empleo alcanzó los 103,8 millones, según el informe recogido por Reuters y la agencia pública de noticias.\n\nLa tasa de subutilización laboral, que incluye otras formas de disponibilidad insuficientemente aprovechada además del desempleo, disminuyó a 12,7%. El ingreso laboral real habitual aumentó 2,8% frente al mismo trimestre de 2025. La lectura exige considerar la estacionalidad de la contratación de fin de año y la diferencia entre un aumento de ocupados y una mejora de la calidad del empleo.\n\nEl avance de los ingresos laborales puede sostener el consumo interno de Brasil y favorecer actividades orientadas a los hogares. No obstante, también puede plantear desafíos a la moderación de los costos cuando la productividad no crece al mismo ritmo. Las próximas cifras permitirán separar la recuperación duradera de los efectos propios de la temporada comercial.",
+        "anchor": "brasil-empleo-minimo-noviembre",
+        "sources": [
+          {
+            "name": "Agência Gov — datos IBGE",
+            "url": "https://agenciagov.ebc.com.br/noticias/202612/ibge-desocupacao-cai-para-5-e-atinge-menor-taxa-da-serie-historica"
+          },
+          {
+            "name": "Reuters / UOL",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/12/29/brasil-tem-desemprego-de-50-no-tri-ate-novembro-diz-ibge.htm"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Concha y Toro cierra diciembre con dividendo provisorio",
+        "deck": "Los registros bursátiles sitúan el pago de cinco pesos por acción el 29 de diciembre, según el calendario informado por la empresa.",
+        "development": "El calendario de dividendos de Viña Concha y Toro registra un pago provisorio de cinco pesos por acción correspondiente al ejercicio 2026, fechado el martes 29 de diciembre. Los registros de BolsaChile y Espabila coinciden en la fecha y en el monto. La medida había sido anunciada con anterioridad, por lo que no corresponde interpretarla como una sorpresa de resultados publicada esta semana.\n\nLa sociedad explica en su sección de inversores que su política histórica busca entregar a los accionistas una proporción de la utilidad anual mediante repartos provisorios y un ajuste definitivo posterior. Esto permite separar los dividendos distribuidos durante el ejercicio de la decisión que se adopta una vez disponibles los estados financieros de cierre.\n\nPara evaluar el flujo que un emisor destina a dividendos es importante observar también sus necesidades de inversión, capital de trabajo y generación de efectivo. Un reparto específico no garantiza que vuelva a repetirse en el futuro, ni constituye por sí solo una mejora de rentabilidad operativa. El próximo balance anual dará una base más completa para interpretar la magnitud de los pagos y su sostenibilidad.",
+        "anchor": "concha-toro-dividendo-diciembre",
+        "sources": [
+          {
+            "name": "BolsaChile — calendario de dividendos",
+            "url": "https://bolsachile.com/cl/dividendos/conchatoro"
+          },
+          {
+            "name": "Espabila — historial de dividendos",
+            "url": "https://www.espabila.cl/dividendo/concha-y-toro"
+          },
+          {
+            "name": "Viña Concha y Toro — política de dividendos",
+            "url": "https://vinacyt.com/inversionistas/junta-de-accionistas/"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "TDLC habilita con condiciones licitación conjunta en Valparaíso",
+        "deck": "El informe del 29 de diciembre aprueba con modificaciones las bases de expansión y operación de ambos terminales portuarios.",
+        "development": "El Tribunal de Defensa de la Libre Competencia emitió el 29 de diciembre el Informe número 41 de 2026 relativo a la licitación planteada por Empresa Portuaria Valparaíso. El pronunciamiento permite avanzar con una futura concesión conjunta de los dos terminales, pero condiciona las bases del concurso y modifica los mecanismos previstos para favorecer la competencia entre oferentes.\n\nDiario Financiero informó que la licitación prevista para 2027 permitiría integrar los frentes de atraque a partir de 2030. Entre las modificaciones se incluye la apertura de la participación a operadores con integración vertical y el fortalecimiento de obligaciones orientadas a la transparencia tarifaria. La nueva estructura no implica que ya exista un concesionario seleccionado.\n\nLa decisión interesa al comercio exterior porque la organización de terminales puede influir tanto en la capacidad de manipular carga como en sus costos logísticos. La eficiencia potencial de operar instalaciones en conjunto deberá contrastarse con la competencia efectiva por la concesión, las condiciones de inversión y los resguardos aplicables durante la explotación. El siguiente hito es la elaboración de las bases definitivas.",
+        "anchor": "valparaiso-tdlc-terminales",
+        "sources": [
+          {
+            "name": "TDLC — informes y resoluciones",
+            "url": "https://www.tdlc.cl/sentenciasss/"
+          },
+          {
+            "name": "Diario Financiero",
+            "url": "https://www.df.cl/empresas/industria/tdlc-da-luz-verde-a-la-operacion-conjunta-de-los-dos-terminales-del-puerto"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Concluye plazo de consulta sobre cámaras de compensación externas",
+        "deck": "La propuesta de la CMF busca formalizar los requisitos de reconocimiento para entidades extranjeras de contraparte central.",
+        "development": "El calendario normativo de la Comisión para el Mercado Financiero fijó el 29 de diciembre como fecha límite para enviar observaciones a su propuesta sobre reconocimiento de entidades extranjeras de contraparte central. El proyecto fue sometido a comentarios públicos a comienzos del mes y se relaciona con la Ley 20.345, que regula los sistemas de compensación y liquidación de instrumentos financieros.\n\nLa propuesta contempla que la infraestructura extranjera cuente con autorización para operar en su propia jurisdicción y que existan mecanismos de cooperación entre supervisores. También aborda la continuidad de reconocimientos anteriores y modifica referencias de la regulación bancaria. Es importante distinguir este cierre de la consulta de la emisión de una norma definitiva, que todavía debe ser confirmada por el regulador.\n\nLas cámaras centrales se interponen entre las partes de determinadas operaciones financieras y ayudan a gestionar sus obligaciones recíprocas. Reconocer adecuadamente a entidades del exterior puede facilitar la integración financiera, pero también exige una supervisión capaz de comprender los riesgos de la infraestructura utilizada. Los cambios que adopte el texto final determinarán las consecuencias concretas para las instituciones que operan internacionalmente.",
+        "anchor": "cmf-contraparte-central-consulta",
+        "sources": [
+          {
+            "name": "CMF — propuesta normativa",
+            "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115335%3ACMF-pone-en-consulta-publica-norma-que-establece-los-requisitos-para-el-reconocimiento-de-Entidades-de-Contraparte-Central-extranjeras"
+          },
+          {
+            "name": "CMF — calendario de consultas",
+            "url": "https://www.cmfchile.cl/cmf/normativa/Normativa-en-consulta/"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "Londres registra nuevas admisiones de productos cotizados",
+        "deck": "El aviso de negociación del 29 de diciembre incluye certificados vinculados a oro, plata y activos digitales, además de notas estructuradas.",
+        "development": "Un aviso de admisión a negociación de la Bolsa de Londres, difundido el 29 de diciembre mediante su servicio de información regulatoria, da cuenta de nuevos títulos que pueden ser negociados en esa plaza. El documento identifica, entre otros, ochenta mil unidades de un producto cotizado vinculado a Bitcoin de 21Shares y certificados ligados a metales preciosos de diferentes emisores.\n\nEl mismo aviso contiene instrumentos de deuda de entidades financieras con estructuras y vencimientos distintos. La inclusión de valores en una lista diaria de admisiones no equivale necesariamente a la creación de una nueva estrategia, ni permite deducir cuánto dinero ha ingresado netamente a cada exposición. Tampoco constituye una señal de dirección futura de precios.\n\nPara quienes siguen la evolución de los mercados, estas comunicaciones muestran la diversidad de mecanismos con que pueden obtenerse exposiciones a activos financieros y materias primas. Cada vehículo conserva condiciones diferentes de respaldo, liquidez, costos y riesgo de contraparte. La información de negociación y los documentos de cada serie son indispensables para distinguir una exposición directa, una obligación estructurada y un producto con multiplicadores de rendimiento.",
+        "anchor": "londres-admisiones-cotizados-diciembre",
+        "sources": [
+          {
+            "name": "Aviso RNS 7456I — London Stock Exchange",
+            "url": "https://www.lse.co.uk/rns/admission-to-trading-29122026-xsdbd4925n56a0d.html"
+          }
+        ]
+      }
+    ]
+  }
+}
