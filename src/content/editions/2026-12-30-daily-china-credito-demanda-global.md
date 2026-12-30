@@ -1,11 +1,11 @@
 ---
 title: "China refuerza el crédito interno mientras Estados Unidos mantiene el freno monetario"
 summary: "Pekín prolonga los subsidios al crédito y adelanta recursos para modernización y consumo. La actividad de servicios en Texas se desacelera, la Fed prepara sus actas y Argentina define nuevas vías de financiación."
-publishedAt: "2026-12-30T06:06:31-03:00"
+publishedAt: "2026-12-30T06:35:56-03:00"
 cutoffAt: "2026-12-30T06:06:31-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - economia-global
   - credito
