@@ -1,11 +1,11 @@
 ---
 title: "La curva estadounidense se empina y las tecnológicas pierden terreno"
 summary: "El martes Wall Street cerró a la baja mientras aumentaron las rentabilidades de los bonos largos. Asia ofrece señales mixtas el miércoles, el crudo cede y el dólar presiona al peso chileno."
-publishedAt: "2026-12-30T06:16:56-03:00"
+publishedAt: "2026-12-30T06:36:00-03:00"
 cutoffAt: "2026-12-30T06:16:56-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados
   - renta-fija
