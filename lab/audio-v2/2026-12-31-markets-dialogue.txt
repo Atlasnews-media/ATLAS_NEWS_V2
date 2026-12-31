@@ -1,0 +1,15 @@
+VOZ 1: En mercados, el cierre de dos mil veintiséis deja una imagen de contrastes. La bolsa chilena terminó su última sesión del año con avances, mientras los principales índices estadounidenses retrocedieron el miércoles.
+VOZ 2: ¿Significa que hoy, jueves, tenemos una nueva cotización de la bolsa chilena?
+VOZ 1: No. Hoy es feriado bancario en Chile. La última rueda fue el miércoles treinta de diciembre. En Estados Unidos todavía queda una sesión, por lo que debemos distinguir cuidadosamente los cierres confirmados de cualquier movimiento posterior.
+VOZ 2: ¿Y qué están mostrando las tasas de los bonos estadounidenses? A veces escuchamos que subieron, otras veces que bajaron.
+VOZ 1: La curva no se mueve en bloque. El Tesoro publica una referencia para cada plazo. El rendimiento de dos años bajó de cuatro coma ochenta y cinco a cuatro coma ochenta y tres por ciento. La referencia a diez años pasó de cinco coma cero siete a cinco coma cero seis. En cambio, la de treinta años subió una centésima hasta cinco coma cuarenta y siete.
+VOZ 2: ¿Por qué importa esa diferencia?
+VOZ 1: El financiamiento a corto y largo plazo responde a expectativas distintas. Las expectativas de tasas de política monetaria, el riesgo de inflación, la oferta de bonos y la incertidumbre de largo plazo pueden afectar en forma diferente cada vencimiento. En la última rueda, el diferencial de diez y dos años aumentó sólo un punto base.
+VOZ 2: Entonces no podemos decir simplemente que las acciones bajaron porque subieron todos los rendimientos.
+VOZ 1: Correcto. Los datos no sustentan esa generalización. El valor que se asigna a las empresas tecnológicas y el costo de capital futuro son otras consideraciones. La renta variable también responde a expectativas de ganancias y a cambios de apetito por riesgo.
+VOZ 2: ¿Qué pasó con el petróleo?
+VOZ 1: El miércoles conocimos las cifras oficiales de inventarios estadounidenses. Las existencias comerciales de crudo aumentaron casi cinco millones de barriles y llegaron aproximadamente a cuatrocientos veintiocho millones. El precio del petróleo cayó ese día. Sin embargo, al comenzar la sesión internacional del jueves se observó un rebote vinculado a nueva incertidumbre geopolítica.
+VOZ 2: ¿Cómo pueden coexistir inventarios más altos y una subida de precios?
+VOZ 1: El inventario describe cuánto petróleo había acumulado en un período anterior. El precio también incorpora expectativas de disponibilidad futura. Una interrupción esperada, o incluso cambios en la percepción de riesgo, pueden modificarlo rápidamente. No hay contradicción entre ambos hechos.
+VOZ 2: ¿Qué lectura dejas para quien sigue los mercados desde Chile?
+VOZ 1: Observar la moneda en que se mide el resultado de las inversiones. Un movimiento de una bolsa local puede verse diferente en dólares debido al tipo de cambio. Y respetar la fecha de cada dato: hoy no existe un nuevo cierre bursátil chileno. Habrá que esperar la próxima sesión para evaluar el comienzo de dos mil veintisiete.
