@@ -1,0 +1,107 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2026-12-31",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Corea del Sur rechaza la integración de Naver y Dunamu",
+        "deck": "El regulador de competencia descartó la adquisición de la operadora de Upbit por Naver Financial y advirtió riesgos para varios servicios digitales.",
+        "development": "La Comisión de Comercio Justo de Corea del Sur rechazó el 30 de diciembre el proyecto de adquisición de Dunamu por Naver Financial. La operación se había planteado mediante un intercambio de acciones y habría reunido bajo una misma propiedad a una plataforma financiera vinculada al principal buscador del país y a la empresa que administra Upbit. La decisión final se apartó de una recomendación anterior de autorización con condiciones.\n\nEl regulador sostuvo que los posibles efectos superaban el ámbito de la compraventa de activos digitales. También consideró el acceso a servicios de búsqueda, publicidad, pagos y futuras monedas digitales de valor estable. Las empresas habían ofrecido compromisos para reducir problemas de competencia, pero la autoridad consideró que no bastaban para controlar los riesgos.\n\nLa decisión muestra que las plataformas digitales pueden compartir usuarios, datos y redes comerciales incluso cuando sus productos no son sustitutos directos. Esa conexión es relevante al evaluar adquisiciones. El rechazo impide la concentración prevista, pero no elimina la posibilidad de cooperación comercial separada entre las compañías.",
+        "anchor": "corea-naver-dunamu-competencia",
+        "sources": [
+          {
+            "name": "Yonhap — decisión de la FTC",
+            "url": "https://en.yna.co.kr/view/AEN20261230003500320"
+          },
+          {
+            "name": "Reuters — resolución y respuesta empresarial",
+            "url": "https://www.reuters.com/legal/litigation/south-korea-blocks-navers-11-billion-takeover-crypto-exchange-operator-2026-12-30/"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "España anticipa una inflación anual de 3,5% en diciembre",
+        "deck": "La estimación preliminar baja medio punto frente a noviembre, con menor presión de combustibles y una inflación subyacente estable.",
+        "development": "El Instituto Nacional de Estadística español publicó el 30 de diciembre su estimación adelantada del índice de precios al consumidor. La variación anual se situaría en 3,5%, frente al 4% de noviembre. El dato aún es provisional y será reemplazado por la medición definitiva en enero, por lo que corresponde interpretarlo como una primera aproximación al cierre del año.\n\nLa reducción se explica en parte por la evolución de combustibles y lubricantes comparada con la misma época del año anterior. También influyó la menor velocidad de encarecimiento de los paquetes turísticos. No todos los precios muestran una mejora equivalente: dejando fuera la energía y los alimentos sin elaborar, la variación anual estimada permanece en 2,6%.\n\nLa composición del dato permite distinguir una moderación de ciertos componentes volátiles de un descenso más generalizado de la inflación. Para los hogares, una menor tasa anual no implica que el nivel absoluto de precios vuelva al de años anteriores. Las cifras definitivas y los indicadores comparables de otras economías europeas permitirán valorar la amplitud del proceso.",
+        "anchor": "espana-ipc-preliminar-diciembre",
+        "sources": [
+          {
+            "name": "INE España — avance IPC diciembre",
+            "url": "https://www.ine.es/dyngs/Prensa/es/adIPC1226.htm"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Bci Group avanza en la conformación de su equipo ejecutivo",
+        "deck": "La nueva matriz financiera prepara sus funciones de relaciones con inversionistas y gestión de capital durante el proceso de canje de acciones.",
+        "development": "Bci Group está definiendo las funciones de la futura estructura ejecutiva, según informó Diario Financiero la noche del 30 de diciembre, recogiendo antecedentes entregados por la propia entidad. A las responsabilidades financieras ya asignadas se suman áreas especializadas de relaciones con inversionistas y gestión de capital. El banco había comunicado previamente el cambio en su gerencia y el papel que tendría la matriz.\n\nEste proceso se desarrolla mientras está vigente la oferta pública mediante la cual los accionistas del banco pueden intercambiar sus acciones por títulos de Bci Group en proporción de uno a uno. La existencia de la oferta y sus condiciones no significa que la reorganización ya se haya completado. La empresa mantiene como objetivo estructurar la gestión de sus operaciones bancarias en distintas jurisdicciones.\n\nLa conformación de las áreas ejecutivas ayuda a entender la transición desde una organización bancaria hacia una matriz orientada a coordinar recursos e inversiones. Los efectos para accionistas dependen del resultado efectivo de la oferta, del gobierno de las filiales y del cumplimiento de las condiciones que establece el prospecto.",
+        "anchor": "bci-group-equipo-ejecutivo",
+        "sources": [
+          {
+            "name": "Diario Financiero — conformación del equipo",
+            "url": "https://www.df.cl/mercados/banca-fintech/bci-group-comienza-a-armar-el-equipo-que-acompanara-a-eugenio-von-chrismar"
+          },
+          {
+            "name": "Bci — hecho esencial sobre la OPA",
+            "url": "https://cdn3.bci.cl/uploads/cc12a2ef-5aa0-421f-97e0-9141d39278d1/original/Hecho_Esencial_-_15_de_Diciembre_2026.pdf"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "SAG inicia una campaña fitosanitaria en Curicó",
+        "deck": "La detección de ejemplares de mosca de la fruta motivó vigilancia reforzada y restricciones a movimientos de productos en zonas delimitadas.",
+        "development": "El Servicio Agrícola y Ganadero anunció una campaña de erradicación de mosca de la fruta en Curicó después de identificar cinco ejemplares de la especie en el área urbana. El despliegue comenzó el 29 de diciembre e incluye coordinación con autoridades locales y productores de la región del Maule. La vigilancia abarca el entorno inmediato y partes de comunas cercanas.\n\nLa intervención considera una zona reglamentada de siete coma dos kilómetros de radio. Dentro de dicha área se intensifica el monitoreo y se establecen controles al movimiento de fruta para evitar el traslado de la plaga. El servicio explicó que el insecto no representa un peligro para las personas o animales; el problema está relacionado con la producción y las exigencias sanitarias de destinos comerciales.\n\nLa gestión fitosanitaria es una condición relevante para la continuidad exportadora de productos frescos. Una detección localizada no equivale por sí sola a la suspensión de todas las exportaciones regionales. El avance de la campaña y las condiciones aplicadas a productores dentro de las áreas reglamentadas determinarán sus consecuencias económicas.",
+        "anchor": "sag-curico-campana-fitosanitaria",
+        "sources": [
+          {
+            "name": "SAG — inicio de campaña",
+            "url": "https://www.sag.gob.cl/noticias/sag-inicio-campana-de-erradicacion-de-mosca-de-la-fruta-en-curico"
+          },
+          {
+            "name": "SAG — resoluciones vigentes",
+            "url": "https://www.sag.gob.cl/ambitos-de-accion/mosca-de-la-fruta/normativas"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Socovesa completa gran parte de su colocación preferente",
+        "deck": "La inmobiliaria informó el resultado de la primera etapa de su aumento de capital y prepara la subasta del saldo no suscrito.",
+        "development": "La primera fase de la ampliación de capital de Empresas Socovesa terminó el 29 de diciembre con la suscripción de aproximadamente 214,8 millones de acciones de las 225 millones ofrecidas. Diario Financiero informó el resultado al día siguiente a partir del hecho esencial presentado ante la Comisión para el Mercado Financiero. La mayor parte de la colocación prevista logró materializarse y quedó pendiente un remanente.\n\nEn octubre, la junta de accionistas había autorizado una ampliación de patrimonio que busca aportar recursos al plan de desarrollo de la inmobiliaria. La decisión no corresponde a una nueva emisión completamente distinta: el resultado de diciembre informa cuánto se avanzó en la colocación previamente aprobada. El directorio prevé ofrecer el saldo restante a través de una subasta bursátil.\n\nLa suscripción de capital permite distinguir la disponibilidad de financiación patrimonial del acceso a nuevos préstamos. Para una empresa en un sector intensivo en inversiones, esa diferencia puede alterar sus necesidades de endeudamiento y el calendario de obras. Los resultados económicos del plan dependerán de la ejecución posterior y de la demanda efectiva por proyectos.",
+        "anchor": "socovesa-colocacion-preferente",
+        "sources": [
+          {
+            "name": "Diario Financiero — resultado de la colocación",
+            "url": "https://www.df.cl/mercados/bolsa-monedas/socovesa-recauda-mas-de-30-mil-millones-en-su-aumento-de-capital-y"
+          },
+          {
+            "name": "Socovesa — acuerdo de accionistas",
+            "url": "https://www.empresassocovesa.cl/inversionistas/noticias/n/?t=accionistas-de-socovesa-aprueban-aumento-de-capital-por-32800-millones"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "El crédito a empresas de la eurozona acelera en noviembre",
+        "deck": "Los préstamos empresariales crecen 4,8% anual mientras el financiamiento a hogares pierde una décima y el agregado monetario amplio se modera.",
+        "development": "El Banco Central Europeo difundió el 30 de diciembre sus estadísticas monetarias correspondientes a noviembre. La variación anual del saldo ajustado de préstamos a sociedades no financieras aumentó de 4,5% a 4,8%. En contraste, el ritmo anual de los préstamos a hogares disminuyó levemente, desde 3,1% hasta 3%. El crédito ajustado al sector privado en conjunto mantuvo un crecimiento de 4,3%.\n\nLa evolución del dinero en circulación y de los instrumentos financieros que integran el agregado monetario amplio también mostró cierta moderación. La tasa de expansión de M3 bajó de 3,6% en octubre a 2,9% en noviembre. La diferencia entre los componentes indica que un mismo entorno financiero puede producir respuestas dispares según quién demanda fondos y qué instrumentos utiliza.\n\nEstas estadísticas no miden exclusivamente las nuevas operaciones concedidas durante noviembre, sino la evolución de saldos de crédito ajustados. Por ello, una aceleración del saldo empresarial no permite concluir automáticamente que todos los bancos flexibilizaron sus condiciones de concesión. Será importante observar los tipos aplicados a nuevos préstamos y las próximas encuestas de crédito.",
+        "anchor": "eurozona-credito-empresarial-noviembre",
+        "sources": [
+          {
+            "name": "BCE — estadísticas monetarias de noviembre",
+            "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2611~4939064c48.en.html"
+          }
+        ]
+      }
+    ]
+  }
+}
