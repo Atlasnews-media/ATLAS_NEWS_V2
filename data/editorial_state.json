@@ -17,12 +17,12 @@
       "topic": "Empleo de Estados Unidos y Reserva Federal",
       "thesis": "La resiliencia de la actividad y la persistencia de la inflación subyacente mantienen a la Fed en una senda restrictiva: el alza de diciembre se concretó y la mediana de tasas para 2027 aumenta, aunque el recorrido efectivo depende de la desinflación y el empleo.",
       "status": "confirmed",
-      "last_evidence": "El 9 de diciembre la Fed elevó por unanimidad 25 puntos base el rango a 4,00%-4,25%; la mediana de tasa de fin de 2027 subió de 4,1% a 4,6%, la de PCE subyacente de 2,5% a 2,7% y la de crecimiento real de 2,4% a 2,5%.",
-      "effect": "Confirma la materialización del alza anticipada y desplaza el riesgo hacia una restricción prolongada durante 2027; las proyecciones no constituyen decisiones futuras.",
+      "last_evidence": "Las actas del 8–9 de diciembre, difundidas el 30, registran que casi todos los participantes estimaron probables nuevas alzas bajo sus escenarios centrales. Persisten inquietudes por costos energéticos, aranceles y demanda de los centros de datos.",
+      "effect": "Confirma la trayectoria restrictiva prevista en diciembre y aporta evidencia de la amplitud de las presiones de precios; no implica una decisión de subir en enero.",
       "base_scenario": "La Fed mantiene una política restrictiva durante 2027 y contempla alzas adicionales si la inflación subyacente permanece por encima de la meta y la actividad sigue firme; el ritmo puede moderarse ante deterioro laboral o desinflación sostenida.",
       "invalidate_if": "Una caída sostenida de la inflación subyacente y las expectativas, junto con deterioro material del empleo, debilitaría la senda restrictiva; persistencia o reaceleración de precios y demanda la reforzarían.",
       "watch": "PCE subyacente, IPC, inflación de servicios y vivienda, expectativas, salarios, nóminas, comunicación de la Fed y próximas decisiones de 2027.",
-      "last_publication": "/ediciones/2026-12-10-daily-bancos-centrales-endurecen-2027/"
+      "last_publication": "/ediciones/2026-12-31-daily-barreras-comerciales-industria/"
     },
     {
       "id": "ai-monetization-selectivity",
@@ -101,12 +101,12 @@
       "topic": "Comercio industrial entre China y la Unión Europea",
       "thesis": "La debilidad de la demanda interna china y el auge mundial de la IA están ampliando su superávit exportador, lo que convierte los controles tecnológicos y la diversificación europea en una respuesta estructural a la concentración industrial, no sólo en episodios arancelarios.",
       "status": "confirmed",
-      "last_evidence": "El 27 de diciembre, Trump anunció que permitiría avanzar sin firma el proyecto aprobado por el Congreso para restringir el acceso chino a chips avanzados; el 28 de diciembre la cancillería china advirtió que respondería si se aplica. La entrada en vigor y las contramedidas no estaban confirmadas al cierre. El Ministerio de Finanzas chino anticipó el 25 de diciembre más gasto público en 2027, con transferencias locales y prioridad en la eficacia del gasto.",
-      "effect": "Confirma que aliviar fricciones arancelarias no elimina las restricciones tecnológicas. La aprobación legislativa eleva la incertidumbre regulatoria para cadenas de equipos y semiconductores; el anuncio fiscal chino abre un posible apoyo a demanda interna que aún requiere ejecución.",
+      "last_evidence": "El PMI manufacturero oficial de diciembre, publicado el 31, aumentó de 49,4 a 49,5; producción 51,2 y pedidos nuevos 49,3, desde 49,4. El estímulo de demanda anunciado por Pekín aún debe traducirse en pedidos efectivos.",
+      "effect": "Confirma el desequilibrio entre capacidad productiva y demanda; la recuperación parcial de producción no acredita una normalización del consumo ni una reducción del superávit exterior.",
       "base_scenario": "Estados Unidos y China extienden o renegocian la tregua para evitar una ruptura abrupta, pero mantienen restricciones tecnológicas; la UE financia diversificación y acelera defensas, mientras China sigue dependiendo del exterior hasta que consumo y propiedad absorban una mayor parte de su producción.",
       "invalidate_if": "Una recuperación sostenida del consumo chino que reduzca el superávit, junto con acceso tecnológico estable y diversificación europea sin nuevas barreras, debilitaría la tesis; más aranceles, controles, represalias con minerales críticos o desvío de exportaciones la reforzarían.",
       "watch": "Cumbre Xi-Trump, vencimiento de la tregua el 10 de enero, exportaciones e importaciones chinas, consumo y ventas de vehículos, controles de chips y equipos, respuesta sobre tierras raras, adopción de DiversifyEU y nuevas investigaciones comerciales.; entrada en vigor e implementación de controles estadounidenses y medidas chinas efectivamente adoptadas; ejecución presupuestaria de 2027.",
-      "last_publication": "/ediciones/2026-12-28-daily-fragmentacion-tecnologica-comercio/"
+      "last_publication": "/ediciones/2026-12-31-daily-barreras-comerciales-industria/"
     },
     {
       "id": "developing-country-crisis-finance",
@@ -203,6 +203,18 @@
       "invalidate_if": "Una normalización sostenida de emisiones, recuperación de ingresos inmobiliarios y pago puntual sin apoyo extraordinario debilitarían la tesis; más cancelaciones, pérdidas para acreedores, rescates amplios o tensión en proveedores y bancos la reforzarían.",
       "watch": "Vencimientos de Huafa, emisiones canceladas y reabiertas, costos de financiamiento de vehículos locales, extensiones bancarias, productos fiduciarios, apoyo de Zhuhai y Beijing, ejecución del canje por 10 billones de yuanes, ventas de terrenos e inversión en infraestructura.",
       "last_publication": "/ediciones/2026-12-09-daily-china-deuda-local-garantias/"
+    },
+    {
+      "id": "copper-refining-trade-barriers",
+      "topic": "Cobre refinado y fragmentación comercial",
+      "thesis": "La política industrial estadounidense puede segmentar el acceso al cobre refinado y diferenciar costos regionales antes de que la capacidad doméstica se expanda.",
+      "status": "new",
+      "last_evidence": "La proclamación del 30 de diciembre establece un arancel adicional sobre partidas de cobre refinado de 15% desde el 1 de enero de 2027 y de 30% desde 2028, con posibilidad de modificaciones y negociaciones comerciales.",
+      "effect": "La clasificación aduanera, las preferencias específicas y la reorientación de flujos adquieren relevancia para fabricantes y exportadores; no se puede extrapolar una prima regional al precio mundial.",
+      "base_scenario": "El arancel modifica inicialmente condiciones de importación mientras productores y compradores ajustan contratos y se evalúan proyectos de refinación.",
+      "invalidate_if": "Una suspensión amplia del arancel, acuerdos que neutralicen las diferencias por origen o aumento rápido y verificable de capacidad estadounidense debilitarían el efecto de segmentación.",
+      "watch": "Federal Register, clasificación HTSUS, acuerdos comerciales, capacidad de refinación, volúmenes y primas regionales del cobre.",
+      "last_publication": "/ediciones/2026-12-31-daily-barreras-comerciales-industria/"
     }
   ]
 }
