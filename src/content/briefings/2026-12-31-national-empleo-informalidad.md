@@ -1,11 +1,11 @@
 ---
 title: "El empleo chileno crece menos que la fuerza de trabajo y aumenta la desocupación"
 summary: "El informe del INE del 30 de diciembre sitúa el desempleo en 9,7% para septiembre-noviembre. Una nueva metodología de informalidad modifica la medición, pero no equivale a una mejora inmediata del empleo."
-publishedAt: "2026-12-31T06:10:51-03:00"
+publishedAt: "2026-12-31T06:30:16-03:00"
 cutoffAt: "2026-12-31T06:10:51-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - empleo

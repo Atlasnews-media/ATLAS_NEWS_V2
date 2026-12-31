@@ -1,11 +1,11 @@
 ---
 title: "La última rueda chilena contrasta con las caídas de Wall Street y el petróleo vuelve a oscilar"
 summary: "El cierre del 30 de diciembre mostró retrocesos en las bolsas estadounidenses y avances en Chile y Europa. La curva de bonos se movió de manera desigual y las cifras oficiales de inventarios aportan contexto al precio del crudo."
-publishedAt: "2026-12-31T06:11:58-03:00"
+publishedAt: "2026-12-31T06:30:16-03:00"
 cutoffAt: "2026-12-31T06:11:58-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-variable
   - bonos

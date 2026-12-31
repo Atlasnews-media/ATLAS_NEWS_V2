@@ -1,11 +1,11 @@
 ---
 title: "El comercio mundial cierra 2026 con nuevas barreras y demanda industrial desigual"
 summary: "Estados Unidos aplicará aranceles al cobre refinado, China muestra una recuperación industrial incompleta y Brasil busca una respuesta a las restricciones europeas. Las actas de la Fed refuerzan la cautela monetaria."
-publishedAt: "2026-12-31T06:00:15-03:00"
+publishedAt: "2026-12-31T06:30:16-03:00"
 cutoffAt: "2026-12-31T06:00:15-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - comercio-internacional
   - cobre
