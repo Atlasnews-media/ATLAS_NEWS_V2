@@ -15,7 +15,7 @@ sources:
   - name: "Ministerio de Comercio, Industria y Recursos de Corea del Sur — comercio exterior"
     url: "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172611/view?mno=&pageIndex=1"
   - name: "Comunicado oficial surcoreano — resultados anuales y mensuales"
-    url: "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796295&pWiseMinistry=ministryNews&repCode=A00015&repCodeType=%EC%A0%95%EB%B6%80%EB%B6%80%EC%B2%98"
+    url: "https://www.korea.kr/news/policyNewsView.do?newsId=148979168"
   - name: "Reuters — exportaciones de Corea del Sur"
     url: "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/"
   - name: "Reuters — aranceles estadounidenses a vehículos canadienses"
