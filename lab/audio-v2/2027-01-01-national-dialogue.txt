@@ -1,0 +1,17 @@
+VOZ 1: Buenos días. En la primera edición del año queremos entender el contraste que dejaron los indicadores sectoriales conocidos ayer: la industria chilena perdió actividad, mientras el comercio registró un avance.
+VOZ 2: ¿Eso significa que la economía se contrajo, o que simplemente está creciendo de manera distinta entre sectores?
+VOZ 1: Todavía no tenemos el dato agregado de noviembre. Lo que sí sabemos es que el índice de producción industrial cayó dos coma uno por ciento respecto del mismo mes del año anterior. Y la debilidad no estuvo limitada a una única actividad.
+VOZ 2: ¿Dónde se observa esa debilidad?
+VOZ 1: La producción minera disminuyó tres por ciento. También hubo descensos en la manufactura y en el conjunto de electricidad, gas y agua. En minería, se observó una menor extracción y procesamiento de cobre. Esto importa porque la producción física no se mueve necesariamente al mismo ritmo que los precios internacionales.
+VOZ 2: Es decir, incluso si el precio del cobre acompaña, no podemos asumir que la extracción aumentó.
+VOZ 1: Exactamente. Un precio favorable puede mejorar las condiciones de los productores, pero si se extrae o procesa menos metal, el aporte de la actividad productiva puede disminuir. Por eso tenemos que mirar ambas dimensiones por separado.
+VOZ 2: ¿Y el comercio? ¿Hay alguna señal de recuperación más clara?
+VOZ 1: El índice comercial, medido a precios constantes, aumentó uno coma nueve por ciento en doce meses. El segmento minorista que excluye vehículos creció tres coma ocho por ciento. En cambio, el mayorista sin vehículos cayó cero coma seis por ciento y las ventas de supermercados apenas avanzaron cero coma uno.
+VOZ 2: Parece entonces que hay hogares comprando, pero no todos los canales tienen el mismo impulso.
+VOZ 1: Esa es una lectura razonable, aunque no podemos afirmar cuánto del movimiento responde a cambios permanentes de consumo. Los resultados muestran heterogeneidad, y eso nos invita a mirar la composición en vez de quedarnos sólo con la cifra principal.
+VOZ 2: También se informó crecimiento en transporte y comunicaciones. ¿Es comparable directamente?
+VOZ 1: Hay una diferencia fundamental. Las ventas de transporte aumentaron nueve coma ocho por ciento, y las de información y comunicaciones ocho por ciento, pero están medidas a precios corrientes. Eso significa que incorporan tanto cantidades como precios. No debemos confundir mayor facturación con un incremento igual de los volúmenes de servicios.
+VOZ 2: Entonces, ¿qué dato debemos esperar para tener una mejor fotografía de la actividad?
+VOZ 1: El Banco Central tiene previsto publicar el Imacec de noviembre el cuatro de enero. Nos permitirá considerar el conjunto de actividades con las ponderaciones correspondientes. No podemos sumar directamente las variaciones de la industria, el comercio y los servicios porque son índices distintos.
+VOZ 2: La conclusión es esperar una medición agregada, sin ignorar las diferencias entre sectores.
+VOZ 1: Así es. La lectura de hoy es que las señales de cierre de año son mixtas. La recuperación deberá demostrar que también alcanza la producción, la inversión y el empleo.

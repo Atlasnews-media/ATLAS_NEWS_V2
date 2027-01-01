@@ -1,0 +1,115 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2027-01-01",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "Snap acuerda nuevas protecciones para menores de edad",
+        "deck": "El acuerdo con autoridades estadounidenses contempla pagos escalonados y cambios en el diseño de Snapchat, sujetos a condiciones de ejecución.",
+        "development": "Snap comunicó a la Comisión de Bolsa y Valores de Estados Unidos el 30 de diciembre que alcanzó un acuerdo con 38 fiscales generales para resolver reclamaciones relacionadas con el uso de Snapchat por menores. La compañía calcula obligaciones por unos US$350 millones incluyendo el acuerdo judicial separado de Nevada, y un máximo potencial de US$500 millones si se integran todas las jurisdicciones habilitadas. El acuerdo no constituye una admisión de responsabilidad.\n\nLas medidas abarcan mecanismos de verificación de edad, mayor participación de los padres y controles sobre el tiempo de uso y el acceso nocturno. Se contemplan pagos distribuidos durante ocho años y una implementación gradual a partir de la entrada en vigor prevista para febrero de 2027. Determinados acuerdos requieren aprobación judicial.\n\nLa relevancia para el sector tecnológico va más allá del desembolso. Cambiar el diseño de una aplicación puede modificar la relación entre usuarios, anunciantes y mecanismos de recomendación. El seguimiento deberá centrarse en la aplicación efectiva de las obligaciones y las verificaciones independientes, no en asumir que el anuncio por sí solo elimina los riesgos.",
+        "anchor": "snap-acuerdo-proteccion-menores",
+        "sources": [
+          {
+            "name": "SEC — declaración de Snap, 30 diciembre",
+            "url": "https://www.sec.gov/Archives/edgar/data/1564408/000119312526514090/d194242d8k.htm"
+          },
+          {
+            "name": "Fiscalía de Connecticut — acuerdo",
+            "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-national-settlement-with-snapchat"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "La ONU aprueba un presupuesto ordinario menor para 2027",
+        "deck": "La Asamblea General acordó recursos por US$3.390 millones para el nuevo ejercicio, en un contexto de restricciones financieras.",
+        "development": "La Asamblea General de Naciones Unidas aprobó el 30 de diciembre los recursos con los que financiará su actividad ordinaria durante 2027. La decisión, comunicada por la organización el día siguiente, establece un presupuesto de aproximadamente US$3.390 millones, frente a US$3.450 millones del ejercicio anterior. El acuerdo se alcanzó después de la revisión de las propuestas administrativas y presupuestarias por los Estados miembros.\n\nLa asignación cubre tareas ordinarias como asuntos políticos, cooperación internacional, derechos humanos y funcionamiento de la organización. Las operaciones de mantenimiento de la paz cuentan con un presupuesto separado que se administra con un calendario financiero distinto. Por lo tanto, no corresponde interpretar la cifra aprobada como el total de los recursos de todo el sistema de Naciones Unidas.\n\nEl presupuesto autorizado tampoco equivale automáticamente a dinero disponible en caja. La continuidad de las actividades depende de cuánto y cuándo se materialicen las contribuciones de los miembros. La reducción nominal respecto del año anterior introduce una exigencia adicional de priorización, cuyos efectos concretos deberán evaluarse conforme a la ejecución presupuestaria durante 2027.",
+        "anchor": "onu-presupuesto-ordinario-2027",
+        "sources": [
+          {
+            "name": "Naciones Unidas — aprobación del presupuesto",
+            "url": "https://www.un.org/en/general-assembly-adopts-trimmed-339-billion-budget-2027"
+          },
+          {
+            "name": "Bernama — confirmación de la decisión",
+            "url": "https://www.bernama.com/en/news.php?id=2653683"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Itaú Chile inicia una nueva estructura de banca minorista",
+        "deck": "La salida de su gerente histórico da paso, desde enero, a dos áreas ejecutivas diferenciadas para personas y empresas.",
+        "development": "Banco Itaú Chile comienza el año con una reorganización de su área minorista, cuyo calendario fue confirmado en diciembre por la entidad a Diario Financiero. Julián Acuña dejó programada su salida el 31 de diciembre, después de una década al frente de ese negocio. Desde enero, Javier Méndez asumirá la responsabilidad corporativa del segmento de personas y Mauricio Araya mantendrá la conducción de banca empresas, ahora como área independiente.\n\nEl cambio representa una redistribución de responsabilidades dentro de la estructura ejecutiva, no una fusión de instituciones ni una venta de activos. La entidad señaló que busca especializar su atención por segmento y profundizar su evolución digital. Con ello, los equipos de ambos negocios tendrán una línea diferenciada para desarrollar sus servicios.\n\nPara evaluar la reorganización será relevante observar decisiones concretas sobre productos, canales de atención y calidad de servicio. La modificación del organigrama, por sí sola, no demuestra un aumento inmediato de las utilidades ni de la participación de mercado. Los resultados posteriores permitirán distinguir las expectativas de la implementación efectiva.",
+        "anchor": "itau-reorganizacion-personas-empresas",
+        "sources": [
+          {
+            "name": "Diario Financiero — calendario de la banca",
+            "url": "https://www.df.cl/mercados/banca-fintech/el-calendario-de-la-banca-chilena-en-2027-los-nuevos-ceo-que-debutan-y-los"
+          },
+          {
+            "name": "Diario Financiero — confirmación previa del banco",
+            "url": "https://www.df.cl/mercados/banca-fintech/historico-ejecutivo-de-itau-chile-dejara-la-compania-y-el-banco-reordena"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Chile amplía el plazo de exención de contribuciones",
+        "deck": "El nuevo plazo para solicitar el beneficio de vivienda principal de personas mayores se extiende hasta junio de 2027.",
+        "development": "La Delegación Presidencial Regional de Coquimbo informó el 30 de diciembre que las modificaciones incluidas en la Ley de Reajuste 21.866 amplían el plazo para acceder a la exención de contribuciones de la residencia principal. Quienes cumplan las condiciones tienen hasta el 30 de junio de 2027 para presentar la declaración correspondiente, manteniendo el beneficio para ese ejercicio. La ampliación incluye a personas que alcancen los 65 años durante 2027.\n\nLa medida no se extiende automáticamente a todas las propiedades del solicitante. Se refiere a la vivienda principal y requiere cumplir las condiciones legales, entre ellas la regularización de obligaciones correspondientes a esa propiedad. Los derechos municipales de aseo continúan aplicándose. La autoridad indica que los pagos de contribuciones de 2027 efectuados por beneficiarios que soliciten oportunamente la exención podrán ser restituidos.\n\nLa extensión modifica una fecha que originalmente vencía al finalizar diciembre. Su efecto económico dependerá de la cantidad de hogares que acrediten los requisitos y de la aplicación administrativa del beneficio. Conviene distinguir esta exención del mecanismo previo de rebaja para personas mayores, que tiene reglas diferentes.",
+        "anchor": "chile-contribuciones-plazo-junio",
+        "sources": [
+          {
+            "name": "Delegación de Coquimbo — ampliación del plazo",
+            "url": "https://dprcoquimbo.dpr.gob.cl/2026/12/30/gobierno-amplia-hasta-el-30-de-junio-de-2027-el-plazo-para-acceder-a-la-exencion-del-pago-de-contribuciones-para-adultos-mayores/"
+          },
+          {
+            "name": "Gobierno de Chile — nuevo plazo",
+            "url": "https://www.gob.cl/noticias/chao-contribuciones-extienden-hasta-el-30-de-junio-de-2027-el-pl/"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Chile fija las reglas de transición a fondos generacionales",
+        "deck": "La Superintendencia de Pensiones publicó la norma que regula el traslado de las cuentas desde los multifondos en abril de 2027.",
+        "development": "La Superintendencia de Pensiones informó el 31 de diciembre la emisión de la Norma de Carácter General 383, aprobada el día anterior. La regulación establece los procedimientos para que las administradoras sustituyan el esquema de cinco multifondos por diez fondos generacionales a partir del 1 de abril de 2027. El grupo correspondiente a las cotizaciones obligatorias se determinará según la edad al cierre de 2026, con las excepciones reguladas.\n\nLa migración utilizará los saldos valorizados al término del 31 de marzo y no contempla cobros para los afiliados. Las cuentas voluntarias mantienen alternativas de elección diferentes de las obligatorias. La nueva norma exige revisar los datos de nacimiento, informar a los titulares y conciliar los montos de cierre y apertura mediante auditoría externa.\n\nDesde la perspectiva del mercado de capitales, la transición cambia la organización de los recursos previsionales y sus horizontes de inversión. No significa que deba liquidarse de manera inmediata toda la cartera de los fondos actuales: existe un régimen especial para las transferencias. El efecto sobre los activos dependerá de los ajustes efectivos de las carteras y su calendario.",
+        "anchor": "chile-fondos-generacionales-migracion",
+        "sources": [
+          {
+            "name": "Superintendencia de Pensiones — NCG 383",
+            "url": "https://spensiones.cl/portal/institucional/594/w3-article-17319.html"
+          },
+          {
+            "name": "Superintendencia de Pensiones — régimen de inversión",
+            "url": "https://www.spensiones.cl/portal/institucional/594/w3-article-17131.html"
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "China aprueba una ley marco para su sistema financiero",
+        "deck": "El Parlamento adoptó nuevas reglas de supervisión financiera y cambios en la legislación bancaria, con entrada en vigor en abril.",
+        "development": "El comité permanente de la Asamblea Popular Nacional de China aprobó el jueves 31 de diciembre una ley general para el sector financiero. La decisión fue acompañada por cambios a la legislación sobre supervisión bancaria y al marco jurídico del banco central. Las autoridades publicaron la promulgación y fijaron el 1 de abril de 2027 como fecha de entrada en vigor de la ley financiera.\n\nLa regulación establece un marco común para actividades que tradicionalmente se han analizado bajo normas sectoriales separadas. Reuters destacó que su aprobación se produce mientras las autoridades intentan abordar dificultades de financiación de gobiernos locales y riesgos en intermediarios no bancarios. El alcance operativo de cada disposición dependerá de las reglas de aplicación y de las decisiones de los organismos correspondientes.\n\nPara las entidades financieras y sus contrapartes internacionales, la nueva legislación vuelve importante distinguir las obligaciones vigentes de las que comenzarán a regir en abril. La adopción de una ley no resuelve por sí sola la solvencia de las instituciones ni determina cómo reaccionarán los precios de sus activos. El seguimiento debe considerar la implementación regulatoria y los mecanismos concretos de gestión de riesgos.",
+        "anchor": "china-ley-financiera-abril",
+        "sources": [
+          {
+            "name": "Gobierno de China — aprobación legislativa",
+            "url": "https://english.www.gov.cn/news/202612/31/content_WS6b3668d7c6d00ca5f9a0f322.html"
+          },
+          {
+            "name": "Reuters — alcance del nuevo marco",
+            "url": "https://www.reuters.com/world/china-passes-financial-sector-law-tighten-oversight-protect-investors-2026-12-31/"
+          }
+        ]
+      }
+    ]
+  }
+}
