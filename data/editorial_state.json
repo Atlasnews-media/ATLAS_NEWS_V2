@@ -29,12 +29,12 @@
       "topic": "Inteligencia artificial y selectividad bursátil",
       "thesis": "La inversión en inteligencia artificial sostiene producción y comercio, especialmente en Asia, pero su concentración empresarial, financiamiento circular y exposición a restricciones comerciales y regulatorias aumentan la fragilidad del crecimiento antes de que la productividad final quede plenamente demostrada.",
       "status": "confirmed",
-      "last_evidence": "El 28 de diciembre China informó ganancias industriales de enero a noviembre 14,8% superiores: electrónica +103,1%, automoción -28,5%. El 29 de diciembre Reuters publicó un sondeo de exportaciones surcoreanas de diciembre de +87,9% anual, todavía no oficial. India comunicó una moderación industrial en noviembre y Filipinas una reducción mensual del comercio ajustado.",
-      "effect": "La evidencia sectorial confirma la dispersión del crecimiento: el impulso electrónico no se extiende uniformemente al resto de la manufactura ni garantiza una recuperación general de la demanda. El sondeo surcoreano es una expectativa y requiere confirmación oficial.",
+      "last_evidence": "El 1 de enero Corea del Sur informó exportaciones de diciembre por US$141.300 millones (+103,3% anual), frente al sondeo previo de +87,9%; semiconductores US$74.450 millones (+258,5%) y otros bienes +37%. La inversión en infraestructura de IA y los envíos concentrados al cierre anual explican parte del resultado.",
+      "effect": "La cifra oficial supera la expectativa del 29 de diciembre y confirma la demanda tecnológica concentrada, aunque los envíos de fin de año y las variaciones de valor impiden extrapolar el ritmo a producción física o a 2027.",
       "base_scenario": "La inversión en IA continúa sosteniendo crecimiento, exportaciones y capacidad industrial durante 2027, con acceso selectivo a capital; la productividad se amplía gradualmente, mientras proyectos dependientes de deuda o contratos circulares enfrentan mayor escrutinio.",
       "invalidate_if": "Una caída sostenida de inversión, pedidos e ingresos o una ruptura del financiamiento circular debilitarían el soporte al crecimiento; productividad verificable, ampliación sectorial y caja suficiente confirmarían un ciclo más durable.",
       "watch": "Gasto de capital en centros de datos, pedidos de chips y servidores, energía, productividad, ingresos y caja, crédito privado, CDS y spreads, relaciones circulares entre proveedores y clientes, regulación y comercio asiático. Confirmación y duración de suspensiones de envíos autorizados.",
-      "last_publication": "/ediciones/2026-12-29-daily-industria-global-crecimiento-desigual/"
+      "last_publication": "/ediciones/2027-01-01-daily-corea-exportaciones-record/"
     },
     {
       "id": "chile-inflation-activity-rates",
