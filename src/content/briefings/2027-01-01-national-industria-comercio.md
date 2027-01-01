@@ -1,11 +1,11 @@
 ---
 title: "La industria chilena retrocede mientras el comercio crece antes del cierre de 2026"
 summary: "El INE informó una caída anual de 2,1% de la producción industrial en noviembre, con retrocesos en minería, manufactura y suministros. El comercio real avanzó 1,9%, con mayor dinamismo minorista."
-publishedAt: "2027-01-01T06:11:02-03:00"
+publishedAt: "2027-01-01T06:30:42-03:00"
 cutoffAt: "2027-01-01T06:11:02-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - actividad

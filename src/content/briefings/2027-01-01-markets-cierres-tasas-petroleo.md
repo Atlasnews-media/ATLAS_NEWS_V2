@@ -1,11 +1,11 @@
 ---
 title: "Wall Street cierra 2026 con pérdidas y el petróleo y las tasas vuelven a subir"
 summary: "La última rueda estadounidense combinó retrocesos bursátiles, un repunte fuerte del crudo y mayor rendimiento de los bonos del Tesoro. Chile y Estados Unidos tienen mercados cerrados este viernes."
-publishedAt: "2027-01-01T06:11:50-03:00"
+publishedAt: "2027-01-01T06:30:42-03:00"
 cutoffAt: "2027-01-01T06:11:50-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - renta-variable
   - renta-fija

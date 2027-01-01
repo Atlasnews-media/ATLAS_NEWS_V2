@@ -1,11 +1,11 @@
 ---
 title: "Corea del Sur abre 2027 con exportaciones récord y una economía mundial más fragmentada"
 summary: "Las exportaciones surcoreanas crecieron 103,3% en diciembre, por encima de lo esperado. El auge de los semiconductores convive con nuevas barreras comerciales y cambios regulatorios en Europa y América."
-publishedAt: "2027-01-01T06:00:47-03:00"
+publishedAt: "2027-01-01T06:30:42-03:00"
 cutoffAt: "2027-01-01T06:00:47-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - economia-global
   - comercio-internacional
