@@ -1,11 +1,11 @@
 ---
 title: "Europa y el sudeste asiático abren nuevos corredores comerciales en 2027"
 summary: "Los acuerdos de Indonesia con la UE y de Tailandia con EFTA comienzan a aplicarse. China reajusta su referencia cambiaria y Europa completa otra etapa del desacople energético."
-publishedAt: "2027-01-02T06:04:08-03:00"
+publishedAt: "2027-01-02T06:32:46-03:00"
 cutoffAt: "2027-01-02T06:04:08-03:00"
 type: "daily"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - comercio-internacional
   - asia

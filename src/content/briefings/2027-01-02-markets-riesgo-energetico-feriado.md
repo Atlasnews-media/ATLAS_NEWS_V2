@@ -1,11 +1,11 @@
 ---
 title: "El riesgo energético vuelve a marcar precios mientras las bolsas permanecen cerradas"
 summary: "Las cotizaciones de activos digitales retrocedieron y derivados petroleros negociados fuera de mercados convencionales subieron tras una nueva escalada en Medio Oriente."
-publishedAt: "2027-01-02T06:13:49-03:00"
+publishedAt: "2027-01-02T06:32:46-03:00"
 cutoffAt: "2027-01-02T06:13:49-03:00"
 section: "markets"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - mercados-globales
   - energia

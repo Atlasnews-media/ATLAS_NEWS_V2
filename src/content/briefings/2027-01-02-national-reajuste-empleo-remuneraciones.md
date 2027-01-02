@@ -1,11 +1,11 @@
 ---
 title: "Chile reajusta las referencias de empleo y remuneraciones al comenzar enero"
 summary: "El subsidio unificado de empleo actualiza su base de cálculo en 4,8% para nuevas solicitudes. El salario mínimo tiene una fórmula y calendario distintos, relevantes para hogares y empresas."
-publishedAt: "2027-01-02T06:12:56-03:00"
+publishedAt: "2027-01-02T06:32:46-03:00"
 cutoffAt: "2027-01-02T06:12:56-03:00"
 section: "national"
 editionSlot: "morning"
-status: "draft"
+status: "published"
 tags:
   - chile
   - empleo
