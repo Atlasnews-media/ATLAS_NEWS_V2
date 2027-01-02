@@ -1,0 +1,115 @@
+{
+  "contract": "atlas-senales-del-dia-v1",
+  "date": "2027-01-02",
+  "status": "READY",
+  "senalesDelDia": {
+    "internacional": [
+      {
+        "slot": "technology",
+        "headline": "EE.UU. refuerza los controles de exportación de chips de IA",
+        "deck": "El paquete aprobado por el Congreso adquirió fuerza legal sin firma presidencial; la ejecución requerirá supervisión y coordinación regulatoria.",
+        "development": "La legislación estadounidense destinada a reforzar las restricciones de exportación de semiconductores avanzados adquirió fuerza legal al comenzar enero, sin la firma del presidente, según Reuters y una comunicación del Senado. El paquete, aprobado por ambas cámaras en diciembre, modifica aspectos de la política de licencias para tecnología informática avanzada y refuerza los mecanismos de supervisión de exportaciones. La discusión parlamentaria incluyó requisitos de seguimiento de los productos sujetos a control y coordinación con otros países productores de equipos.\n\nEl cambio agrega obligaciones regulatorias a una industria que distribuye producción y ventas entre múltiples jurisdicciones. Las empresas tendrán que distinguir las disposiciones ya vigentes de las medidas que necesiten normas de implementación y decisiones administrativas específicas. El mercado chino es parte relevante de la discusión, pero el efecto sobre las ventas de cada fabricante no puede deducirse directamente de la aprobación legal.\n\nLa aplicación se seguirá a través de resoluciones públicas, licencias y comunicaciones corporativas. Esos antecedentes permitirán determinar si cambian los calendarios de entrega, las condiciones comerciales o las inversiones de los proveedores, sin confundir los posibles escenarios con resultados ya comprobados.",
+        "anchor": "eeuu-ley-controles-exportacion-chips",
+        "sources": [
+          {
+            "name": "Cámara de Representantes — aprobación del paquete",
+            "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026"
+          },
+          {
+            "name": "Reuters — entrada en vigor",
+            "url": "https://www.reuters.com/legal/government/us-chip-curbs-china-set-become-law-risking-renewed-trade-tensions-2027-01-01/"
+          },
+          {
+            "name": "Senado — confirmación de aprobación legal",
+            "url": "https://www.democrats.senate.gov/newsroom/press-releases/leader-schumer-statement-on-export-control-legislation-finally-becoming-law"
+          }
+        ]
+      },
+      {
+        "slot": "world",
+        "headline": "Inglaterra amplía la generación solar en sus centros de salud",
+        "deck": "El gobierno destinará hasta £25 millones adicionales a 75 instalaciones públicas, repartidas entre 43 entidades del servicio de salud.",
+        "development": "El gobierno británico informó el 29 de diciembre una ampliación de su programa de paneles solares para hospitales y otros establecimientos sanitarios de Inglaterra. La nueva asignación de hasta £25 millones financiará proyectos en 75 instalaciones administradas por 43 organizaciones del NHS. El esfuerzo se suma a una inversión conjunta más extensa realizada por el Estado y Great British Energy para reducir la exposición de los servicios de salud al costo de la electricidad.\n\nLa administración estima que los desembolsos acumulados para este objetivo alcanzarán £155 millones y que las instalaciones podrán reducir una parte de sus compras de energía en los próximos años. El cálculo de ahorro a largo plazo depende de la producción efectiva, los costos de funcionamiento y las tarifas futuras. Por eso, la previsión de beneficios anunciada no debe leerse como dinero ya disponible dentro del presupuesto sanitario.\n\nEl programa representa una forma específica de inversión pública: financiar infraestructura que puede reducir gastos corrientes de organismos estatales. La evaluación deberá comparar los montos adjudicados, las instalaciones que entren en operación y el ahorro neto efectivo, considerando que la disponibilidad de recursos para atención médica depende también de cómo se asignen los presupuestos.",
+        "anchor": "inglaterra-solar-centros-salud",
+        "sources": [
+          {
+            "name": "Gobierno británico — ampliación solar para NHS",
+            "url": "https://www.gov.uk/government/news/great-british-energy-solar-panels-cut-bills-for-nhs"
+          }
+        ]
+      }
+    ],
+    "nacional": [
+      {
+        "slot": "ipsa_company",
+        "headline": "Enel cuestiona las nuevas restricciones de operación eléctrica",
+        "deck": "La generadora solicitó más antecedentes y postergar medidas preventivas que comenzarían a incorporarse a la programación del sistema el 5 de enero.",
+        "development": "Enel Generación solicitó al Coordinador Eléctrico Nacional revisar la aplicación de nuevas condiciones operacionales del sistema, en una comunicación que fue difundida en la prensa especializada el 29 de diciembre. La empresa comparte la necesidad de mantener la seguridad del suministro, pero planteó dudas respecto de la información técnica disponible, los plazos de implementación y sus posibles consecuencias económicas. La medida del Coordinador está prevista para comenzar con la programación del 5 de enero.\n\nLa autoridad técnica presentó las nuevas condiciones el 29 de diciembre y explicó que buscan mantener la estabilidad de la red frente al crecimiento de instalaciones conectadas mediante inversores, entre ellas las baterías y centrales renovables. Las reglas son preventivas y transitorias, con revisiones trimestrales. Su objetivo es asegurar la operación eléctrica y no constituye un cambio directo en los precios de venta de cada compañía.\n\nLa discusión abre un punto de seguimiento para Enel Chile y su negocio de generación: la combinación entre centrales disponibles, restricciones de operación y costos de abastecimiento. El efecto financiero concreto todavía no está acreditado. Corresponderá observar las respuestas del Coordinador y los resultados de la programación antes de atribuir un monto específico a las cuentas de la empresa.",
+        "anchor": "enel-observaciones-fortaleza-red",
+        "sources": [
+          {
+            "name": "Coordinador Eléctrico Nacional — presentación del 29 de diciembre",
+            "url": "https://www.coordinador.cl/presentaciones/medidas-operacionales-para-la-gestion-de-la-fortaleza-de-red-del-sen-durante-el-ano-2027/"
+          },
+          {
+            "name": "La Tercera — observaciones de las generadoras",
+            "url": "https://www.latercera.com/pulso/noticia/sector-electrico-en-picada-contra-el-coordinador-tras-medidas-para-fortalecer-la-red-acusan-restriccion-a-renovables-y-fuerte-aumento-de-costos/"
+          },
+          {
+            "name": "Energía Estratégica — planteamientos de Enel y gremios",
+            "url": "https://www.energiaestrategica.com/energiaestrategica/es/notes/chile-establece-limites-operativos-para-las-renovables-y-los-bess-y-abre-un-debate-tecnico-con-los-privados"
+          }
+        ]
+      },
+      {
+        "slot": "policy_economy",
+        "headline": "Chile confirma el calendario del bono de apoyo a la niñez",
+        "deck": "El Instituto de Previsión Social comenzará los pagos durante la primera quincena de enero, sin exigir postulaciones.",
+        "development": "El Ministerio de Desarrollo Social y Familia confirmó el 31 de diciembre el calendario de pago del Bono Extraordinario de Apoyo a la Niñez. La transferencia está contemplada en la Ley 21.866 y se comenzará a pagar durante las primeras dos semanas de enero a través del Instituto de Previsión Social. El aporte es de $50.000 por hijo y puede llegar a $100.000 por hijo cuando el hogar cumple las condiciones especiales asociadas a la cesantía durante 2026.\n\nLa información oficial estima una cobertura cercana a 2,9 millones de niños y adolescentes. La selección utiliza antecedentes administrativos y no requiere un trámite de postulación. Entre las condiciones generales figura la pertenencia, al inicio de diciembre de 2026, al segmento del 80% de mayor vulnerabilidad según el Registro Social de Hogares, además de los límites de edad y las situaciones de discapacidad determinadas por la ley.\n\nDesde el punto de vista económico, se trata de un ingreso transitorio y no de una remuneración mensual permanente. Su impacto sobre el consumo dependerá de los hogares efectivamente cubiertos y de sus necesidades de gasto. La ejecución debe verificarse con las comunicaciones y calendarios oficiales del IPS, diferenciando la población estimada del número definitivo de beneficiarios pagados.",
+        "anchor": "chile-calendario-bono-ninez",
+        "sources": [
+          {
+            "name": "Ministerio de Desarrollo Social y Familia — calendario y elegibilidad",
+            "url": "https://www.midesof.gob.cl/bono-de-apoyo-a-la-ninez-se-pagara-en-la-primera-quincena-de-enero-y-no-requiere-postulacion/"
+          }
+        ]
+      }
+    ],
+    "mercados": [
+      {
+        "slot": "markets_chile",
+        "headline": "Entra en vigor el nuevo régimen del artículo 107 en Chile",
+        "deck": "Las ganancias de operaciones que cumplen las condiciones legales recuperan el tratamiento de ingreso no renta desde enero.",
+        "development": "Desde el 1 de enero entra en aplicación una modificación tributaria relevante para el mercado de capitales chileno. La Ley 21.850 eliminó el impuesto único de 10% que afectaba el mayor valor de determinadas inversiones acogidas al artículo 107 de la Ley sobre Impuesto a la Renta. El Servicio de Impuestos Internos explicó en su Circular 49 que las ganancias de las operaciones correspondientes vuelven a clasificarse como ingresos que no constituyen renta, cuando se verifican los requisitos de cada instrumento.\n\nLa regla se refiere a las ventas y rescates efectuados a partir de enero que cumplen las condiciones aplicables a acciones chilenas con presencia bursátil y a determinadas cuotas de fondos de inversión y fondos mutuos. No se extiende automáticamente a todas las inversiones ni a toda forma de ingreso financiero. También fueron modificadas las reglas asociadas a las pérdidas y al tratamiento del costo tributario.\n\nEl efecto sobre la liquidez bursátil y la demanda de fondos todavía deberá observarse en sesiones efectivas. La introducción de un nuevo tratamiento cambia los incentivos de los participantes, pero no garantiza alzas de precios ni un volumen determinado. La clasificación de cada operación requiere revisar su documentación y las instrucciones oficiales.",
+        "anchor": "chile-vigencia-articulo-107",
+        "sources": [
+          {
+            "name": "SII — Circular 49, tratamiento tributario",
+            "url": "https://www.sii.cl/normativa_legislacion/circulares/2026/circu49.pdf"
+          },
+          {
+            "name": "BCN — artículo 107 vigente",
+            "url": "https://www.bcn.cl/leychile/Navegar?idNorma=6368&idParte=9510135&idVersion="
+          }
+        ]
+      },
+      {
+        "slot": "markets_global",
+        "headline": "EE.UU. actualiza los umbrales regulatorios de banca pequeña",
+        "deck": "Los reguladores ajustaron desde enero las categorías de supervisión de reinversión comunitaria según la inflación.",
+        "development": "La Reserva Federal y la Corporación Federal de Seguro de Depósitos anunciaron el 29 de diciembre un reajuste de los criterios de tamaño de entidades bancarias utilizados bajo la Community Reinvestment Act. El umbral de activos de una institución considerada pequeña pasa a menos de US$1.707 millones según los cierres de los dos ejercicios anteriores. Para la categoría intermedia el límite inferior es de US$426 millones, de acuerdo con las condiciones específicas del aviso conjunto.\n\nLa actualización responde al cálculo anual de inflación de la serie utilizada por las agencias, que registró una variación del 3,49% en el periodo relevante. Los umbrales determinan qué procedimiento de evaluación corresponde aplicar a esas entidades respecto de su atención a las necesidades de crédito de las comunidades. No son requisitos nuevos de capital mínimo ni equivalen a una modificación de tasas de interés.\n\nLa relevancia financiera es operativa: una institución cercana a los límites deberá comprobar en qué categoría encaja y preparar sus obligaciones de evaluación de acuerdo con la definición aplicable. El cambio no acredita por sí mismo una expansión del crédito. Para conocer los efectos serán necesarias las estadísticas de préstamos y la evolución de la actividad de bancos regionales durante 2027.",
+        "anchor": "eeuu-umbrales-banca-comunitaria",
+        "sources": [
+          {
+            "name": "Reserva Federal y FDIC — umbrales 2027",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
+          },
+          {
+            "name": "Reserva Federal — aviso regulatorio",
+            "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/bcreg20261229a1.pdf"
+          }
+        ]
+      }
+    ]
+  }
+}
