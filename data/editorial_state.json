@@ -215,6 +215,18 @@
       "invalidate_if": "Una suspensión amplia del arancel, acuerdos que neutralicen las diferencias por origen o aumento rápido y verificable de capacidad estadounidense debilitarían el efecto de segmentación.",
       "watch": "Federal Register, clasificación HTSUS, acuerdos comerciales, capacidad de refinación, volúmenes y primas regionales del cobre.",
       "last_publication": "/ediciones/2026-12-31-daily-barreras-comerciales-industria/"
+    },
+    {
+      "id": "eu-asean-trade-diversification",
+      "topic": "Diversificación comercial entre Europa y el sudeste asiático",
+      "thesis": "La apertura mediante acuerdos selectivos puede reducir la concentración de proveedores y facilitar inversiones sin revertir la fragmentación mundial.",
+      "status": "new",
+      "last_evidence": "Desde el 1 de enero de 2027 la UE e Indonesia aplican provisionalmente sus acuerdos comerciales y de inversión; el tratado de EFTA con Tailandia entró en vigor. El comercio de bienes de ambos corredores sumó respectivamente 28.900 y 3.400 millones de euros en 2025.",
+      "effect": "El paso de la firma a la aplicación permite evaluar el uso real de preferencias y reglas de origen; no acredita todavía crecimiento comercial atribuible a los acuerdos.",
+      "base_scenario": "Las empresas incorporan gradualmente preferencias arancelarias y reglas de origen, con inversión y cambios de abastecimiento desiguales por sector.",
+      "invalidate_if": "Un uso bajo de preferencias, nuevas barreras regulatorias o retrasos en la ejecución debilitarían la tesis; crecimiento documentado de comercio e inversión diversificados la reforzaría.",
+      "watch": "Utilización de preferencias, estadísticas bilaterales de bienes y servicios, inversión, reglas de origen y medidas de implementación.",
+      "last_publication": "/ediciones/2027-01-02-daily-europa-asia-acuerdos-comerciales/"
     }
   ]
 }
